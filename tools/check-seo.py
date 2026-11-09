@@ -55,7 +55,7 @@ CJK_DESC = (30, 120)
 
 
 def desc_range(rel: str) -> tuple[int, int]:
-    return CJK_DESC if rel.split("/", 1)[0] in ("ja", "ko", "zh") else (DESC_MIN, DESC_MAX)
+    return CJK_DESC if rel.split("/", 1)[0] in ("ja", "ko", "zh", "zh-Hant") else (DESC_MIN, DESC_MAX)
 
 
 def field(src: str, pattern: str) -> str | None:
