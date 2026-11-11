@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1の注射部位｜どこに打つか、どうローテーションするか",
-  "description": "承認されている注射部位は腹部、太もも、上腕です。どこを選ぶか、毎回正確な場所を変えるべき理由、そして避けるべき場所をわかりやすく解説します。"
+  "title": "マンジャロ・オゼンピックの注射部位｜場所とローテーション",
+  "description": "マンジャロ、ゼップバウンド、オゼンピック、ウゴービの注射部位は、添付文書では腹部、太もも、上腕。毎回正確な場所を変える理由と、避けるべき場所も解説します。"
  },
  "t": {
   "/ Injection sites": "/ 注射部位",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Dozifyで注射部位とローテーションを記録",
   "See how site rotation works in Dozify →": "Dozifyの部位ローテーションのしくみを見る →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozifyは注射した部位を記録し、ローテーションの次の部位を提案し、次の投与のタイミングをお知らせします。これらはすべてオフラインで、お使いのデバイス上で動作します。"
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozifyは注射した部位を記録し、ローテーションの次の部位を提案し、次の投与のタイミングをお知らせします。これらはすべてオフラインで、お使いのデバイス上で動作します。",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "マンジャロ、オゼンピックなどGLP-1ペンの注射部位と、ローテーションのしかた",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "マンジャロを記録していますか？ マンジャロ記録アプリを見る →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "オゼンピックを記録していますか？ オゼンピック記録アプリを見る →"
  }
 }

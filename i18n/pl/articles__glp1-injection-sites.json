@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Miejsca wkłucia GLP-1: gdzie wstrzykiwać i jak zmieniać",
-  "description": "Brzuch, udo i tył ramienia to zatwierdzone miejsca. Które wybrać, dlaczego dokładne miejsce wkłucia musi się zmieniać za każdym razem i czego unikać."
+  "title": "Gdzie wstrzykiwać Mounjaro i Ozempic: miejsca i rotacja",
+  "description": "Gdzie wstrzykiwać Mounjaro, Zepbound, Ozempic lub Wegovy: wg ulotek w brzuch, udo lub ramię. Dlaczego miejsce wkłucia za każdym razem jest inne i czego unikać."
  },
  "t": {
   "/ Injection sites": "/ Miejsca wkłucia",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Śledź miejsca wkłucia i rotację z Dozify",
   "See how site rotation works in Dozify →": "Zobacz, jak działa rotacja miejsc w Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify zapisuje, w który obszar wstrzyknąłeś, podpowiada następne miejsce w rotacji i przypomina o kolejnej dawce; wszystko to działa offline, na Twoim urządzeniu."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify zapisuje, w który obszar wstrzyknąłeś, podpowiada następne miejsce w rotacji i przypomina o kolejnej dawce; wszystko to działa offline, na Twoim urządzeniu.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Gdzie wstrzykiwać Mounjaro, Ozempic i inne wstrzykiwacze GLP-1 i jak zmieniać miejsca",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Śledzisz Mounjaro? Zobacz aplikację do Mounjaro →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Śledzisz Ozempic? Zobacz aplikację do Ozempic →"
  }
 }

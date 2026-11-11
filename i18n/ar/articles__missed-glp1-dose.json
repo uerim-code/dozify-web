@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "فاتتك جرعة GLP-1؟ ما تقوله كل نشرة دوائية",
-  "description": "خمسة أيام لمنتج، وأربعة لآخر، ويومان لثالث — ولأحدها: تخطَّها. ما تقوله تعليمات كل دواء GLP-1 عن الجرعة المتأخرة، منقولاً بنصّه."
+  "title": "نسيت جرعة مونجارو أو أوزمبيك؟ ما تقوله كل نشرة",
+  "description": "نسيت حقنة مونجارو أو زيباوند أو أوزمبيك أو ويغوفي؟ مهلة الجرعة المتأخرة 4 أو 5 أيام أو يومان بحسب المنتج. ننقل ما تقوله كل نشرة، مع المصادر."
  },
  "t": {
   "Missed a dose": "فاتتك جرعة",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "معلومات تثقيفية، لا استشارة طبية. Dozify تطبيق تتبّع شخصي وليس جهازاً طبياً. تقتبس هذه الصفحة معلومات دوائية منشورة للعموم ولا توصي بجرعة أو جدول أو مسار علاجي لأي شخص. اتّبع دائماً التعليمات المرفقة بدوائك وتوجيهات طبيبك. إذا كانت لديك أعراض شديدة، فاطلب الرعاية الطبية أو اتصل برقم الطوارئ المحلي.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "بقلم Ümit Can Erim · نُشر في 18 أغسطس 2026 · حُدّث في 18 أغسطس 2026 · رُوجعت المصادر في 18 أغسطس 2026 · <a href=\"/en/editorial-policy\">كيف تُكتب هذه الأدلة</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "بقلم Ümit Can Erim · نُشر في 18 أغسطس 2026 · حُدّث في 18 أغسطس 2026 · رُوجعت المصادر في 18 أغسطس 2026 · <a href=\"/en/editorial-policy\">كيف تُكتب هذه الأدلة</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "فاتتك جرعة مونجارو أو زيباوند أو أوزمبيك أو ويغوفي؟ ما تقوله كل نشرة",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "تتابع مونجارو؟ اطّلع على تطبيق متابعة مونجارو ←",
+  "Tracking Ozempic? See the Ozempic tracker app →": "تتابع أوزمبيك؟ اطّلع على تطبيق متابعة أوزمبيك ←"
  }
 }

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Σημεία ένεσης GLP-1: πού να κάνετε την ένεση και εναλλαγή",
-  "description": "Κοιλιά, μηρός και πάνω μέρος του βραχίονα είναι τα εγκεκριμένα σημεία. Ποιο να διαλέξετε, γιατί το σημείο πρέπει να αλλάζει κάθε φορά και τι να αποφεύγετε."
+  "title": "Mounjaro και Ozempic: πού γίνεται η ένεση και εναλλαγή",
+  "description": "Πού γίνεται η ένεση Mounjaro, Zepbound, Ozempic ή Wegovy; Κοιλιά, μηρός ή μπράτσο κατά τις οδηγίες. Γιατί το σημείο αλλάζει κάθε φορά και τι να αποφεύγετε."
  },
  "t": {
   "/ Injection sites": "/ Σημεία ένεσης",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Καταγράψτε τα σημεία &amp; την εναλλαγή με το Dozify",
   "See how site rotation works in Dozify →": "Δείτε πώς λειτουργεί η εναλλαγή σημείων στο Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Το Dozify καταγράφει σε ποια περιοχή κάνατε την ένεση, προτείνει το επόμενο σημείο στην εναλλαγή και σας υπενθυμίζει πότε είναι η επόμενη δόση σας· όλα αυτά λειτουργούν offline, στη συσκευή σας."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Το Dozify καταγράφει σε ποια περιοχή κάνατε την ένεση, προτείνει το επόμενο σημείο στην εναλλαγή και σας υπενθυμίζει πότε είναι η επόμενη δόση σας· όλα αυτά λειτουργούν offline, στη συσκευή σας.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Πού να κάνετε την ένεση Mounjaro, Ozempic και άλλων πενών GLP-1 και πώς να εναλλάσσετε τα σημεία",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Καταγράφετε το Mounjaro; Δείτε την εφαρμογή για Mounjaro →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Καταγράφετε το Ozempic; Δείτε την εφαρμογή για Ozempic →"
  }
 }

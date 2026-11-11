@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Місця ін’єкцій GLP-1: куди колоти і як чергувати",
-  "description": "Затверджені місця — живіт, стегно й плече. Яке обрати, чому точку уколу треба щоразу змінювати і куди не варто колоти препарат GLP-1."
+  "title": "Куди колоти Мунджаро й Оземпік: місця уколів і чергування",
+  "description": "Куди колоти Мунджаро, Зепбаунд, Оземпік чи Вегові: за інструкціями — живіт, стегно або плече. Чому точку уколу щоразу змінюють і яких ділянок уникати."
  },
  "t": {
   "/ Injection sites": "/ Місця ін’єкцій",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Відстежуйте місця й чергування з Dozify",
   "See how site rotation works in Dozify →": "Як працює чергування місць у Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify записує, у яку зону ви кололи, підказує наступне місце в черзі й нагадує, коли настає час наступної дози; усе це працює офлайн, на вашому пристрої."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify записує, у яку зону ви кололи, підказує наступне місце в черзі й нагадує, коли настає час наступної дози; усе це працює офлайн, на вашому пристрої.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Куди колоти Мунджаро, Оземпік та інші шприц-ручки GLP-1 і як чергувати місця",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Відстежуєте Мунджаро? Перегляньте застосунок для Мунджаро →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Відстежуєте Оземпік? Перегляньте застосунок для Оземпіку →"
  }
 }

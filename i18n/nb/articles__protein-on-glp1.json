@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Hvor mye protein på GLP-1? 1,2–1,6 g/kg forklart",
-  "description": "Hvor mye protein trenger du på GLP-1? Retningslinjer sier 1,2–1,6 g per kg om dagen. Hvilken vekt du bruker, og hvilken mat som hjelper når appetitten er liten."
+  "title": "Hvor mye protein på Mounjaro eller Wegovy? 1,2–1,6 g/kg",
+  "description": "Hvor mye protein på Mounjaro, Zepbound, Ozempic eller Wegovy? Retningslinjer: 1,2–1,6 g per kg om dagen. Hvilken vekt som gjelder, og mat ved liten appetitt."
  },
  "t": {
   "Protein on a GLP-1": "Protein med GLP-1",
@@ -54,6 +54,7 @@
   "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/\" rel=\"nofollow noopener\" target=\"_blank\">Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Reports Medicine. 2023;4(12):101324</a>": "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/\" rel=\"nofollow noopener\" target=\"_blank\">Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Reports Medicine. 2023;4(12):101324</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Wegovy (semaglutide): US prescribing information</a>": "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Wegovy (semaglutide): US prescribing information</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Zepbound (tirzepatide): US prescribing information</a>": "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Zepbound (tirzepatide): US prescribing information</a>",
-  "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>": "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>"
+  "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>": "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>",
+  "How much protein on Mounjaro, Zepbound, Ozempic or Wegovy, and how to reach it": "Hvor mye protein med Mounjaro, Zepbound, Ozempic eller Wegovy, og hvordan du når det"
  }
 }

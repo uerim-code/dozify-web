@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1 पर कितना प्रोटीन? 1.2–1.6 g/kg समझें",
-  "description": "GLP-1 पर आपको कितना प्रोटीन चाहिए? दिशानिर्देश रोज़ प्रति किलो 1.2–1.6 g बताते हैं। किस वज़न से गुणा करें और भूख कम हो तो कौन-से भोजन मदद करते हैं।"
+  "title": "Mounjaro या Wegovy पर कितना प्रोटीन? 1.2–1.6 g/kg",
+  "description": "Mounjaro, Zepbound, Ozempic या Wegovy पर कितना प्रोटीन? गाइडलाइन रोज़ प्रति किलो 1.2–1.6 g बताती हैं। कौन-सा वज़न लें, और भूख कम हो तो कौन-से भोजन मदद करते हैं।"
  },
  "t": {
   "Protein on a GLP-1": "GLP-1 पर प्रोटीन",
@@ -54,6 +54,7 @@
   "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/\" rel=\"nofollow noopener\" target=\"_blank\">Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Reports Medicine. 2023;4(12):101324</a>": "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/\" rel=\"nofollow noopener\" target=\"_blank\">Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Reports Medicine. 2023;4(12):101324</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Wegovy (semaglutide): US prescribing information</a>": "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Wegovy (semaglutide): US prescribing information</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Zepbound (tirzepatide): US prescribing information</a>": "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Zepbound (tirzepatide): US prescribing information</a>",
-  "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>": "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>"
+  "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>": "<a href=\"https://fdc.nal.usda.gov/\" rel=\"nofollow noopener\" target=\"_blank\">USDA. FoodData Central</a>",
+  "How much protein on Mounjaro, Zepbound, Ozempic or Wegovy, and how to reach it": "Mounjaro, Zepbound, Ozempic या Wegovy पर कितना प्रोटीन, और वहाँ तक कैसे पहुँचें"
  }
 }

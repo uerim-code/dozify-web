@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Injektionsställen för GLP-1: var du injicerar och roterar",
-  "description": "Mage, lår och överarm är de godkända injektionsställena. Vilket du ska välja, varför exakt punkt måste bytas varje gång och vad du ska undvika."
+  "title": "Mounjaro och Ozempic: var du injicerar och hur du roterar",
+  "description": "Var injicerar man Mounjaro, Zepbound, Ozempic eller Wegovy? Mage, lår eller överarm enligt bipacksedeln. Varför punkten byts varje gång och vad du ska undvika."
  },
  "t": {
   "/ Injection sites": "/ Injektionsställen",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Håll koll på dina ställen &amp; din rotation med Dozify",
   "See how site rotation works in Dozify →": "Se hur rotationen av ställen fungerar i Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify loggar vilket område du injicerade i, föreslår nästa ställe i rotationen och påminner dig när nästa dos ska tas; allt detta fungerar offline, på din enhet."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify loggar vilket område du injicerade i, föreslår nästa ställe i rotationen och påminner dig när nästa dos ska tas; allt detta fungerar offline, på din enhet.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Var du injicerar Mounjaro, Ozempic och andra GLP-1-pennor, och hur du roterar",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Loggar du Mounjaro? Se Mounjaro-appen →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Loggar du Ozempic? Se Ozempic-appen →"
  }
 }

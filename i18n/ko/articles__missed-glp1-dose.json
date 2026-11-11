@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1 투여를 놓쳤다면? 위고비·마운자로 설명서 안내",
-  "description": "한 제품은 5일, 다른 제품은 4일, 또 다른 제품은 2일, 그리고 한 제품은 건너뛰기. 늦어진 투여에 대한 각 GLP-1 제품의 지침을 그대로 인용했어요."
+  "title": "마운자로·오젬픽 주사 깜빡했을 때? 각 설명서 내용",
+  "description": "마운자로, 젭바운드, 오젬픽, 위고비 주사를 놓쳤나요? 늦은 투여에 대한 기간은 제품에 따라 4일, 5일, 2일이에요. 각 설명서를 출처와 함께 인용했어요."
  },
  "t": {
   "Missed a dose": "투여를 놓쳤을 때",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "교육용 정보이며 의학적 조언이 아니에요. Dozify는 개인 기록 앱이며 의료기기가 아니에요. 이 페이지는 공개된 의약품 정보를 인용하며, 누구에게도 용량, 일정, 조치를 권장하지 않아요. 항상 약과 함께 제공된 지침과 처방의의 안내를 따르세요. 증상이 심하면 진료를 받거나 지역 응급 번호로 전화하세요.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "글: Ümit Can Erim · 게시 2026년 8월 18일 · 업데이트 2026년 8월 18일 · 출처 확인 2026년 8월 18일 · <a href=\"/en/editorial-policy\">가이드 작성 방식</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "글: Ümit Can Erim · 게시 2026년 8월 18일 · 업데이트 2026년 8월 18일 · 출처 확인 2026년 8월 18일 · <a href=\"/en/editorial-policy\">가이드 작성 방식</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "마운자로, 젭바운드, 오젬픽, 위고비 투여를 놓쳤나요? 각 설명서가 말하는 것",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "마운자로를 기록하고 있나요? 마운자로 기록 앱 보기 →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "오젬픽을 기록하고 있나요? 오젬픽 기록 앱 보기 →"
  }
 }

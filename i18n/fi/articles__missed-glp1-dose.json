@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Unohtuiko GLP-1-annos? Mitä kukin pakkausseloste sanoo",
-  "description": "Viisi päivää yhdellä valmisteella, neljä toisella, kaksi kolmannella — ja yhdellä se jätetään väliin. Mitä kunkin GLP-1-lääkkeen ohje sanoo, lainattuna."
+  "title": "Mounjaro tai Ozempic unohtui? Mitä pakkausseloste sanoo",
+  "description": "Unohtuiko Mounjaro-, Zepbound-, Ozempic- tai Wegovy-pistos? Myöhästyneen annoksen aikaraja on 4, 5 tai 2 päivää valmisteesta riippuen. Lähteet mukana."
  },
  "t": {
   "Missed a dose": "Unohtunut annos",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "Tietoa, ei lääketieteellistä neuvontaa. Dozify on henkilökohtainen seurantasovellus, ei lääkinnällinen laite. Tämä sivu lainaa julkisia lääketietoja eikä suosittele kenellekään annosta, aikataulua tai toimintatapaa. Noudata aina lääkkeesi mukana tulleita ohjeita ja lääkärisi määräyksiä. Jos sinulla on vakavia oireita, hakeudu hoitoon tai soita paikalliseen hätänumeroon.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Kirjoittanut Ümit Can Erim · Julkaistu 18.8.2026 · Päivitetty 18.8.2026 · Lähteet tarkistettu 18.8.2026 · <a href=\"/en/editorial-policy\">Näin nämä oppaat kirjoitetaan</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Kirjoittanut Ümit Can Erim · Julkaistu 18.8.2026 · Päivitetty 18.8.2026 · Lähteet tarkistettu 18.8.2026 · <a href=\"/en/editorial-policy\">Näin nämä oppaat kirjoitetaan</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "Unohtuiko Mounjaro-, Zepbound-, Ozempic- tai Wegovy-annos? Mitä kukin pakkausseloste sanoo",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Seuraatko Mounjaroa? Katso Mounjaro-sovellus →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Seuraatko Ozempicia? Katso Ozempic-sovellus →"
  }
 }

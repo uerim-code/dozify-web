@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Glemt en GLP-1-dose? Hva hvert pakningsvedlegg sier",
-  "description": "Fem dager for ett produkt, fire for et annet, to for et tredje – og for ett: hopp over. Hva hvert GLP-1-legemiddels egen instruksjon sier om en sen dose."
+  "title": "Glemt Mounjaro eller Ozempic? Hva pakningsvedlegget sier",
+  "description": "Glemt Mounjaro, Zepbound, Ozempic eller Wegovy? Vinduet for sen dose er 4, 5 eller 2 dager, avhengig av produkt. Pakningsvedleggene sitert, med kilder."
  },
  "t": {
   "Missed a dose": "Glemt dose",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "Opplæringsinformasjon, ikke medisinske råd. Dozify er en personlig loggeapp, ikke medisinsk utstyr. Denne siden siterer offentlig legemiddelinformasjon og anbefaler ikke en dose, en tidsplan eller et handlingsforløp for noen enkeltperson. Følg alltid instruksjonene som fulgte med legemiddelet ditt og forskriverens anvisninger. Hvis du har alvorlige symptomer, søk medisinsk hjelp eller ring ditt lokale nødnummer.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Av Ümit Can Erim · Publisert 18. august 2026 · Oppdatert 18. august 2026 · Kilder sjekket 18. august 2026 · <a href=\"/en/editorial-policy\">Slik skrives disse veiledningene</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Av Ümit Can Erim · Publisert 18. august 2026 · Oppdatert 18. august 2026 · Kilder sjekket 18. august 2026 · <a href=\"/en/editorial-policy\">Slik skrives disse veiledningene</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "Glemt en dose Mounjaro, Zepbound, Ozempic eller Wegovy? Hva hvert pakningsvedlegg sier",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Logger du Mounjaro? Se Mounjaro-appen →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Logger du Ozempic? Se Ozempic-appen →"
  }
 }

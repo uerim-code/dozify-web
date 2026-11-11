@@ -227,10 +227,10 @@ META: dict[str, dict[str, tuple[str, str]]] = {
                "Kalemi hazırlamak, bölge seçmek, enjeksiyonun kendisi ve sonrasında ne yapılacağı — üretici talimatlarına dayanarak, kaynaklarıyla."),
     },
     "articles/glp1-injection-sites": {
-        "en": ("GLP-1 Injection Sites: Where to Inject and Rotate",
-               "Abdomen, thigh and upper arm are the approved sites. Which to choose, why the exact spot must change each time, and what to avoid."),
-        "tr": ("GLP-1 Enjeksiyon Bölgeleri: Nereye ve Nasıl Rotasyon",
-               "Karın, uyluk ve üst kol onaylı bölgelerdir. Hangisini seçmeli, tam noktanın neden her seferinde değişmesi gerektiği ve nelerden kaçınmalı."),
+        "en": ("Where to Inject Mounjaro & Ozempic: Sites and Rotation",
+               "Where to inject Mounjaro, Zepbound, Ozempic or Wegovy: abdomen, thigh or upper arm, per the labels. Why the exact spot changes each time, and what to avoid."),
+        "tr": ("Mounjaro Nereye Yapılır? Enjeksiyon Bölgeleri ve Rotasyon",
+               "Mounjaro, Ozempic ve Wegovy nereye yapılır: prospektüslere göre karın, uyluk ya da üst kol. Tam nokta neden her seferinde değişir, nelerden kaçınılır."),
     },
     "articles/glp1-side-effects": {
         "en": ("Ozempic & Wegovy Side Effects: What Helps, What to Watch",
@@ -245,10 +245,10 @@ META: dict[str, dict[str, tuple[str, str]]] = {
                "FDA veya EMA onaylı bir GLP-1 bandı yok. Bu adla satılanlar neler, kanıtlar ne diyor, bu soru neden sık soruluyor — kaynaklarıyla anlatılıyor."),
     },
     "articles/missed-glp1-dose": {
-        "en": ("Missed a GLP-1 Dose? What Each Leaflet Says",
-               "Five days for one product, four for another, two for a third — and for one, skip it. What each GLP-1's own instructions say about a late dose, quoted."),
-        "tr": ("GLP-1 Dozunu Kaçırdım: Prospektüs Ne Diyor?",
-               "Bir üründe beş gün, birinde dört, birinde iki — birinde ise atla. Her GLP-1'in geciken doz için kendi talimatının ne dediği, alıntılarıyla."),
+        "en": ("Missed a Mounjaro or Ozempic Dose? What Each Leaflet Says",
+               "Forgot your Mounjaro, Zepbound, Ozempic or Wegovy shot? The late-dose window is 4, 5 or 2 days depending on the product. Each leaflet quoted, with sources."),
+        "tr": ("Mounjaro Dozunu Unuttum: Prospektüs Ne Diyor?",
+               "Mounjaro, Ozempic ya da Wegovy dozunu mu unuttun? Geciken doz için süre ürüne göre 4, 5 ya da 2 gün. Her prospektüsün ne dediği, alıntı ve kaynağıyla."),
     },
     "articles/storing-glp1-pens": {
         "en": ("Storing a GLP-1 Pen: Fridge, Counter and Days",
@@ -377,10 +377,10 @@ META: dict[str, dict[str, tuple[str, str]]] = {
                "Yemek gürültüsü (food noise) nedir, araştırmacılar nasıl tanımlıyor, hafta içinde neden değişebilir ve GLP-1 dozlarınızın yanında nasıl kaydedilir."),
     },
     "articles/protein-on-glp1": {
-        "en": ("How Much Protein on GLP-1? 1.2–1.6 g/kg Explained",
-               "How much protein do you need on a GLP-1? Guidance says 1.2–1.6 g per kg a day. Which weight to use, and easy foods to reach it when appetite is low."),
-        "tr": ("GLP-1 Kullanırken Ne Kadar Protein? 1,2–1,6 g/kg Rehberi",
-               "GLP-1 kullanırken günde ne kadar protein gerekir? Rehberler kilo başına 1,2–1,6 g diyor. Hangi kiloyla çarpılır, iştah azken hangi yiyeceklerle yetişir?"),
+        "en": ("How Much Protein on Mounjaro or Wegovy? 1.2–1.6 g/kg",
+               "How much protein on Mounjaro, Zepbound, Ozempic or Wegovy? Guidance says 1.2–1.6 g per kg a day. Which weight to use, and foods that help when appetite is low."),
+        "tr": ("Mounjaro Kullanırken Ne Kadar Protein? 1,2–1,6 g/kg",
+               "Mounjaro, Ozempic ya da Wegovy kullanırken günde ne kadar protein gerekir? Rehberler kilo başına 1,2–1,6 g diyor. Hangi kilo esas alınır, iştah azken ne yenir?"),
     },
     "ai-calorie-tracker": {
         "en": ("AI Calorie Counter for GLP-1 — Calories and Protein",

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Куда колоть GLP-1: места инъекций и их чередование",
-  "description": "Живот, бедро и плечо — одобренные места для уколов GLP-1. Какое выбрать, почему точку укола нужно каждый раз менять и каких участков избегать."
+  "title": "Куда колоть Мунджаро и Оземпик: места уколов и чередование",
+  "description": "Куда колоть Мунджаро, Зепбаунд, Оземпик или Вегови: по инструкциям — живот, бедро или плечо. Почему точку укола меняют каждый раз и каких участков избегать."
  },
  "t": {
   "/ Injection sites": "/ Места инъекций",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Отслеживайте места и чередование с Dozify",
   "See how site rotation works in Dozify →": "Как работает чередование мест в Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify записывает, в какую зону вы сделали укол, подсказывает следующее место по очереди и напоминает, когда пора следующая доза; всё это работает офлайн, на вашем устройстве."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify записывает, в какую зону вы сделали укол, подсказывает следующее место по очереди и напоминает, когда пора следующая доза; всё это работает офлайн, на вашем устройстве.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Куда колоть Мунджаро, Оземпик и другие шприц-ручки GLP-1 и как чередовать места",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Ведёте учёт Мунджаро? Посмотрите приложение для Мунджаро →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Ведёте учёт Оземпика? Посмотрите приложение для Оземпика →"
  }
 }

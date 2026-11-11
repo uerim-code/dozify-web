@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1 इंजेक्शन साइट: कहाँ लगाएँ और जगह कैसे बदलें",
-  "description": "पेट, जाँघ और बाँह का ऊपरी हिस्सा मंज़ूर जगहें हैं। कौन-सी चुनें, हर बार सटीक जगह क्यों बदलनी चाहिए, और किन जगहों से बचें।"
+  "title": "Mounjaro और Ozempic इंजेक्शन कहाँ लगाएँ: जगह और रोटेशन",
+  "description": "Mounjaro, Zepbound, Ozempic या Wegovy कहाँ लगाएँ: लेबल के अनुसार पेट, जाँघ या बाँह का ऊपरी हिस्सा। हर बार सटीक जगह क्यों बदलती है, और किन जगहों से बचें।"
  },
  "t": {
   "/ Injection sites": "/ इंजेक्शन साइट",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Dozify के साथ अपनी इंजेक्शन साइट और रोटेशन ट्रैक करें",
   "See how site rotation works in Dozify →": "देखें कि Dozify में साइट रोटेशन कैसे काम करता है →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify दर्ज करता है कि आपने किस जगह इंजेक्शन लगाया, रोटेशन में अगली जगह सुझाता है, और अगला डोज़ आने पर याद दिलाता है; यह सब ऑफ़लाइन काम करता है, आपके डिवाइस पर।"
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify दर्ज करता है कि आपने किस जगह इंजेक्शन लगाया, रोटेशन में अगली जगह सुझाता है, और अगला डोज़ आने पर याद दिलाता है; यह सब ऑफ़लाइन काम करता है, आपके डिवाइस पर।",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Mounjaro, Ozempic और दूसरे GLP-1 पेन कहाँ लगाएँ, और जगह कैसे बदलें",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Mounjaro ट्रैक कर रहे हैं? Mounjaro ट्रैकर ऐप देखें →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Ozempic ट्रैक कर रहे हैं? Ozempic ट्रैकर ऐप देखें →"
  }
 }

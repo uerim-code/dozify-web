@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Dose di GLP-1 saltata? Cosa dice ogni foglietto",
-  "description": "Cinque giorni per un prodotto, quattro per un altro, due per un terzo — e per uno va saltata. Cosa dicono le istruzioni di ogni GLP-1 su una dose in ritardo."
+  "title": "Mounjaro o Ozempic, dose dimenticata: cosa dice il foglietto",
+  "description": "Iniezione di Mounjaro, Zepbound, Ozempic o Wegovy dimenticata? La finestra per la dose in ritardo è di 4, 5 o 2 giorni secondo il prodotto. Foglietti citati."
  },
  "t": {
   "Missed a dose": "Dose saltata",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "Informazioni a scopo educativo, non consulenza medica. Dozify è un’app di monitoraggio personale, non un dispositivo medico. Questa pagina cita informazioni pubbliche sui farmaci e non raccomanda una dose, un calendario o una linea d’azione per nessuna persona. Segui sempre le istruzioni fornite con il tuo farmaco e le indicazioni di chi te lo prescrive. Se hai sintomi gravi, rivolgiti a un medico o chiama il numero di emergenza locale.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Di Ümit Can Erim · Pubblicato il 18 agosto 2026 · Aggiornato il 18 agosto 2026 · Fonti verificate il 18 agosto 2026 · <a href=\"/en/editorial-policy\">Come scriviamo queste guide</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Di Ümit Can Erim · Pubblicato il 18 agosto 2026 · Aggiornato il 18 agosto 2026 · Fonti verificate il 18 agosto 2026 · <a href=\"/en/editorial-policy\">Come scriviamo queste guide</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "Dose di Mounjaro, Zepbound, Ozempic o Wegovy dimenticata? Cosa dice ogni foglietto illustrativo",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Usi Mounjaro? Scopri l’app per Mounjaro →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Usi Ozempic? Scopri l’app per Ozempic →"
  }
 }

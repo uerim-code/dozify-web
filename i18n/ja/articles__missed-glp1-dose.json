@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1を打ち忘れたら？ 各添付文書に書かれていること",
-  "description": "ある製品は5日、別の製品は4日、3つ目は2日、そしてひとつは飛ばす。投与が遅れたときに各GLP-1の説明書に書かれていることを、そのまま引用して紹介します。"
+  "title": "マンジャロ・オゼンピックを打ち忘れたら｜添付文書の記載",
+  "description": "マンジャロ、ゼップバウンド、オゼンピック、ウゴービを打ち忘れたら？ 遅れた投与の期間は製品により4日、5日、2日。各添付文書の記載を出典つきで引用します。"
  },
  "t": {
   "Missed a dose": "打ち忘れ",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "教育目的の情報であり、医学的な助言ではありません。Dozifyは個人用の記録アプリであり、医療機器ではありません。このページは公開されているお薬の情報を引用したもので、特定の個人に対して用量、スケジュール、対応を推奨するものではありません。必ずお薬に付属の説明書と処方医の指示に従ってください。重い症状がある場合は、医療機関を受診するか、地域の救急番号に電話してください。",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "著者：Ümit Can Erim · 公開日 2026年8月18日 · 更新日 2026年8月18日 · 出典確認日 2026年8月18日 · <a href=\"/en/editorial-policy\">ガイドの作成方針</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "著者：Ümit Can Erim · 公開日 2026年8月18日 · 更新日 2026年8月18日 · 出典確認日 2026年8月18日 · <a href=\"/en/editorial-policy\">ガイドの作成方針</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "マンジャロ、ゼップバウンド、オゼンピック、ウゴービを打ち忘れたら？ 各添付文書に書かれていること",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "マンジャロを記録していますか？ マンジャロ記録アプリを見る →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "オゼンピックを記録していますか？ オゼンピック記録アプリを見る →"
  }
 }

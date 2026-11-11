@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "漏打一剂GLP-1？各说明书怎么说",
-  "description": "一种产品是五天，另一种是四天，第三种是两天——还有一种直接跳过。各种 GLP-1 自己的说明对迟用一剂怎么说，原文引用。"
+  "title": "忘打 Mounjaro（穆峰达）或 Ozempic？各说明书怎么说",
+  "description": "忘打 Mounjaro（穆峰达）、Zepbound、Ozempic（诺和泰）或 Wegovy（诺和盈）？迟用一剂的时限因产品而异：4 天、5 天或 2 天。逐一引用各说明书并附出处。"
  },
  "t": {
   "Missed a dose": "漏打一剂",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "科普信息，不构成医疗建议。Dozify 是一款个人记录应用，不是医疗器械。本页引用公开的药品信息，不为任何个人推荐剂量、时间表或治疗方案。请始终遵循药物随附的说明和你的处方医生的指示。如果症状严重，请就医或拨打当地急救电话。",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "作者：Ümit Can Erim · 发布于 2026 年 8 月 18 日 · 更新于 2026 年 8 月 18 日 · 来源核对于 2026 年 8 月 18 日 · <a href=\"/en/editorial-policy\">这些指南是如何撰写的</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "作者：Ümit Can Erim · 发布于 2026 年 8 月 18 日 · 更新于 2026 年 8 月 18 日 · 来源核对于 2026 年 8 月 18 日 · <a href=\"/en/editorial-policy\">这些指南是如何撰写的</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "漏打 Mounjaro（穆峰达）、Zepbound、Ozempic（诺和泰）或 Wegovy（诺和盈）？各说明书怎么说",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "在记录 Mounjaro（穆峰达）？查看穆峰达记录应用 →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "在记录 Ozempic（诺和泰）？查看诺和泰记录应用 →"
  }
 }

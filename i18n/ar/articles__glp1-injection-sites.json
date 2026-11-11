@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "مواضع حقن GLP-1: أين تحقن وكيف تبدّل الموضع",
-  "description": "البطن والفخذ وأعلى الذراع هي المواضع المعتمدة لحقن GLP-1. أيّها تختار، ولماذا يجب أن تتغيّر النقطة في كل مرة، وما الذي يجب تجنّبه."
+  "title": "أين تحقن مونجارو وأوزمبيك: المواضع وتبديلها",
+  "description": "أين تحقن مونجارو أو زيباوند أو أوزمبيك أو ويغوفي: البطن أو الفخذ أو أعلى الذراع بحسب النشرات. لماذا تتغيّر النقطة نفسها في كل مرة، وما الذي يجب تجنّبه."
  },
  "t": {
   "/ Injection sites": "/ مواضع الحقن",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "تتبّع مواضعك وتبديلها مع Dozify",
   "See how site rotation works in Dozify →": "تعرّف على طريقة تبديل المواضع في Dozify ←",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "يسجّل Dozify المنطقة التي حقنت فيها، ويقترح الموضع التالي في التبديل، ويذكّرك بموعد جرعتك القادمة؛ وكل ذلك يعمل دون إنترنت، على جهازك."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "يسجّل Dozify المنطقة التي حقنت فيها، ويقترح الموضع التالي في التبديل، ويذكّرك بموعد جرعتك القادمة؛ وكل ذلك يعمل دون إنترنت، على جهازك.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "أين تحقن مونجارو وأوزمبيك وأقلام GLP-1 الأخرى، وكيف تبدّل الموضع",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "تتابع مونجارو؟ اطّلع على تطبيق متابعة مونجارو ←",
+  "Tracking Ozempic? See the Ozempic tracker app →": "تتابع أوزمبيك؟ اطّلع على تطبيق متابعة أوزمبيك ←"
  }
 }

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1-injektionssteder: hvor du injicerer og skifter sted",
-  "description": "Mave, lår og overarm er de godkendte steder. Hvilket du skal vælge, hvorfor det præcise punkt skal skifte hver gang, og hvad du skal undgå."
+  "title": "Hvor skal man stikke Mounjaro og Ozempic? Steder og skift",
+  "description": "Hvor stikkes Mounjaro, Zepbound, Ozempic eller Wegovy? Mave, lår eller overarm ifølge indlægssedlen. Hvorfor punktet skifter hver gang, og hvad du bør undgå."
  },
  "t": {
   "/ Injection sites": "/ Injektionssteder",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Hold styr på dine steder &amp; din rotation med Dozify",
   "See how site rotation works in Dozify →": "Se, hvordan rotation af injektionssted fungerer i Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify registrerer, hvilket område du injicerede i, foreslår det næste sted i rotationen og minder dig om, hvornår din næste dosis skal tages; alt dette virker offline, på din enhed."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify registrerer, hvilket område du injicerede i, foreslår det næste sted i rotationen og minder dig om, hvornår din næste dosis skal tages; alt dette virker offline, på din enhed.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Hvor du injicerer Mounjaro, Ozempic og andre GLP-1-penne, og hvordan du skifter sted",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Registrerer du Mounjaro? Se Mounjaro app →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Registrerer du Ozempic? Se Ozempic app →"
  }
 }

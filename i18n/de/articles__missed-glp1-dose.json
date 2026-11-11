@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1-Dosis vergessen? Was jede Packungsbeilage sagt",
-  "description": "Fünf Tage bei einem Produkt, vier bei einem anderen, zwei bei einem dritten – und bei einem: auslassen. Was jede GLP-1-Anleitung zu einer späten Dosis sagt."
+  "title": "Mounjaro Spritze vergessen? Was jede Packungsbeilage sagt",
+  "description": "Mounjaro-, Zepbound-, Ozempic- oder Wegovy-Spritze vergessen? Das Zeitfenster für die späte Dosis: 4, 5 oder 2 Tage je nach Produkt. Jede Beilage zitiert."
  },
  "t": {
   "Missed a dose": "Dosis vergessen",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "Informationen zur Aufklärung, keine medizinische Beratung. Dozify ist eine persönliche Tracking-App, kein Medizinprodukt. Diese Seite zitiert öffentliche Arzneimittelinformationen und empfiehlt keiner einzelnen Person eine Dosis, einen Zeitplan oder ein Vorgehen. Halte dich immer an die Anweisungen, die deinem Medikament beiliegen, und an die Vorgaben deiner Ärztin oder deines Arztes. Bei schweren Symptomen such ärztliche Hilfe oder ruf den örtlichen Notruf an.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Von Ümit Can Erim · Veröffentlicht am 18. August 2026 · Aktualisiert am 18. August 2026 · Quellen geprüft am 18. August 2026 · <a href=\"/en/editorial-policy\">So entstehen diese Ratgeber</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Von Ümit Can Erim · Veröffentlicht am 18. August 2026 · Aktualisiert am 18. August 2026 · Quellen geprüft am 18. August 2026 · <a href=\"/en/editorial-policy\">So entstehen diese Ratgeber</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "Mounjaro-, Zepbound-, Ozempic- oder Wegovy-Dosis vergessen? Was jede Packungsbeilage sagt",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Du nutzt Mounjaro? Zur Mounjaro Tagebuch App →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Du nutzt Ozempic? Zur Ozempic Tagebuch App →"
  }
 }

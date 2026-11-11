@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1 Einstichstellen: Wo spritzen und wie rotieren",
-  "description": "Bauch, Oberschenkel und Oberarm sind die zugelassenen Stellen für die Abnehmspritze. Welche du wählst, warum die Stelle wechseln muss und was du meidest."
+  "title": "Mounjaro Einstichstelle wechseln: wo spritzen, wie rotieren",
+  "description": "Wo Mounjaro, Zepbound, Ozempic oder Wegovy spritzen: laut Beilage Bauch, Oberschenkel oder Oberarm. Warum die Stelle jedes Mal wechselt und was du meidest."
  },
  "t": {
   "/ Injection sites": "/ Einstichstellen",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Einstichstellen &amp; Rotation mit Dozify tracken",
   "See how site rotation works in Dozify →": "So funktioniert die Rotation der Einstichstellen in Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify hält fest, in welchen Bereich du gespritzt hast, schlägt die nächste Stelle in der Rotation vor und erinnert dich, wenn die nächste Dosis fällig ist; all das funktioniert offline, auf deinem Gerät."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify hält fest, in welchen Bereich du gespritzt hast, schlägt die nächste Stelle in der Rotation vor und erinnert dich, wenn die nächste Dosis fällig ist; all das funktioniert offline, auf deinem Gerät.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Wo du Mounjaro, Ozempic und andere GLP-1-Pens spritzt und wie du die Stelle wechselst",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Du nutzt Mounjaro? Zur Mounjaro Tagebuch App →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Du nutzt Ozempic? Zur Ozempic Tagebuch App →"
  }
 }

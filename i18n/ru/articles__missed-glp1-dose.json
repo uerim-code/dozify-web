@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Пропустили дозу GLP-1? Что говорит каждая инструкция",
-  "description": "Пять дней для одного препарата, четыре для другого, два для третьего, а для одного — просто пропустить. Что говорит инструкция каждого GLP-1, цитатами."
+  "title": "Пропустили укол Мунджаро или Оземпика? Что в инструкциях",
+  "description": "Забыли укол Мунджаро, Зепбаунда, Оземпика или Вегови? Окно для поздней дозы — 4, 5 или 2 дня в зависимости от препарата. Цитаты из инструкций с источниками."
  },
  "t": {
   "Missed a dose": "Пропущенная доза",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "Образовательная информация, а не медицинский совет. Dozify — приложение для личного учёта, а не медицинское изделие. На этой странице цитируется общедоступная информация о препаратах; она не рекомендует дозу, график или порядок действий кому-либо лично. Всегда следуйте инструкции, прилагаемой к вашему препарату, и указаниям врача. При тяжёлых симптомах обратитесь за медицинской помощью или позвоните в местную службу экстренной помощи.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Автор: Ümit Can Erim · Опубликовано 18 августа 2026 · Обновлено 18 августа 2026 · Источники проверены 18 августа 2026 · <a href=\"/en/editorial-policy\">Как пишутся эти статьи</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Автор: Ümit Can Erim · Опубликовано 18 августа 2026 · Обновлено 18 августа 2026 · Источники проверены 18 августа 2026 · <a href=\"/en/editorial-policy\">Как пишутся эти статьи</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "Пропустили укол Мунджаро, Зепбаунда, Оземпика или Вегови? Что говорит каждая инструкция",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Ведёте учёт Мунджаро? Посмотрите приложение для Мунджаро →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Ведёте учёт Оземпика? Посмотрите приложение для Оземпика →"
  }
 }

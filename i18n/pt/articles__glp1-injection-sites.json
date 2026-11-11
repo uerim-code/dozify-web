@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Locais de injeção GLP-1: onde injetar e como alternar",
-  "description": "Abdómen, coxa e parte superior do braço são os locais aprovados. Qual escolher, porque é que o ponto exato tem de mudar de cada vez e o que evitar."
+  "title": "Mounjaro e Ozempic onde aplicar: locais e alternância",
+  "description": "Onde aplicar Mounjaro, Zepbound, Ozempic ou Wegovy: abdómen, coxa ou parte superior do braço, segundo os folhetos. Porque é que o ponto muda e o que evitar."
  },
  "t": {
   "/ Injection sites": "/ Locais de injeção",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Registe os seus locais e a rotação com o Dozify",
   "See how site rotation works in Dozify →": "Ver como funciona a rotação de locais no Dozify →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "O Dozify regista a zona em que injetou, sugere o próximo local na rotação e lembra-o quando a próxima dose está a chegar; tudo isto funciona offline, no seu dispositivo."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "O Dozify regista a zona em que injetou, sugere o próximo local na rotação e lembra-o quando a próxima dose está a chegar; tudo isto funciona offline, no seu dispositivo.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Onde injetar Mounjaro, Ozempic e outras canetas GLP-1, e como alternar",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Usa Mounjaro? Veja o aplicativo Mounjaro →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Usa Ozempic? Veja o aplicativo Ozempic →"
  }
 }

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1-dosis gemist? Wat elke bijsluiter zegt",
-  "description": "Vijf dagen bij het ene product, vier bij een ander, twee bij een derde — en bij één: overslaan. Wat de instructies van elke GLP-1 zeggen over een late dosis."
+  "title": "Mounjaro of Ozempic vergeten te prikken? De bijsluiters",
+  "description": "Mounjaro, Zepbound, Ozempic of Wegovy vergeten te prikken? Het venster voor een late dosis is 4, 5 of 2 dagen. Elke bijsluiter geciteerd, met bronnen."
  },
  "t": {
   "Missed a dose": "Dosis gemist",
@@ -43,6 +43,9 @@
   "Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page quotes public drug information and does not recommend a dose, a schedule or a course of action for any individual. Always follow the instructions that came with your medication and your prescriber's directions. If you have severe symptoms, seek medical care or call your local emergency number.": "Informatie ter educatie, geen medisch advies. Dozify is een persoonlijke app om dingen bij te houden, geen medisch hulpmiddel. Deze pagina citeert openbare geneesmiddeleninformatie en beveelt voor niemand een dosis, schema of handelwijze aan. Volg altijd de instructies die bij je medicijn zitten en de aanwijzingen van je voorschrijver. Heb je ernstige klachten, zoek dan medische hulp of bel je lokale alarmnummer.",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a619057.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide (oral)</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>": "<a href=\"https://medlineplus.gov/druginfo/meds/a611003.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Liraglutide Injection</a>",
-  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Door Ümit Can Erim · Gepubliceerd 18 augustus 2026 · Bijgewerkt 18 augustus 2026 · Bronnen gecontroleerd 18 augustus 2026 · <a href=\"/en/editorial-policy\">Hoe deze gidsen worden geschreven</a>"
+  "By Ümit Can Erim · Published 18 August 2026 · Updated 18 August 2026 · Sources checked 18 August 2026 · <a href=\"/en/editorial-policy\">How these guides are written</a>": "Door Ümit Can Erim · Gepubliceerd 18 augustus 2026 · Bijgewerkt 18 augustus 2026 · Bronnen gecontroleerd 18 augustus 2026 · <a href=\"/en/editorial-policy\">Hoe deze gidsen worden geschreven</a>",
+  "Missed a Mounjaro, Zepbound, Ozempic or Wegovy dose? What each leaflet says": "Mounjaro-, Zepbound-, Ozempic- of Wegovy-dosis gemist? Wat elke bijsluiter zegt",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Houd je Mounjaro bij? Bekijk de Mounjaro-trackerapp →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Houd je Ozempic bij? Bekijk de Ozempic-trackerapp →"
  }
 }

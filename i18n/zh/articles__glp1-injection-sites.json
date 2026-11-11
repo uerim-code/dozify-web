@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "GLP-1注射部位：在哪里注射及如何轮换",
-  "description": "腹部、大腿和上臂是获批的 GLP-1 注射部位。该选哪里、为什么每次的具体注射点都必须变换，以及哪些皮肤和位置应该避开。"
+  "title": "Mounjaro（穆峰达）注射部位：打在哪里、如何轮换",
+  "description": "Mounjaro（穆峰达）、Zepbound、Ozempic（诺和泰）或 Wegovy（诺和盈）打在哪里？按说明书可选腹部、大腿或上臂。为什么每次具体位置都要变换，以及应避开哪些地方。"
  },
  "t": {
   "/ Injection sites": "/ 注射部位",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "用 Dozify 记录注射部位与轮换",
   "See how site rotation works in Dozify →": "了解 Dozify 中的部位轮换如何运作 →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify 记录你注射的区域，建议轮换中的下一个部位，并在下一剂到期时提醒你；所有这些都可离线使用，在你的设备上完成。"
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify 记录你注射的区域，建议轮换中的下一个部位，并在下一剂到期时提醒你；所有这些都可离线使用，在你的设备上完成。",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Mounjaro（穆峰达）、Ozempic（诺和泰）等 GLP-1 注射笔打在哪里，以及如何轮换",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "在记录 Mounjaro（穆峰达）？查看穆峰达记录应用 →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "在记录 Ozempic（诺和泰）？查看诺和泰记录应用 →"
  }
 }

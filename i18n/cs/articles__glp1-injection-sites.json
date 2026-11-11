@@ -1,7 +1,7 @@
 {
  "meta": {
-  "title": "Místa vpichu GLP-1: kam píchat a jak je střídat",
-  "description": "Schválenými místy jsou břicho, stehno a horní část paže. Které zvolit, proč se přesné místo musí pokaždé měnit a čemu se vyhnout."
+  "title": "Kam píchat Mounjaro a Ozempic: místa vpichu a střídání",
+  "description": "Kam píchat Mounjaro, Zepbound, Ozempic nebo Wegovy: podle příbalových informací do břicha, stehna nebo paže. Proč se přesné místo vždy mění a čemu se vyhnout."
  },
  "t": {
   "/ Injection sites": "/ Místa vpichu",
@@ -54,6 +54,9 @@
   "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>": "<a href=\"https://medlineplus.gov/ency/article/007430.htm\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Injection site care</a>",
   "Track your sites &amp; rotation with Dozify": "Sleduj místa vpichu a jejich střídání s Dozify",
   "See how site rotation works in Dozify →": "Podívej se, jak v Dozify funguje střídání míst →",
-  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify zaznamenává, do které oblasti sis píchl(a), navrhne další místo v pořadí a připomene ti, kdy je na řadě další dávka; to vše funguje offline, ve tvém zařízení."
+  "Dozify logs which area you injected, suggests the next site in rotation, and reminds you when your next dose is due; all of this works offline, on your device.": "Dozify zaznamenává, do které oblasti sis píchl(a), navrhne další místo v pořadí a připomene ti, kdy je na řadě další dávka; to vše funguje offline, ve tvém zařízení.",
+  "Where to inject Mounjaro, Ozempic and other GLP-1 pens, and how to rotate": "Kam píchat Mounjaro, Ozempic a další pera GLP-1 a jak místa střídat",
+  "Tracking Mounjaro? See the Mounjaro tracker app →": "Sleduješ Mounjaro? Podívej se na aplikaci pro Mounjaro →",
+  "Tracking Ozempic? See the Ozempic tracker app →": "Sleduješ Ozempic? Podívej se na aplikaci pro Ozempic →"
  }
 }
