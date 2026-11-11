@@ -31,6 +31,10 @@ SITE_ID = f"{SITE}/#website"
 APP_ID = f"{SITE}/#app"
 
 APP_STORE_URL = "https://apps.apple.com/app/dozify/id6764325653"
+# sameAs lists only profiles that exist and that we control or that describe
+# us: the App Store listing. No social accounts are listed because Dozify has
+# none; an invented or abandoned profile would be a false identity claim.
+SAME_AS = ["https://apps.apple.com/app/id6764325653"]
 AUTHOR_ID = f"{SITE}/#author"
 AUTHOR_NAME = "Ümit Can Erim"
 OG_IMAGE = f"{SITE}/og-image.png"
@@ -49,7 +53,22 @@ LANDING = {
     "glp1-pill-tracker",
     "glp1-medication-level",
     "why",
+    "mounjaro-tracker-app",
+    "ozempic-tracker-app",
+    "zepbound-tracker-app",
 }
+
+# Comparison pages: facts about other apps, read on a stated date. They carry
+# the same byline and dates as the articles (who wrote it, when the listings
+# were read) so a reader, or an answer engine, can judge how fresh they are.
+COMPARE = {
+    "best-glp1-tracker-apps",
+    "meagain-alternative",
+    "pep-alternative",
+}
+
+# Pages whose first table lists the compared apps; that order becomes ItemList.
+ITEM_LIST = {"best-glp1-tracker-apps"}
 
 LABEL = {
     "home": {"en": "Home", "tr": "Ana sayfa"},
@@ -170,6 +189,7 @@ def _organization() -> dict:
         "name": "Dozify",
         "url": SITE + "/",
         "logo": {"@type": "ImageObject", "url": OG_IMAGE, "width": 1200, "height": 630},
+        "sameAs": SAME_AS,
     }
 
 
@@ -197,6 +217,7 @@ def _application(lang: str, description: str) -> dict:
         "url": f"{SITE}/{lang}",
         "downloadUrl": APP_STORE_URL,
         "installUrl": APP_STORE_URL,
+        "sameAs": SAME_AS,
         "description": description,
         "publisher": {"@id": ORG_ID},
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
@@ -211,6 +232,35 @@ def _breadcrumb(url: str, lang: str, trail: list[tuple[str, str]]) -> dict:
         "itemListElement": [
             {"@type": "ListItem", "position": i, "name": name, "item": item}
             for i, (name, item) in enumerate(trail, start=1)
+        ],
+    }
+
+
+def visible_app_list(page: str) -> list[tuple[str, str]]:
+    """(name, url) for each row of the page's first table, in the order shown.
+
+    Read off the page so the ItemList can never list an app, or an order, that
+    the visitor does not see. A row without a link is Dozify's own.
+    """
+    m = re.search(r"<table\b.*?</table>", page, re.S)
+    if not m:
+        return []
+    rows = []
+    for cell in re.findall(r'<th scope="row"[^>]*>(.*?)</th>', m.group(0), re.S):
+        href = re.search(r'href="([^"]+)"', cell)
+        rows.append((_text(cell), href.group(1) if href else APP_STORE_URL))
+    return rows
+
+
+def _item_list(url: str, apps: list[tuple[str, str]]) -> dict:
+    return {
+        "@type": "ItemList",
+        "@id": f"{url}#apps",
+        "numberOfItems": len(apps),
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name, "url": link}
+            for i, (name, link) in enumerate(apps, start=1)
         ],
     }
 
@@ -232,6 +282,7 @@ def build_graph(
     is_article = en_slug.startswith("articles/")
     is_article_index = en_slug == "articles"
     is_landing = en_slug in LANDING
+    is_compare = en_slug in COMPARE
 
     home_url = f"{SITE}/{lang}"
     name = heading(page) or title
@@ -278,6 +329,21 @@ def build_graph(
     elif is_home or is_landing:
         node["mainEntity"] = {"@id": APP_ID}
 
+    if is_compare:
+        facts = source_facts(source_html)
+        node["author"] = {"@id": AUTHOR_ID}
+        node["publisher"] = {"@id": ORG_ID}
+        if "datePublished" in facts:
+            node["datePublished"] = facts["datePublished"]
+            node["dateModified"] = facts.get("dateModified", facts["datePublished"])
+        if "lastReviewed" in facts:
+            # The day the listings were read. Not a clinical review; see below.
+            node["lastReviewed"] = facts["lastReviewed"]
+        if en_slug in ITEM_LIST:
+            apps = visible_app_list(page)
+            if apps:
+                node["mainEntity" if "mainEntity" not in node else "hasPart"] = {"@id": f"{url}#apps"}
+
     if is_article:
         facts = source_facts(source_html)
         node["headline"] = name or title
@@ -296,11 +362,15 @@ def build_graph(
             node["citation"] = facts["citation"]
 
     graph: list[dict] = [_organization(), _website(lang)]
-    if is_article:
+    if is_article or is_compare:
         graph.append(_author(lang))
     if is_home or is_landing:
         graph.append(_application(lang, home_description))
     graph.append(node)
+    if is_compare and en_slug in ITEM_LIST:
+        apps = visible_app_list(page)
+        if apps:
+            graph.append(_item_list(url, apps))
     if len(trail) > 1:
         graph.append(_breadcrumb(url, lang, trail))
 

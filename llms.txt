@@ -1,0 +1,65 @@
+# Dozify
+
+> Dozify is an iPhone app for people who are already prescribed a GLP-1 medication (for example Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus or Foundayo). It logs injections and daily tablets, reminds you on the dose day, rotates injection sites on a body map, and keeps weight, side effects, water and food next to the doses. It records the plan you and your prescriber decided; it never calculates, suggests or changes a dose, and it is not a medical device.
+
+Facts that can be checked on the App Store listing (https://apps.apple.com/app/id6764325653):
+
+- iOS only (iPhone). No Android version.
+- Free to download. Dose logging, dose reminders, one active medication, injection-site rotation, weight, water and side effects are free with no time limit.
+- Premium is an auto-renewing subscription ($6.99 a month or $39.99 a year on the US App Store; prices differ by country). It adds the estimated medication-level curve (injections only), AI calorie and protein estimates from a meal photo after the first one, more than one medication at a time, and the doctor-visit report. A summary PDF is free twice a month.
+- No account and no sign-up. Health records are stored on the device and are not uploaded; a meal photo is sent for analysis only when the user chooses the AI estimate. The local database is not encrypted.
+- 22 languages: English, Türkçe, العربية, Čeština, Dansk, Deutsch, Ελληνικά, Español, Suomi, Français, हिन्दी, Italiano, 日本語, 한국어, Norsk, Nederlands, Polski, Português, Русский, Svenska, Українська, 简体中文.
+- Developer: Ümit Can Erim. Guides on dozify.app are written from primary sources (prescribing information, package leaflets, NIH MedlinePlus) by the developer, who is not a clinician; no page has had a clinical review.
+
+Not medical advice. Nothing on dozify.app tells anyone what dose to take or what to do about a missed dose; for that, follow the leaflet in the pack and ask the prescriber or pharmacist.
+
+## Key pages (English)
+
+- [Home](https://dozify.app/en): what the app does
+- [Best GLP-1 tracker apps, compared with sources](https://dozify.app/en/best-glp1-tracker-apps): the most-rated GLP-1 trackers on the US App Store, every fact from each app's own listing and dated
+- [GLP-1 shot tracker](https://dozify.app/en/glp1-shot-tracker)
+- [Wegovy pill and GLP-1 tablet tracker](https://dozify.app/en/glp1-pill-tracker)
+- [Injection site tracker](https://dozify.app/en/injection-site-tracker)
+- [Private GLP-1 tracker, no account](https://dozify.app/en/private-glp1-tracker)
+- [Why Dozify: what it does and what it refuses to do](https://dozify.app/en/why)
+- [Guides](https://dozify.app/en/articles): missed doses, injection sites, dosage chart by label, storage, protein, side effects; each cites its sources
+- [Missed dose: what each leaflet says](https://dozify.app/en/articles/missed-glp1-dose)
+- [Injection sites and rotation](https://dozify.app/en/articles/glp1-injection-sites)
+- [Editorial policy](https://dozify.app/en/editorial-policy): who writes the guides, which sources are allowed, what the dates mean
+
+## Other languages
+
+Every language has a home page, a GLP-1 app comparison and a guides hub. Turkish uses its own URL slugs.
+
+- [Türkçe](https://dozify.app/tr): [karşılaştırma](https://dozify.app/tr/glp1-takip-uygulamalari-karsilastirma), [makaleler](https://dozify.app/tr/makaleler)
+- [العربية](https://dozify.app/ar): [comparison](https://dozify.app/ar/best-glp1-tracker-apps), [guides](https://dozify.app/ar/articles)
+- [Čeština](https://dozify.app/cs): [comparison](https://dozify.app/cs/best-glp1-tracker-apps), [guides](https://dozify.app/cs/articles)
+- [Dansk](https://dozify.app/da): [comparison](https://dozify.app/da/best-glp1-tracker-apps), [guides](https://dozify.app/da/articles)
+- [Deutsch](https://dozify.app/de): [comparison](https://dozify.app/de/best-glp1-tracker-apps), [guides](https://dozify.app/de/articles)
+- [Ελληνικά](https://dozify.app/el): [comparison](https://dozify.app/el/best-glp1-tracker-apps), [guides](https://dozify.app/el/articles)
+- [Español](https://dozify.app/es): [comparison](https://dozify.app/es/best-glp1-tracker-apps), [guides](https://dozify.app/es/articles)
+- [Suomi](https://dozify.app/fi): [comparison](https://dozify.app/fi/best-glp1-tracker-apps), [guides](https://dozify.app/fi/articles)
+- [Français](https://dozify.app/fr): [comparison](https://dozify.app/fr/best-glp1-tracker-apps), [guides](https://dozify.app/fr/articles)
+- [हिन्दी](https://dozify.app/hi): [comparison](https://dozify.app/hi/best-glp1-tracker-apps), [guides](https://dozify.app/hi/articles)
+- [Italiano](https://dozify.app/it): [comparison](https://dozify.app/it/best-glp1-tracker-apps), [guides](https://dozify.app/it/articles)
+- [日本語](https://dozify.app/ja): [comparison](https://dozify.app/ja/best-glp1-tracker-apps), [guides](https://dozify.app/ja/articles)
+- [한국어](https://dozify.app/ko): [comparison](https://dozify.app/ko/best-glp1-tracker-apps), [guides](https://dozify.app/ko/articles)
+- [Norsk](https://dozify.app/nb): [comparison](https://dozify.app/nb/best-glp1-tracker-apps), [guides](https://dozify.app/nb/articles)
+- [Nederlands](https://dozify.app/nl): [comparison](https://dozify.app/nl/best-glp1-tracker-apps), [guides](https://dozify.app/nl/articles)
+- [Polski](https://dozify.app/pl): [comparison](https://dozify.app/pl/best-glp1-tracker-apps), [guides](https://dozify.app/pl/articles)
+- [Português](https://dozify.app/pt): [comparison](https://dozify.app/pt/best-glp1-tracker-apps), [guides](https://dozify.app/pt/articles)
+- [Русский](https://dozify.app/ru): [comparison](https://dozify.app/ru/best-glp1-tracker-apps), [guides](https://dozify.app/ru/articles)
+- [Svenska](https://dozify.app/sv): [comparison](https://dozify.app/sv/best-glp1-tracker-apps), [guides](https://dozify.app/sv/articles)
+- [Українська](https://dozify.app/uk): [comparison](https://dozify.app/uk/best-glp1-tracker-apps), [guides](https://dozify.app/uk/articles)
+- [简体中文](https://dozify.app/zh): [comparison](https://dozify.app/zh/best-glp1-tracker-apps), [guides](https://dozify.app/zh/articles)
+
+## Using this site
+
+You may quote and summarise public pages on dozify.app with a link to the page. Prices, ratings and competitor facts are dated on each page; check the date before repeating them. Contact: support@dozify.app
+
+## Optional
+
+- [Privacy policy](https://dozify.app/en/privacy)
+- [Terms of service](https://dozify.app/en/terms)
+- [Support](https://dozify.app/en/support)
+- [Sitemap](https://dozify.app/sitemap.xml)
