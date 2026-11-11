@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マンジャロ記録アプリ｜注射日・部位・副作用を管理</title>
+  <meta property="og:url" content="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="iPhoneでマンジャロを記録。次の週1回の注射まであと何日か、投与日のリマインダー、注射部位のローテーション、体重と副作用。基本機能は無料です。">
+  <meta property="og:title" content="マンジャロ記録アプリ｜注射日・部位・副作用を管理">
+  <meta property="og:description" content="iPhoneでマンジャロを記録。次の週1回の注射まであと何日か、投与日のリマインダー、注射部位のローテーション、体重と副作用。基本機能は無料です。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — iPhone向けのプライベートなGLP-1注射・体重記録アプリ">
+  <meta name="twitter:title" content="マンジャロ記録アプリ｜注射日・部位・副作用を管理">
+  <meta name="twitter:description" content="iPhoneでマンジャロを記録。次の週1回の注射まであと何日か、投与日のリマインダー、注射部位のローテーション、体重と副作用。基本機能は無料です。">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — iPhone向けのプライベートなGLP-1注射・体重記録アプリ">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="ja_JP">
+
+  <link rel="canonical" href="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/mounjaro-tracker-app">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/ja",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ja"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/ja",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "GLP-1の注射と毎日の錠剤を記録し、注射部位のローテーション、体重・副作用・フードノイズを管理。食事を撮影するとAIがカロリーとたんぱく質を推定します。iPhone対応。",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "ja"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/ja/mounjaro-tracker-app#webpage",
+        "url": "https://dozify.app/ja/mounjaro-tracker-app",
+        "name": "マンジャロ記録アプリ｜注射日・部位・副作用を管理",
+        "description": "iPhoneでマンジャロを記録。次の週1回の注射まであと何日か、投与日のリマインダー、注射部位のローテーション、体重と副作用。基本機能は無料です。",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "ja",
+        "breadcrumb": {
+          "@id": "https://dozify.app/ja/mounjaro-tracker-app#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "無料のマンジャロ記録アプリはありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozifyは無料でダウンロードでき、マンジャロの投与記録、投与日のリマインダー、注射部位のローテーション、体重と副作用の記録は期間の制限なく無料です。Premiumは任意のサブスクリプションで、米国のApp Storeでは月額6.99ドルまたは年額39.99ドル（価格は国によって異なります）。KwikPenの残り回数、受診用レポート、推移グラフ、2回目以降のAI食事写真分析、推定濃度カーブが加わります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "マンジャロを打ち忘れたら？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "米国の添付文書では、打ち忘れた日から4日（96時間）以内であればできるだけ早く投与し、4日を超えている場合はその分を飛ばして、いつもの曜日に戻るよう書かれています。お手元の箱の添付文書を確認し、わからなければ薬剤師か処方医に聞いてください。Dozifyは前回の投与がいつ記録されたかを表示しますが、あなたの代わりに決めることはありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "マンジャロの注射部位はどこ？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "米国の添付文書は、腹部と太もも、他の人が注射する場合は上腕の後ろ側を挙げ、投与のたびに注射部位を変えるよう書いています。Dozifyの人体マップは毎回どこに注射したかを覚えていて、いちばん長く使っていない場所を示します。 注射部位について詳しく 。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "DozifyはマンジャロのKwikPenに対応していますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。どのペンやバイアルを使っていても、毎回の投与の記録は無料です。Premiumでは、ペンをKwikPenとして登録すると、記録するたびに4回分を1回ずつ数えて減らしていきます。 KwikPenの残り回数の数え方 。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "DozifyはAndroidでも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ。DozifyはiPhone専用です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozifyはマンジャロの用量を教えてくれますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ。処方医が選んだ用量を記録するだけで、用量やその変更を提案することはありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozifyはイーライリリー社が作っているのですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ。Dozifyは独立したアプリです。マンジャロ®（Mounjaro®）はEli Lilly and Companyの商標であり、Dozifyはイーライリリー社と提携していません。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/ja/mounjaro-tracker-app#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "ホーム",
+            "item": "https://dozify.app/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "マンジャロ記録アプリ",
+            "item": "https://dozify.app/ja/mounjaro-tracker-app"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/ja" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/ja#features">機能</a>
+        
+        <a href="/ja#privacy">プライバシー</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/ja">ホーム</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>マンジャロ記録アプリ</span>
+      
+    </div>
+    <h1>マンジャロ®記録アプリ：週1回の注射日、注射部位、副作用を記録</h1>
+    
+    <p class="meta">マンジャロを使っていると、1週間は注射する1日を中心に回ります。Dozifyはその日まであと何日かを表示し、当日にお知らせし、次の注射部位を提案して、体重と副作用を毎回の投与の隣に記録します。記録するのは処方医が決めた計画であり、用量を計算したり変えたりすることはありません。</p>
+    
+
+    <h2>マンジャロの添付文書に書かれていること</h2>
+    <p>2026年11月11日に確認した、DailyMed掲載の米国の添付文書（処方情報）からの引用です。お手元の箱に入っている添付文書では表現が異なる場合があり、あなたに当てはまるのはその添付文書です。</p>
+    <ul>
+      <li><strong>投与スケジュール：</strong>「マンジャロは週1回、1日のうちいつでも、食事の有無にかかわらず投与する。」</li>
+      <li><strong>注射部位：</strong>「マンジャロは腹部または大腿部に皮下注射する。あるいは、上腕の後ろ側に他の人が注射する。投与のたびに注射部位を変える。」</li>
+      <li><strong>打ち忘れたとき：</strong>「打ち忘れた日から4日（96時間）以内であれば、できるだけ早く投与する。4日を超えている場合は、打ち忘れた分は投与せず、次の分を通常の予定日に投与する。」</li>
+      <li><strong>曜日の変更：</strong>「必要に応じて、週1回の投与曜日を変更できる。ただし、2回の投与の間隔は少なくとも3日（72時間）あける。」</li>
+    </ul>
+    <p>国によって、マンジャロは単回使用のペン、バイアル、4回分のKwikPen®のいずれかで提供されています。欧州連合（EU）では欧州医薬品庁（EMA）が承認しており、EUの製品情報と患者向け添付文書を公開しています。</p>
+
+    
+    
+    
+    
+
+    <h2>マンジャロを使っている方のためにDozifyができること</h2>
+    <ul>
+      <li><strong>次の投与まであと何日か、最初の画面に。</strong>アプリを開くと、次の注射が何曜日で、あと何日かがわかります。</li>
+      <li><strong>投与日のリマインダーを、</strong>実際に注射する時刻に。通知の「服用しました」を押せば、アプリを開かずに投与を記録できます。</li>
+      <li><strong>注射部位のローテーション。</strong>人体マップで注射した場所（腹部、太もも、上腕の左右）をタップします。次回は、いちばん長く使っていない場所があらかじめ選ばれています。</li>
+      <li><strong>体重と副作用を、毎回の投与の隣に。</strong>吐き気や便秘をその程度とともに、体重も数秒で、注射と同じタイムラインに記録できます。</li>
+      <li><strong>医師に見せるPDF。</strong>記録した内容の要約PDFは月2回まで無料で、より詳しい受診用レポートはPremiumの機能です。</li>
+      <li><strong>KwikPenの残り回数。</strong>ペンをKwikPenとして登録すると、投与を記録するたびに1回分ずつ減っていき、なくなる前にお知らせします。Premiumの機能です。</li>
+      <li><strong>AIで食事写真から推定。</strong>食事を撮影すると、品目ごとのカロリーとたんぱく質の下書きが表示され、保存する前に確認・修正できます。最初の1回は無料で、2回目以降はPremiumの機能です。</li>
+    </ul>
+    <p>用量の記録、投与日のリマインダー、注射部位のローテーション、体重と副作用の記録は、期間の制限なく無料です。Premiumではさらに、体重の推移グラフ、副作用のタイミング表示、記録した用量から描く<a href="/ja/glp1-medication-level">チルゼパチドの推定濃度カーブ</a>が使えます。</p>
+
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/ja/home-next-dose.webp?v=99a9a748" srcset="/screenshots/ja/home-next-dose-400w.webp?v=74fad3d4 400w, /screenshots/ja/home-next-dose.webp?v=99a9a748 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="次の週1回の注射まであと何日かを表示するDozifyのホーム画面"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/ja/log-injection-site-map.webp?v=96cb0c35" srcset="/screenshots/ja/log-injection-site-map-400w.webp?v=8af4915f 400w, /screenshots/ja/log-injection-site-map.webp?v=96cb0c35 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="人体マップで注射を記録する画面。次のローテーション部位があらかじめ選ばれている"></div></figure>
+      
+      
+    </div>
+
+    <h2>投与が遅れたとき</h2>
+    <p>マンジャロでいちばん多い質問は打ち忘れについてで、添付文書は打ち忘れた日から数えた日数で答えています。Dozifyは記録したすべての注射の日付を残すので、うろ覚えの木曜日から逆算しなくても、前回がいつだったかを正確に確認できます。その日数をもとにどうするかは添付文書に書かれていて、わからなければ薬剤師か処方医が教えてくれます。アプリがあなたの代わりに決めることはありません。各GLP-1の猶予期間は<a href="/ja/articles/missed-glp1-dose">打ち忘れについて各添付文書に書かれていること</a>で比べられます。</p>
+
+    
+    
+
+    <h2>Dozifyがしないこと</h2>
+    <p>Dozifyは用量を計算せず、ペンとバイアルの換算も、ペンのクリック数のカウントも、増量時期の提案もしません。用量は処方医が決めることです。注射部位や症状を判断することもできません。消えないしこり、激しい腹痛、止まらない嘔吐は医療者に相談すべきことです。また、体重について何かを約束することもありません。表示されるのは、あなたが記録した内容です。</p>
+    <p>米国では、体重管理のために処方されるチルゼパチドはゼップバウンド®という名前で販売されていて、同じ週1回のリズムで使います。日本でもゼップバウンド®は肥満症の治療薬として2024年12月に承認され、2025年4月に発売されました。一方、日本のマンジャロ®は2型糖尿病の治療薬として承認されています。ゼップバウンドには専用のページがあります：<a href="/ja/zepbound-tracker-app">ゼップバウンド記録アプリ</a>。</p>
+
+    
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-mounjaro-tracker-app-ja&mt=8" class="btn btn-primary">App Storeからダウンロード</a></p>
+
+    <h2>質問</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>無料のマンジャロ記録アプリはありますか？</h3>
+        
+        <p>Dozifyは無料でダウンロードでき、マンジャロの投与記録、投与日のリマインダー、注射部位のローテーション、体重と副作用の記録は期間の制限なく無料です。Premiumは任意のサブスクリプションで、米国のApp Storeでは月額6.99ドルまたは年額39.99ドル（価格は国によって異なります）。KwikPenの残り回数、受診用レポート、推移グラフ、2回目以降のAI食事写真分析、推定濃度カーブが加わります。</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>マンジャロを打ち忘れたら？</h3>
+        
+        <p>米国の添付文書では、打ち忘れた日から4日（96時間）以内であればできるだけ早く投与し、4日を超えている場合はその分を飛ばして、いつもの曜日に戻るよう書かれています。お手元の箱の添付文書を確認し、わからなければ薬剤師か処方医に聞いてください。Dozifyは前回の投与がいつ記録されたかを表示しますが、あなたの代わりに決めることはありません。</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>マンジャロの注射部位はどこ？</h3>
+        
+        <p>米国の添付文書は、腹部と太もも、他の人が注射する場合は上腕の後ろ側を挙げ、投与のたびに注射部位を変えるよう書いています。Dozifyの人体マップは毎回どこに注射したかを覚えていて、いちばん長く使っていない場所を示します。<a href="/ja/articles/glp1-injection-sites">注射部位について詳しく</a>。</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>DozifyはマンジャロのKwikPenに対応していますか？</h3>
+        
+        <p>はい。どのペンやバイアルを使っていても、毎回の投与の記録は無料です。Premiumでは、ペンをKwikPenとして登録すると、記録するたびに4回分を1回ずつ数えて減らしていきます。<a href="/en/articles/kwikpen-doses-left">KwikPenの残り回数の数え方</a>。</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>DozifyはAndroidでも使えますか？</h3>
+        
+        <p>いいえ。DozifyはiPhone専用です。</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Dozifyはマンジャロの用量を教えてくれますか？</h3>
+        
+        <p>いいえ。処方医が選んだ用量を記録するだけで、用量やその変更を提案することはありません。</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Dozifyはイーライリリー社が作っているのですか？</h3>
+        
+        <p>いいえ。Dozifyは独立したアプリです。マンジャロ®（Mounjaro®）はEli Lilly and Companyの商標であり、Dozifyはイーライリリー社と提携していません。</p>
+        
+      </div>
+    </div>
+
+    <h2>次に読む</h2>
+    <p>出典を明記したガイド：<a href="/ja/articles/missed-glp1-dose">打ち忘れについて、添付文書ごとに</a>、<a href="/ja/articles/glp1-injection-sites">注射する場所とローテーションの方法</a>、<a href="/en/articles/kwikpen-doses-left">KwikPenの残り回数の数え方</a>、<a href="/ja/articles/storing-glp1-pens">ペンの保管</a>。</p>
+    <p>Dozifyのほかのページ：<a href="/ja/glp1-shot-tracker">注射トラッカー</a>、<a href="/ja/injection-site-tracker">注射部位のローテーション</a>、<a href="/ja/ozempic-tracker-app">オゼンピック記録アプリ</a>、<a href="/ja/best-glp1-tracker-apps">GLP-1トラッカーアプリ比較</a>。</p>
+
+    
+    
+    
+
+    <h2>出典</h2>
+    
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro" rel="nofollow noopener">European Medicines Agency. Mounjaro: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a622044.html" rel="nofollow noopener">MedlinePlus (NIH). Tirzepatide injection</a></li>
+    </ul>
+
+    <p class="meta">Dozifyは記録用のツールであり、医療機器ではありません。用量を推奨することはなく、医学的な助言も行いません。マンジャロ®（Mounjaro®）、ゼップバウンド®（Zepbound®）、KwikPen®はEli Lilly and Companyの商標です。Dozifyはイーライリリー社と提携していません。</p>
+    
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/ja" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>法的情報</h3>
+          
+          <a href="/ja/privacy">プライバシーポリシー</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/ja/terms">利用規約</a>
+          
+          <a href="/ja/editorial-policy">編集方針</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>記録</h3>
+          
+          <a href="/ja/glp1-shot-tracker">GLP-1注射トラッカー</a>
+          
+          <a href="/ja/mounjaro-tracker-app">マンジャロ記録アプリ</a>
+          
+          <a href="/ja/ozempic-tracker-app">オゼンピック記録アプリ</a>
+          
+          <a href="/ja/injection-site-tracker">注射部位トラッカー</a>
+          
+          <a href="/ja/glp1-weight-tracker">GLP-1体重トラッカー</a>
+          
+          <a href="/ja/glp1-side-effect-journal">副作用日記</a>
+          
+          <a href="/ja/glp1-vial-tracker">バイアルトラッカー</a>
+          
+          <a href="/ja/private-glp1-tracker">プライベートなGLP-1トラッカー</a>
+          
+          <a href="/ja/glp1-appointment-report">医師向けレポート</a>
+          
+          <a href="/ja/switch-glp1-tracker-app">ほかのアプリから乗り換える</a>
+          
+          <a href="/ja/best-glp1-tracker-apps">GLP-1トラッカーアプリを比較</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>ヘルプ</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/mounjaro-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/mounjaro-takip-uygulamasi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/mounjaro-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/mounjaro-tracker-app" hreflang="cs" lang="cs">Čeština</a><a href="/da/mounjaro-tracker-app" hreflang="da" lang="da">Dansk</a><a href="/de/mounjaro-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/mounjaro-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/mounjaro-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/mounjaro-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/mounjaro-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/mounjaro-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/mounjaro-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/mounjaro-tracker-app" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/mounjaro-tracker-app" hreflang="ko" lang="ko">한국어</a><a href="/nb/mounjaro-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/mounjaro-tracker-app" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/mounjaro-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/mounjaro-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/mounjaro-tracker-app" hreflang="ru" lang="ru">Русский</a><a href="/sv/mounjaro-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/mounjaro-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/mounjaro-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

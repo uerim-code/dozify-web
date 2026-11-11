@@ -85,6 +85,14 @@
   "Sources": "出典",
   "US ratings": "米国での評価",
   "Yes": "はい",
-  "Compare GLP-1 tracker apps": "GLP-1トラッカーアプリを比較"
+  "Compare GLP-1 tracker apps": "GLP-1トラッカーアプリを比較",
+  "<strong>A PDF for your doctor.</strong> A summary PDF of what you logged is free twice a month; the fuller doctor-visit report is Premium.": "<strong>医師に見せるPDF。</strong>記録した内容の要約PDFは月2回まで無料で、より詳しい受診用レポートはPremiumの機能です。",
+  "<strong>AI meal-photo estimate.</strong> Photograph a meal and get a draft of calories and protein per item, to check and correct before saving. The first one is free, then it is Premium.": "<strong>AIで食事写真から推定。</strong>食事を撮影すると、品目ごとのカロリーとたんぱく質の下書きが表示され、保存する前に確認・修正できます。最初の1回は無料で、2回目以降はPremiumの機能です。",
+  "Is Dozify available for Android?": "DozifyはAndroidでも使えますか？",
+  "Mounjaro tracker app": "マンジャロ記録アプリ",
+  "No. Dozify is iPhone only.": "いいえ。DozifyはiPhone専用です。",
+  "Ozempic tracker app": "オゼンピック記録アプリ",
+  "What Dozify will not do": "Dozifyがしないこと",
+  "When a dose is late": "投与が遅れたとき"
  }
 }

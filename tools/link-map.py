@@ -43,7 +43,8 @@ PAGES = _pages()
 EN_FOR = {}
 for en, tr in PAGES.values():
     EN_FOR[("en", en)] = en
-    EN_FOR[("tr", tr)] = en
+    if tr is not None:
+        EN_FOR[("tr", tr)] = en
 
 
 def url_of(path: str) -> str:

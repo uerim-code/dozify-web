@@ -280,8 +280,9 @@ def alternates(en_slug: str, self_url: str) -> str:
     en_url = url_for("en", en_slug)
     tr_slug = next(tr for (en, tr) in bl.PAGES.values() if en == en_slug)
     links = [f'\n  <link rel="canonical" href="{self_url}">',
-             f'\n  <link rel="alternate" hreflang="en" href="{en_url}">',
-             f'\n  <link rel="alternate" hreflang="tr" href="{url_for("tr", tr_slug)}">']
+             f'\n  <link rel="alternate" hreflang="en" href="{en_url}">']
+    if tr_slug is not None:
+        links.append(f'\n  <link rel="alternate" hreflang="tr" href="{url_for("tr", tr_slug)}">')
     for l in langs_for(en_slug):
         links.append(f'\n  <link rel="alternate" hreflang="{LANGS[l][0]}" href="{url_for(l, en_slug)}">')
     links.append(f'\n  <link rel="alternate" hreflang="x-default" href="{en_url}">')

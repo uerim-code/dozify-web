@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikace pro Mounjaro: den dávky, místa vpichu, účinky</title>
+  <meta property="og:url" content="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Aplikace pro Mounjaro na iPhone, základ zdarma: kolik dní zbývá do týdenní dávky, připomínka v den injekce, střídání míst vpichu, hmotnost a účinky.">
+  <meta property="og:title" content="Aplikace pro Mounjaro: den dávky, místa vpichu, účinky">
+  <meta property="og:description" content="Aplikace pro Mounjaro na iPhone, základ zdarma: kolik dní zbývá do týdenní dávky, připomínka v den injekce, střídání míst vpichu, hmotnost a účinky.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — soukromé sledování injekcí GLP-1 a hmotnosti pro iPhone">
+  <meta name="twitter:title" content="Aplikace pro Mounjaro: den dávky, místa vpichu, účinky">
+  <meta name="twitter:description" content="Aplikace pro Mounjaro na iPhone, základ zdarma: kolik dní zbývá do týdenní dávky, připomínka v den injekce, střídání míst vpichu, hmotnost a účinky.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — soukromé sledování injekcí GLP-1 a hmotnosti pro iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="cs_CZ">
+
+  <link rel="canonical" href="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/mounjaro-tracker-app">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/cs",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "cs"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/cs",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Zapisuj injekce i tablety GLP-1, střídej místa vpichu, sleduj váhu, nežádoucí účinky a myšlenky na jídlo a odhadni kalorie z fotky. Pro iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "cs"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/cs/mounjaro-tracker-app#webpage",
+        "url": "https://dozify.app/cs/mounjaro-tracker-app",
+        "name": "Aplikace pro Mounjaro: den dávky, místa vpichu, účinky",
+        "description": "Aplikace pro Mounjaro na iPhone, základ zdarma: kolik dní zbývá do týdenní dávky, připomínka v den injekce, střídání míst vpichu, hmotnost a účinky.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "cs",
+        "breadcrumb": {
+          "@id": "https://dozify.app/cs/mounjaro-tracker-app#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Existuje aplikace pro Mounjaro zdarma?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozify si stáhneš zdarma a zápis dávek Mounjara, připomínka v den dávky, střídání míst vpichu, hmotnost a nežádoucí účinky jsou zdarma, bez časového omezení. Premium je volitelné předplatné, 6,99 $ měsíčně nebo 39,99 $ ročně v americkém App Store (ceny se v jednotlivých zemích liší), které přidává odpočet dávek v KwikPenu, zprávu k návštěvě lékaře, grafy vývoje, odhady jídla pomocí AI po prvním a odhadovanou křivku hladiny."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Zapomněl(a) jsem si dát Mounjaro. Co teď?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Americká informace o přípravku říká, že dávku máš vzít co nejdříve, do 4 dnů (96 hodin) od vynechané dávky, a pokud uplynuly více než 4 dny, ji přeskočit a pokračovat v obvyklý den. Podívej se do příbalové informace ve svém balení, a pokud si nejsi jistý/á, zeptej se lékárníka nebo lékaře. Dozify ukazuje, kdy byla zapsána tvoje poslední dávka; nerozhoduje za tebe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kam si píchat Mounjaro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Americká informace o přípravku uvádí břicho a stehno, a zadní stranu paže, když injekci podává někdo jiný, a říká, že se místa mají při každé dávce střídat. Mapa těla v Dozify si pamatuje, kam šla každá injekce, a ukáže na oblast, kterou jsi použil(a) nejdávněji. Více o místech vpichu ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Funguje Dozify s perem Mounjaro KwikPen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ano. Zápis každé dávky je zdarma, ať používáš jakékoli pero nebo lahvičku. S Premium přidáš pero jako KwikPen a aplikace odpočítává jeho čtyři dávky, jak je zapisuješ. Jak funguje odpočet dávek v KwikPenu ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Je Dozify dostupné pro Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ne. Dozify je jen pro iPhone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Řekne mi Dozify, jakou dávku Mounjara si mám vzít?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ne. Zaznamenává dávku, kterou zvolil tvůj lékař, a nikdy nenavrhuje dávku ani její změnu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vyrábí Dozify společnost Lilly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ne. Dozify je nezávislá aplikace. Mounjaro® je ochranná známka společnosti Eli Lilly and Company a Dozify není se společností Lilly nijak spojeno."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/cs/mounjaro-tracker-app#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Domů",
+            "item": "https://dozify.app/cs"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Aplikace pro Mounjaro",
+            "item": "https://dozify.app/cs/mounjaro-tracker-app"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/cs" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/cs#features">Funkce</a>
+        
+        <a href="/cs#privacy">Soukromí</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/cs">Domů</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>Aplikace pro Mounjaro</span>
+      
+    </div>
+    <h1>Aplikace pro Mounjaro®: týdenní den dávky, místa vpichu a nežádoucí účinky</h1>
+    
+    <p class="meta">S Mounjarem se týden točí kolem jednoho dne. Dozify ukáže, kolik dní do něj zbývá, v ten den ti připomene injekci, navrhne další místo vpichu a ke každé dávce uloží tvou hmotnost a nežádoucí účinky. Zaznamenává plán, který určil tvůj lékař; dávku nikdy nepočítá ani nemění.</p>
+    
+
+    <h2>Co uvádí informace o přípravku Mounjaro</h2>
+    <p>Citováno z americké informace o přípravku (US prescribing information) na DailyMed, ověřeno 11. listopadu 2026. Příbalová informace ve tvém balení to může formulovat jinak a platí pro tebe právě ona.</p>
+    <ul>
+      <li><strong>Rozpis:</strong> „Podávejte přípravek MOUNJARO jednou týdně, kdykoli během dne, s jídlem nebo bez jídla.“</li>
+      <li><strong>Kam:</strong> „Aplikujte přípravek MOUNJARO subkutánně do břicha nebo stehna, nebo nechte jinou osobu aplikovat přípravek MOUNJARO do zadní strany horní části paže. Při každé dávce místa vpichu střídejte.“</li>
+      <li><strong>Vynechaná dávka:</strong> podat ji „co nejdříve, do 4 dnů (96 hodin) od vynechané dávky. Pokud uplynuly více než 4 dny, vynechanou dávku přeskočte a další dávku podejte v pravidelně plánovaný den.“</li>
+      <li><strong>Posunutí dne:</strong> „Den týdenního podávání lze v případě potřeby změnit, pokud mezi dvěma dávkami uplynou alespoň 3 dny (72 hodin).“</li>
+    </ul>
+    <p>Podle země se Mounjaro dodává jako jednodávkové pero, injekční lahvička nebo čtyřdávkové pero KwikPen®. V Evropské unii jej registruje Evropská agentura pro léčivé přípravky, která zveřejňuje unijní informace o přípravku a příbalovou informaci.</p>
+
+    
+    
+    
+    
+
+    <h2>Co Dozify dělá pro toho, kdo užívá Mounjaro</h2>
+    <ul>
+      <li><strong>Dny do další dávky na první obrazovce.</strong> Otevři aplikaci a hned uvidíš, který den máš další injekci a za kolik dní.</li>
+      <li><strong>Připomínka v den dávky,</strong> v čase, kdy si injekci opravdu dáváš. Tlačítko „Dávku jsem si vzal(a)“ v oznámení dávku zapíše, aniž bys aplikaci otevíral(a).</li>
+      <li><strong>Střídání míst vpichu.</strong> Na mapě těla klepni, kam sis píchl(a) (břicho, stehno nebo paže, vlevo nebo vpravo). Příště už bude vybraná oblast, kterou jsi použil(a) nejdávněji.</li>
+      <li><strong>Hmotnost a nežádoucí účinky u každé dávky.</strong> Během pár vteřin zapíšeš nevolnost nebo zácpu i s tím, jak byly silné, a svou hmotnost, na stejnou časovou osu jako injekce.</li>
+      <li><strong>PDF pro lékaře.</strong> Souhrnné PDF toho, co jsi zapsal(a), je zdarma dvakrát za měsíc; podrobnější zpráva k návštěvě lékaře je v Premium.</li>
+      <li><strong>Zbývající dávky v peru KwikPen.</strong> Přidej své pero jako KwikPen a každá zapsaná injekce z něj odečte jednu dávku; než dojde, upozorní tě. Premium.</li>
+      <li><strong>Odhad jídla z fotky pomocí AI.</strong> Vyfoť jídlo a dostaneš návrh kalorií a bílkovin u každé položky, který si před uložením zkontroluješ a opravíš. První je zdarma, pak je to Premium.</li>
+    </ul>
+    <p>Zápis dávek, připomínka v den dávky, střídání míst vpichu a zápis hmotnosti a nežádoucích účinků jsou zdarma, bez časového omezení. Premium navíc přidává grafy vývoje hmotnosti, přehled načasování nežádoucích účinků a <a href="/cs/glp1-medication-level">odhadovanou křivku hladiny tirzepatidu</a> vykreslenou ze zapsaných dávek.</p>
+
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/cs/home-next-dose.webp?v=cff40ab0" srcset="/screenshots/cs/home-next-dose-400w.webp?v=f52296d3 400w, /screenshots/cs/home-next-dose.webp?v=cff40ab0 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Hlavní obrazovka Dozify s počtem dní do další týdenní injekce"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/cs/log-injection-site-map.webp?v=3f2a208b" srcset="/screenshots/cs/log-injection-site-map-400w.webp?v=3df9fec1 400w, /screenshots/cs/log-injection-site-map.webp?v=3f2a208b 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Zápis injekce na mapě těla s již vybraným dalším místem ve střídání"></div></figure>
+      
+      
+    </div>
+
+    <h2>Když se dávka opozdí</h2>
+    <p>Nejčastější otázka k Mounjaru se týká zapomenuté injekce a informace o přípravku na ni odpovídá počtem dní od vynechané dávky. Dozify uchovává datum každé zapsané injekce, takže místo počítání zpětně od napůl zapamatovaného čtvrtka přesně vidíš, kdy byla ta poslední. Co s tím číslem dělat, najdeš v příbalové informaci; pokud si nejsi jistý/á, poradí ti lékárník nebo lékař. Aplikace za tebe nerozhoduje. Lhůty všech GLP-1 vedle sebe: <a href="/cs/articles/missed-glp1-dose">co o vynechané dávce říká každá příbalová informace</a>.</p>
+
+    
+    
+
+    <h2>Co Dozify nedělá</h2>
+    <p>Nepočítá dávky, nepřevádí mezi pery a lahvičkami, nepočítá cvaknutí pera a nenavrhuje, kdy dávku zvýšit; o dávce rozhoduje tvůj lékař. Neumí posoudit místo vpichu ani příznak: bulka, která nemizí, silná bolest břicha nebo zvracení, které neustává, patří k lékaři. A nic neslibuje ohledně tvé hmotnosti. Ukazuje to, co jsi zapsal(a).</p>
+    <p>Ve Spojených státech se tirzepatid předepisovaný ke kontrole hmotnosti prodává jako Zepbound®, se stejným týdenním rytmem.</p>
+
+    
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-mounjaro-tracker-app-cs&mt=8" class="btn btn-primary">Stáhnout v App Store</a></p>
+
+    <h2>Otázky</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Existuje aplikace pro Mounjaro zdarma?</h3>
+        
+        <p>Dozify si stáhneš zdarma a zápis dávek Mounjara, připomínka v den dávky, střídání míst vpichu, hmotnost a nežádoucí účinky jsou zdarma, bez časového omezení. Premium je volitelné předplatné, 6,99 $ měsíčně nebo 39,99 $ ročně v americkém App Store (ceny se v jednotlivých zemích liší), které přidává odpočet dávek v KwikPenu, zprávu k návštěvě lékaře, grafy vývoje, odhady jídla pomocí AI po prvním a odhadovanou křivku hladiny.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Zapomněl(a) jsem si dát Mounjaro. Co teď?</h3>
+        
+        <p>Americká informace o přípravku říká, že dávku máš vzít co nejdříve, do 4 dnů (96 hodin) od vynechané dávky, a pokud uplynuly více než 4 dny, ji přeskočit a pokračovat v obvyklý den. Podívej se do příbalové informace ve svém balení, a pokud si nejsi jistý/á, zeptej se lékárníka nebo lékaře. Dozify ukazuje, kdy byla zapsána tvoje poslední dávka; nerozhoduje za tebe.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Kam si píchat Mounjaro?</h3>
+        
+        <p>Americká informace o přípravku uvádí břicho a stehno, a zadní stranu paže, když injekci podává někdo jiný, a říká, že se místa mají při každé dávce střídat. Mapa těla v Dozify si pamatuje, kam šla každá injekce, a ukáže na oblast, kterou jsi použil(a) nejdávněji. <a href="/cs/articles/glp1-injection-sites">Více o místech vpichu</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Funguje Dozify s perem Mounjaro KwikPen?</h3>
+        
+        <p>Ano. Zápis každé dávky je zdarma, ať používáš jakékoli pero nebo lahvičku. S Premium přidáš pero jako KwikPen a aplikace odpočítává jeho čtyři dávky, jak je zapisuješ. <a href="/en/articles/kwikpen-doses-left">Jak funguje odpočet dávek v KwikPenu</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Je Dozify dostupné pro Android?</h3>
+        
+        <p>Ne. Dozify je jen pro iPhone.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Řekne mi Dozify, jakou dávku Mounjara si mám vzít?</h3>
+        
+        <p>Ne. Zaznamenává dávku, kterou zvolil tvůj lékař, a nikdy nenavrhuje dávku ani její změnu.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Vyrábí Dozify společnost Lilly?</h3>
+        
+        <p>Ne. Dozify je nezávislá aplikace. Mounjaro® je ochranná známka společnosti Eli Lilly and Company a Dozify není se společností Lilly nijak spojeno.</p>
+        
+      </div>
+    </div>
+
+    <h2>Čti dál</h2>
+    <p>Průvodci s uvedenými zdroji: <a href="/cs/articles/missed-glp1-dose">vynechaná dávka podle jednotlivých příbalových informací</a>, <a href="/cs/articles/glp1-injection-sites">kam píchat a jak místa střídat</a>, <a href="/en/articles/kwikpen-doses-left">zbývající dávky v KwikPenu</a> a <a href="/cs/articles/storing-glp1-pens">skladování pera</a>.</p>
+    <p>Další v Dozify: <a href="/cs/glp1-shot-tracker">sledování injekcí</a>, <a href="/cs/injection-site-tracker">střídání míst vpichu</a>, <a href="/cs/ozempic-tracker-app">aplikace pro Ozempic</a> a <a href="/cs/best-glp1-tracker-apps">srovnání aplikací pro sledování GLP-1</a>.</p>
+
+    
+    
+    
+
+    <h2>Zdroje</h2>
+    
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro" rel="nofollow noopener">European Medicines Agency. Mounjaro: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a622044.html" rel="nofollow noopener">MedlinePlus (NIH). Tirzepatide injection</a></li>
+    </ul>
+
+    <p class="meta">Dozify je nástroj pro sledování, nikoli zdravotnický prostředek. Nedoporučuje dávky a neposkytuje lékařské rady. Mounjaro®, Zepbound® a KwikPen® jsou ochranné známky společnosti Eli Lilly and Company; Dozify není se společností Lilly nijak spojeno.</p>
+    
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/cs" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Právní informace</h3>
+          
+          <a href="/cs/privacy">Zásady ochrany osobních údajů</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/cs/terms">Podmínky</a>
+          
+          <a href="/cs/editorial-policy">Redakční zásady</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Sledování</h3>
+          
+          <a href="/cs/glp1-shot-tracker">Sledování injekcí GLP-1</a>
+          
+          <a href="/cs/mounjaro-tracker-app">Aplikace pro Mounjaro</a>
+          
+          <a href="/cs/ozempic-tracker-app">Aplikace pro Ozempic</a>
+          
+          <a href="/cs/injection-site-tracker">Sledování míst vpichu</a>
+          
+          <a href="/cs/glp1-weight-tracker">Sledování hmotnosti na GLP-1</a>
+          
+          <a href="/cs/glp1-side-effect-journal">Deník nežádoucích účinků</a>
+          
+          <a href="/cs/glp1-vial-tracker">Sledování lahviček</a>
+          
+          <a href="/cs/private-glp1-tracker">Soukromé sledování GLP-1</a>
+          
+          <a href="/cs/glp1-appointment-report">Zpráva pro lékaře</a>
+          
+          <a href="/cs/switch-glp1-tracker-app">Přechod z jiné aplikace</a>
+          
+          <a href="/cs/best-glp1-tracker-apps">Porovnání aplikací pro sledování GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Nápověda</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/mounjaro-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/mounjaro-takip-uygulamasi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/mounjaro-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/mounjaro-tracker-app" hreflang="cs" lang="cs" aria-current="page">Čeština</a><a href="/da/mounjaro-tracker-app" hreflang="da" lang="da">Dansk</a><a href="/de/mounjaro-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/mounjaro-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/mounjaro-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/mounjaro-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/mounjaro-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/mounjaro-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/mounjaro-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/mounjaro-tracker-app" hreflang="ja" lang="ja">日本語</a><a href="/ko/mounjaro-tracker-app" hreflang="ko" lang="ko">한국어</a><a href="/nb/mounjaro-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/mounjaro-tracker-app" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/mounjaro-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/mounjaro-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/mounjaro-tracker-app" hreflang="ru" lang="ru">Русский</a><a href="/sv/mounjaro-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/mounjaro-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/mounjaro-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

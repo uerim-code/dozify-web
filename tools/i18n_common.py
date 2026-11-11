@@ -24,6 +24,10 @@ LANGS: dict[str, tuple[str, str]] = {
 }
 RTL = {"ar"}
 
+# Pages with no Turkish copy (None as the Turkish slug in build-languages.PAGES).
+# Kept here too because the checks do not import the builder.
+NO_TURKISH = {"zepbound-tracker-app"}
+
 # Legal pages have their own 20-language generator (build-legal.py).
 NOT_TRANSLATED = {"privacy", "terms", "kvkk"}
 
@@ -77,9 +81,11 @@ def lang_list(en_slug: str, tr_slug: str, current: str) -> str:
     translate="no" keeps the names out of the translation segments: each
     language is written in its own script, so there is nothing to translate.
     """
-    items = [("en", url_for("en", en_slug, site="")), ("tr", url_for("tr", tr_slug, site=""))]
+    items = [("en", url_for("en", en_slug, site=""))]
+    if tr_slug is not None:  # a page may have no Turkish copy (zepbound-tracker-app)
+        items.append(("tr", url_for("tr", tr_slug, site="")))
     items += [(l, url_for(l, en_slug, site="")) for l in langs_for(en_slug)]
-    if len(items) <= 2:
+    if len(items) <= 1 or (len(items) == 2 and tr_slug is not None):
         return ""
     links = []
     for code, href in items:

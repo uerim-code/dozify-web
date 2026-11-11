@@ -17,6 +17,9 @@ Not medical advice. Nothing on dozify.app tells anyone what dose to take or what
 
 - [Home](https://dozify.app/en): what the app does
 - [Best GLP-1 tracker apps, compared with sources](https://dozify.app/en/best-glp1-tracker-apps): the most-rated GLP-1 trackers on the US App Store, every fact from each app's own listing and dated
+- [Mounjaro tracker app](https://dozify.app/en/mounjaro-tracker-app): what the app does for someone on Mounjaro, with the US label quoted
+- [Ozempic tracker app](https://dozify.app/en/ozempic-tracker-app)
+- [Zepbound tracker app](https://dozify.app/en/zepbound-tracker-app) (English and Japanese only; Zepbound is not sold in most other markets)
 - [GLP-1 shot tracker](https://dozify.app/en/glp1-shot-tracker)
 - [Wegovy pill and GLP-1 tablet tracker](https://dozify.app/en/glp1-pill-tracker)
 - [Injection site tracker](https://dozify.app/en/injection-site-tracker)
@@ -29,9 +32,9 @@ Not medical advice. Nothing on dozify.app tells anyone what dose to take or what
 
 ## Other languages
 
-Every language has a home page, a GLP-1 app comparison and a guides hub. Turkish uses its own URL slugs.
+Every language has a home page, a GLP-1 app comparison, a guides hub and Mounjaro and Ozempic pages at /<lang>/mounjaro-tracker-app and /<lang>/ozempic-tracker-app. Turkish uses its own URL slugs.
 
-- [Türkçe](https://dozify.app/tr): [karşılaştırma](https://dozify.app/tr/glp1-takip-uygulamalari-karsilastirma), [makaleler](https://dozify.app/tr/makaleler)
+- [Türkçe](https://dozify.app/tr): [karşılaştırma](https://dozify.app/tr/glp1-takip-uygulamalari-karsilastirma), [makaleler](https://dozify.app/tr/makaleler), [Mounjaro takip uygulaması](https://dozify.app/tr/mounjaro-takip-uygulamasi), [Ozempic takip uygulaması](https://dozify.app/tr/ozempic-takip-uygulamasi)
 - [العربية](https://dozify.app/ar): [comparison](https://dozify.app/ar/best-glp1-tracker-apps), [guides](https://dozify.app/ar/articles)
 - [Čeština](https://dozify.app/cs): [comparison](https://dozify.app/cs/best-glp1-tracker-apps), [guides](https://dozify.app/cs/articles)
 - [Dansk](https://dozify.app/da): [comparison](https://dozify.app/da/best-glp1-tracker-apps), [guides](https://dozify.app/da/articles)

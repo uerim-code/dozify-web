@@ -21,7 +21,7 @@ import os
 import re
 import sys as _sys
 _sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
-from i18n_common import LANGS, translated_files  # noqa: E402
+from i18n_common import LANGS, NO_TURKISH, translated_files  # noqa: E402
 import sys
 from collections import Counter
 
@@ -149,7 +149,12 @@ def main() -> int:
         # hreflang has to point both ways and name this page as one of the
         # alternates, or Google treats the pair as unrelated duplicates.
         alts = dict(re.findall(r'<link\s+rel="alternate"\s+hreflang="(.*?)"\s+href="(.*?)"', src))
+        # A page with no Turkish copy (build-languages.PAGES maps it to None)
+        # has no tr alternate to point at; every other page must.
+        slug = rel.split(os.sep, 1)[1].removesuffix(".html").removesuffix("index").rstrip("/")
         for code in ("en", "tr", "x-default"):
+            if code == "tr" and slug in NO_TURKISH:
+                continue
             if code not in alts:
                 findings.append(f"{rel}: hreflang {code} yok")
         if canon and canon not in alts.values():

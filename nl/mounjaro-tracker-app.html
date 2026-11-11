@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mounjaro app: prikdag, prikplekken en bijwerkingen</title>
+  <meta property="og:url" content="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Gratis Mounjaro app voor iPhone: dagen tot je volgende weekdosis, een herinnering op je prikdag, prikplekken afwisselen, gewicht en bijwerkingen loggen.">
+  <meta property="og:title" content="Mounjaro app: prikdag, prikplekken en bijwerkingen">
+  <meta property="og:description" content="Gratis Mounjaro app voor iPhone: dagen tot je volgende weekdosis, een herinnering op je prikdag, prikplekken afwisselen, gewicht en bijwerkingen loggen.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — een privé GLP-1-injectie- en gewichtstracker voor iPhone">
+  <meta name="twitter:title" content="Mounjaro app: prikdag, prikplekken en bijwerkingen">
+  <meta name="twitter:description" content="Gratis Mounjaro app voor iPhone: dagen tot je volgende weekdosis, een herinnering op je prikdag, prikplekken afwisselen, gewicht en bijwerkingen loggen.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — een privé GLP-1-injectie- en gewichtstracker voor iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="nl_NL">
+
+  <link rel="canonical" href="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/mounjaro-tracker-app">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/nl",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/nl",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Log GLP-1-prikken en dagelijkse pillen, wissel van prikplek, volg gewicht, bijwerkingen en food noise, en fotografeer maaltijden voor AI-calorieën en eiwit.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "nl"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/nl/mounjaro-tracker-app#webpage",
+        "url": "https://dozify.app/nl/mounjaro-tracker-app",
+        "name": "Mounjaro app: prikdag, prikplekken en bijwerkingen",
+        "description": "Gratis Mounjaro app voor iPhone: dagen tot je volgende weekdosis, een herinnering op je prikdag, prikplekken afwisselen, gewicht en bijwerkingen loggen.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "nl",
+        "breadcrumb": {
+          "@id": "https://dozify.app/nl/mounjaro-tracker-app#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is er een gratis Mounjaro app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozify is gratis te downloaden, en Mounjaro-doses loggen, de herinnering op je prikdag, prikplekken afwisselen, gewicht en bijwerkingen zijn gratis, zonder tijdslimiet. Premium is een optioneel abonnement, $ 6,99 per maand of $ 39,99 per jaar in de Amerikaanse App Store (prijzen verschillen per land), met de KwikPen-dosisteller, het rapport voor je doktersbezoek, trendgrafieken, AI-maaltijdschattingen na de eerste en de geschatte spiegelcurve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mounjaro vergeten te prikken: wat nu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "De Amerikaanse productinformatie zegt: neem de dosis zo snel mogelijk binnen 4 dagen (96 uur) na de gemiste dosis, sla hem over als er meer dan 4 dagen voorbij zijn, en ga daarna verder op je gewone dag. Kijk in de bijsluiter in je verpakking en vraag je apotheker of voorschrijver als je het niet zeker weet. Dozify laat zien wanneer je laatste dosis is gelogd; het beslist niet voor je."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Waar prik je Mounjaro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "De Amerikaanse productinformatie noemt de buik en het bovenbeen, en de achterkant van de bovenarm als iemand anders prikt, en zegt dat je bij elke dosis van plek wisselt. De lichaamskaart van Dozify onthoudt waar elke injectie zat en wijst het gebied aan dat je het langst niet hebt gebruikt. Meer over prikplekken ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Werkt Dozify met de Mounjaro KwikPen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Elke dosis loggen is gratis, welke pen of flacon je ook gebruikt. Met Premium voeg je de pen toe als KwikPen en telt de app de vier doses af terwijl je ze logt. Zo werkt de KwikPen-teller ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Dozify beschikbaar voor Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nee. Dozify is alleen voor iPhone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vertelt Dozify me welke Mounjaro-dosis ik moet nemen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nee. Het legt de dosis vast die je voorschrijver heeft gekozen en stelt nooit een dosis of een wijziging voor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Dozify gemaakt door Lilly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nee. Dozify is een onafhankelijke app. Mounjaro® is een handelsmerk van Eli Lilly and Company, en Dozify is niet verbonden aan Lilly."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/nl/mounjaro-tracker-app#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://dozify.app/nl"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Mounjaro app",
+            "item": "https://dozify.app/nl/mounjaro-tracker-app"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/nl" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/nl#features">Functies</a>
+        
+        <a href="/nl#privacy">Privacy</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/nl">Home</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>Mounjaro app</span>
+      
+    </div>
+    <h1>Mounjaro® app voor je wekelijkse prikdag, prikplekken en bijwerkingen</h1>
+    
+    <p class="meta">Met Mounjaro draait je week om één dag. Dozify laat zien hoeveel dagen het nog duurt, herinnert je op die dag, stelt de volgende prikplek voor en houdt je gewicht en bijwerkingen bij naast elke dosis. Het legt het plan van je voorschrijver vast; het berekent of wijzigt nooit een dosis.</p>
+    
+
+    <h2>Wat de productinformatie van Mounjaro zegt</h2>
+    <p>Geciteerd uit de Amerikaanse voorschrijfinformatie (US prescribing information) op DailyMed, gecontroleerd op 11 november 2026. De bijsluiter in je eigen verpakking kan het anders verwoorden, en die bijsluiter is degene die voor jou geldt.</p>
+    <ul>
+      <li><strong>Schema:</strong> “Dien MOUNJARO eenmaal per week toe, op elk moment van de dag, met of zonder maaltijd.”</li>
+      <li><strong>Waar:</strong> “Injecteer MOUNJARO subcutaan in de buik of het bovenbeen, of laat iemand anders MOUNJARO injecteren in de achterkant van de bovenarm. Wissel bij elke dosis van injectieplaats.”</li>
+      <li><strong>Een gemiste dosis:</strong> dien die toe “zo snel mogelijk binnen 4 dagen (96 uur) na de gemiste dosis. Als er meer dan 4 dagen voorbij zijn, sla de gemiste dosis dan over en dien de volgende dosis toe op de gebruikelijke geplande dag.”</li>
+      <li><strong>De dag verschuiven:</strong> “De dag van de wekelijkse toediening kan zo nodig worden gewijzigd, zolang er tussen de twee doses minstens 3 dagen (72 uur) zitten.”</li>
+    </ul>
+    <p>Afhankelijk van het land is Mounjaro verkrijgbaar als pen voor eenmalig gebruik, als flacon of als KwikPen® met vier doses. In de Europese Unie is het toegelaten door het Europees Geneesmiddelenbureau, dat de EU-productinformatie en de bijsluiter publiceert.</p>
+
+    
+    
+    
+    
+
+    <h2>Wat Dozify doet voor iemand die Mounjaro gebruikt</h2>
+    <ul>
+      <li><strong>Dagen tot de volgende dosis, op het eerste scherm.</strong> Open de app en je ziet op welke dag je volgende injectie is en over hoeveel dagen.</li>
+      <li><strong>Een herinnering op je prikdag,</strong> op het tijdstip waarop je echt prikt. Met “Ingenomen” in de melding log je de dosis zonder de app te openen.</li>
+      <li><strong>Prikplekken afwisselen.</strong> Tik op de lichaamskaart aan waar je hebt geprikt (buik, bovenbeen of bovenarm, links of rechts). De volgende keer staat het gebied dat je het langst niet hebt gebruikt al geselecteerd.</li>
+      <li><strong>Gewicht en bijwerkingen naast elke dosis.</strong> Log misselijkheid of verstopping met hoe erg het was, en je gewicht, in een paar seconden, op dezelfde tijdlijn als je injecties.</li>
+      <li><strong>Een PDF voor je arts.</strong> Een samenvattings-PDF van wat je hebt gelogd is twee keer per maand gratis; het uitgebreidere rapport voor je doktersbezoek is Premium.</li>
+      <li><strong>Resterende doses in een KwikPen.</strong> Voeg je pen toe als KwikPen en bij elke prik die je logt gaat er een dosis af, met een waarschuwing voordat hij leeg is. Premium.</li>
+      <li><strong>AI-schatting op basis van een maaltijdfoto.</strong> Maak een foto van een maaltijd en krijg per onderdeel een opzet van calorieën en eiwit, die je controleert en corrigeert voordat je opslaat. De eerste is gratis, daarna is het Premium.</li>
+    </ul>
+    <p>Doses loggen, de herinnering op je prikdag, prikplekken afwisselen en je gewicht en bijwerkingen loggen zijn gratis, zonder tijdslimiet. Premium voegt daar grafieken van je gewichtsverloop aan toe, het overzicht van wanneer bijwerkingen optreden en een <a href="/nl/glp1-medication-level">geschatte tirzepatidespiegelcurve</a> op basis van je gelogde doses.</p>
+
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/nl/home-next-dose.webp?v=28fd9621" srcset="/screenshots/nl/home-next-dose-400w.webp?v=a27a2129 400w, /screenshots/nl/home-next-dose.webp?v=28fd9621 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Beginscherm van Dozify met het aantal dagen tot de volgende wekelijkse injectie"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/nl/log-injection-site-map.webp?v=161c6d7b" srcset="/screenshots/nl/log-injection-site-map-400w.webp?v=b3f5f851 400w, /screenshots/nl/log-injection-site-map.webp?v=161c6d7b 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Een injectie loggen op de lichaamskaart, met de volgende prikplek in de rotatie al geselecteerd"></div></figure>
+      
+      
+    </div>
+
+    <h2>Als een dosis te laat is</h2>
+    <p>De meest gestelde vraag over Mounjaro gaat over een vergeten injectie, en de productinformatie beantwoordt die met een aantal dagen, geteld vanaf de gemiste dosis. Dozify bewaart de datum van elke injectie die je logt, dus in plaats van terug te tellen vanaf een half herinnerde donderdag zie je precies wanneer de laatste was. Wat je met dat getal doet, staat in je bijsluiter; weet je het niet zeker, dan vertelt je apotheker of voorschrijver het je. De app beslist het niet voor je. De termijnen van alle GLP-1's naast elkaar: <a href="/nl/articles/missed-glp1-dose">wat elke bijsluiter zegt over een gemiste dosis</a>.</p>
+
+    
+    
+
+    <h2>Wat Dozify niet doet</h2>
+    <p>Het berekent geen doses, rekent niet om tussen pennen en flacons, telt geen klikken van de pen en stelt niet voor wanneer je dosis omhoog moet; je dosis is de beslissing van je voorschrijver. Het kan geen prikplek of klacht beoordelen: een bultje dat blijft, hevige buikpijn of braken dat niet ophoudt, is iets voor een arts. En het belooft niets over je gewicht. Wat het laat zien, is wat je hebt gelogd.</p>
+    <p>In de Verenigde Staten wordt tirzepatide dat voor gewichtsbeheersing wordt voorgeschreven verkocht als Zepbound®, met hetzelfde wekelijkse ritme.</p>
+
+    
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-mounjaro-tracker-app-nl&mt=8" class="btn btn-primary">Download in de App Store</a></p>
+
+    <h2>Vragen</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Is er een gratis Mounjaro app?</h3>
+        
+        <p>Dozify is gratis te downloaden, en Mounjaro-doses loggen, de herinnering op je prikdag, prikplekken afwisselen, gewicht en bijwerkingen zijn gratis, zonder tijdslimiet. Premium is een optioneel abonnement, $ 6,99 per maand of $ 39,99 per jaar in de Amerikaanse App Store (prijzen verschillen per land), met de KwikPen-dosisteller, het rapport voor je doktersbezoek, trendgrafieken, AI-maaltijdschattingen na de eerste en de geschatte spiegelcurve.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Mounjaro vergeten te prikken: wat nu?</h3>
+        
+        <p>De Amerikaanse productinformatie zegt: neem de dosis zo snel mogelijk binnen 4 dagen (96 uur) na de gemiste dosis, sla hem over als er meer dan 4 dagen voorbij zijn, en ga daarna verder op je gewone dag. Kijk in de bijsluiter in je verpakking en vraag je apotheker of voorschrijver als je het niet zeker weet. Dozify laat zien wanneer je laatste dosis is gelogd; het beslist niet voor je.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Waar prik je Mounjaro?</h3>
+        
+        <p>De Amerikaanse productinformatie noemt de buik en het bovenbeen, en de achterkant van de bovenarm als iemand anders prikt, en zegt dat je bij elke dosis van plek wisselt. De lichaamskaart van Dozify onthoudt waar elke injectie zat en wijst het gebied aan dat je het langst niet hebt gebruikt. <a href="/nl/articles/glp1-injection-sites">Meer over prikplekken</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Werkt Dozify met de Mounjaro KwikPen?</h3>
+        
+        <p>Ja. Elke dosis loggen is gratis, welke pen of flacon je ook gebruikt. Met Premium voeg je de pen toe als KwikPen en telt de app de vier doses af terwijl je ze logt. <a href="/en/articles/kwikpen-doses-left">Zo werkt de KwikPen-teller</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Is Dozify beschikbaar voor Android?</h3>
+        
+        <p>Nee. Dozify is alleen voor iPhone.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Vertelt Dozify me welke Mounjaro-dosis ik moet nemen?</h3>
+        
+        <p>Nee. Het legt de dosis vast die je voorschrijver heeft gekozen en stelt nooit een dosis of een wijziging voor.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Is Dozify gemaakt door Lilly?</h3>
+        
+        <p>Nee. Dozify is een onafhankelijke app. Mounjaro® is een handelsmerk van Eli Lilly and Company, en Dozify is niet verbonden aan Lilly.</p>
+        
+      </div>
+    </div>
+
+    <h2>Lees verder</h2>
+    <p>Gidsen, met hun bronnen erbij: <a href="/nl/articles/missed-glp1-dose">een gemiste dosis, bijsluiter voor bijsluiter</a>, <a href="/nl/articles/glp1-injection-sites">waar je prikt en hoe je afwisselt</a>, <a href="/en/articles/kwikpen-doses-left">de resterende doses in een KwikPen tellen</a> en <a href="/nl/articles/storing-glp1-pens">een pen bewaren</a>.</p>
+    <p>Elders in Dozify: <a href="/nl/glp1-shot-tracker">de injectietracker</a>, <a href="/nl/injection-site-tracker">prikplekken afwisselen</a>, <a href="/nl/ozempic-tracker-app">de Ozempic app</a> en <a href="/nl/best-glp1-tracker-apps">GLP-1-trackerapps vergeleken</a>.</p>
+
+    
+    
+    
+
+    <h2>Bronnen</h2>
+    
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro" rel="nofollow noopener">European Medicines Agency. Mounjaro: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a622044.html" rel="nofollow noopener">MedlinePlus (NIH). Tirzepatide injection</a></li>
+    </ul>
+
+    <p class="meta">Dozify is een hulpmiddel om bij te houden, geen medisch hulpmiddel. Het adviseert geen doses en geeft geen medisch advies. Mounjaro®, Zepbound® en KwikPen® zijn handelsmerken van Eli Lilly and Company; Dozify is niet verbonden aan Lilly.</p>
+    
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/nl" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Juridisch</h3>
+          
+          <a href="/nl/privacy">Privacybeleid</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/nl/terms">Voorwaarden</a>
+          
+          <a href="/nl/editorial-policy">Redactiebeleid</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Bijhouden</h3>
+          
+          <a href="/nl/glp1-shot-tracker">GLP-1-injectietracker</a>
+          
+          <a href="/nl/mounjaro-tracker-app">Mounjaro app</a>
+          
+          <a href="/nl/ozempic-tracker-app">Ozempic app</a>
+          
+          <a href="/nl/injection-site-tracker">Injectieplek-tracker</a>
+          
+          <a href="/nl/glp1-weight-tracker">GLP-1-gewichtstracker</a>
+          
+          <a href="/nl/glp1-side-effect-journal">Bijwerkingendagboek</a>
+          
+          <a href="/nl/glp1-vial-tracker">Flacontracker</a>
+          
+          <a href="/nl/private-glp1-tracker">Privé GLP-1-tracker</a>
+          
+          <a href="/nl/glp1-appointment-report">Artsenrapport</a>
+          
+          <a href="/nl/switch-glp1-tracker-app">Overstappen vanuit een andere app</a>
+          
+          <a href="/nl/best-glp1-tracker-apps">GLP-1-trackerapps vergelijken</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Hulp</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/mounjaro-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/mounjaro-takip-uygulamasi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/mounjaro-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/mounjaro-tracker-app" hreflang="cs" lang="cs">Čeština</a><a href="/da/mounjaro-tracker-app" hreflang="da" lang="da">Dansk</a><a href="/de/mounjaro-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/mounjaro-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/mounjaro-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/mounjaro-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/mounjaro-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/mounjaro-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/mounjaro-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/mounjaro-tracker-app" hreflang="ja" lang="ja">日本語</a><a href="/ko/mounjaro-tracker-app" hreflang="ko" lang="ko">한국어</a><a href="/nb/mounjaro-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/mounjaro-tracker-app" hreflang="nl" lang="nl" aria-current="page">Nederlands</a><a href="/pl/mounjaro-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/mounjaro-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/mounjaro-tracker-app" hreflang="ru" lang="ru">Русский</a><a href="/sv/mounjaro-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/mounjaro-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/mounjaro-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

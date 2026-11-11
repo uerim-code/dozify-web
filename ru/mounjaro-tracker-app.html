@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Приложение для Мунджаро: день укола, места, побочные эффекты</title>
+  <meta property="og:url" content="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Мунджаро на iPhone: сколько дней до еженедельного укола, напоминание в день дозы, чередование мест, вес и побочные эффекты. Основное — бесплатно.">
+  <meta property="og:title" content="Приложение для Мунджаро: день укола, места, побочные эффекты">
+  <meta property="og:description" content="Мунджаро на iPhone: сколько дней до еженедельного укола, напоминание в день дозы, чередование мест, вес и побочные эффекты. Основное — бесплатно.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — приватный трекер уколов GLP-1 и веса для iPhone">
+  <meta name="twitter:title" content="Приложение для Мунджаро: день укола, места, побочные эффекты">
+  <meta name="twitter:description" content="Мунджаро на iPhone: сколько дней до еженедельного укола, напоминание в день дозы, чередование мест, вес и побочные эффекты. Основное — бесплатно.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — приватный трекер уколов GLP-1 и веса для iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="ru_RU">
+
+  <link rel="canonical" href="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/mounjaro-tracker-app">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/ru",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ru"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/ru",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Отмечайте уколы и таблетки GLP-1, чередуйте места инъекций, следите за весом и побочками, считайте калории и белок по фото с ИИ. Для iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "ru"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/ru/mounjaro-tracker-app#webpage",
+        "url": "https://dozify.app/ru/mounjaro-tracker-app",
+        "name": "Приложение для Мунджаро: день укола, места, побочные эффекты",
+        "description": "Мунджаро на iPhone: сколько дней до еженедельного укола, напоминание в день дозы, чередование мест, вес и побочные эффекты. Основное — бесплатно.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "ru",
+        "breadcrumb": {
+          "@id": "https://dozify.app/ru/mounjaro-tracker-app#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Есть ли бесплатное приложение для Мунджаро?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozify можно скачать бесплатно, а учёт доз Мунджаро, напоминание в день дозы, чередование мест, вес и побочные эффекты бесплатны без ограничения по времени. Premium — необязательная подписка: 6,99 $ в месяц или 39,99 $ в год в американском App Store (в других странах цены отличаются). Она добавляет учёт доз в KwikPen, отчёт к визиту врача, графики трендов, оценки еды с ИИ после первой и кривую расчётного уровня."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что делать, если я пропустил(а) дозу Мунджаро?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Американская инструкция говорит ввести её как можно скорее в течение 4 дней (96 часов) после пропущенной дозы, а если прошло больше 4 дней — пропустить и дальше колоть в свой обычный день. Сверьтесь с инструкцией из упаковки и, если сомневаетесь, спросите фармацевта или врача. Dozify показывает, когда была записана последняя доза, но не решает за вас."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Куда колоть Мунджаро?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Американская инструкция называет живот и бедро, а также заднюю поверхность плеча, если укол делает другой человек, и велит менять место при каждой дозе. Карта тела в Dozify помнит, куда пришёлся каждый укол, и указывает на зону, которую вы дольше всего не использовали. Подробнее о местах инъекций ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Работает ли Dozify с шприц-ручкой Мунджаро KwikPen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да. Записывать каждую дозу можно бесплатно, какой бы ручкой или флаконом вы ни пользовались. С Premium добавьте ручку как KwikPen, и приложение будет отсчитывать её четыре дозы по мере записи. Как работает счётчик KwikPen ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Есть ли Dozify для Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Dozify работает только на iPhone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Подскажет ли Dozify, какую дозу Мунджаро вводить?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Оно записывает дозу, которую выбрал врач, и никогда не предлагает дозу или её изменение."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify сделан компанией Lilly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Dozify — независимое приложение. Mounjaro® — товарный знак Eli Lilly and Company, и Dozify не связан с Lilly."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/ru/mounjaro-tracker-app#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://dozify.app/ru"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Приложение для Мунджаро",
+            "item": "https://dozify.app/ru/mounjaro-tracker-app"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/ru" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/ru#features">Возможности</a>
+        
+        <a href="/ru#privacy">Конфиденциальность</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/ru">Главная</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>Приложение для Мунджаро</span>
+      
+    </div>
+    <h1>Приложение для Мунджаро (Mounjaro®): день еженедельного укола, места инъекций и побочные эффекты</h1>
+    
+    <p class="meta">На Мунджаро вся неделя вращается вокруг одного дня. Dozify показывает, сколько дней до него осталось, напоминает в этот день, подсказывает следующее место укола и хранит вес и побочные эффекты рядом с каждой дозой. Приложение записывает план, который назначил врач, и никогда не рассчитывает и не меняет дозу.</p>
+    
+
+    <h2>Что говорит инструкция к Мунджаро</h2>
+    <p>Цитата из американской инструкции по применению на DailyMed, проверено 11 ноября 2026 г. В инструкции из вашей упаковки это может быть сформулировано иначе, и действует для вас именно она.</p>
+    <ul>
+      <li><strong>График:</strong> «Вводите MOUNJARO один раз в неделю, в любое время суток, независимо от приёма пищи».</li>
+      <li><strong>Куда:</strong> «Вводите MOUNJARO подкожно в живот или бедро; другой человек может ввести MOUNJARO в заднюю поверхность плеча. Меняйте место инъекции при каждой дозе».</li>
+      <li><strong>Пропущенная доза:</strong> ввести её «как можно скорее в течение 4 дней (96 часов) после пропущенной дозы. Если прошло больше 4 дней, пропустите эту дозу и введите следующую в обычный запланированный день».</li>
+      <li><strong>Перенос дня:</strong> «При необходимости день еженедельного введения можно изменить, если между двумя дозами проходит не менее 3 дней (72 часов)».</li>
+    </ul>
+    <p>В зависимости от страны Мунджаро выпускается в одноразовой шприц-ручке, во флаконе или в шприц-ручке KwikPen® на четыре дозы. В Европейском союзе препарат зарегистрирован Европейским агентством по лекарственным средствам (EMA), которое публикует европейскую информацию о препарате и инструкцию по применению.</p>
+
+    
+    
+    
+    
+
+    <h2>Что Dozify делает для тех, кто на Мунджаро</h2>
+    <ul>
+      <li><strong>Дни до следующей дозы — на первом экране.</strong> Откройте приложение, и оно покажет, в какой день следующий укол и через сколько дней.</li>
+      <li><strong>Напоминание в день дозы</strong> — в то время, когда вы на самом деле делаете укол. Кнопка «Доза принята» в уведомлении записывает дозу, не открывая приложение.</li>
+      <li><strong>Чередование мест уколов.</strong> Отметьте на карте тела, куда сделали укол (живот, бедро или плечо, слева или справа). В следующий раз зона, которую вы дольше всего не использовали, уже будет выбрана.</li>
+      <li><strong>Вес и побочные эффекты рядом с каждой дозой.</strong> Записывайте тошноту или запор с указанием выраженности и свой вес за пару секунд — на одной ленте с уколами.</li>
+      <li><strong>PDF для врача.</strong> Сводный PDF с вашими записями бесплатен два раза в месяц; более подробный отчёт к визиту врача входит в Premium.</li>
+      <li><strong>Сколько доз осталось в KwikPen.</strong> Добавьте свою ручку как KwikPen, и каждый записанный укол будет списывать с неё одну дозу, а перед тем как она закончится, приложение предупредит. Premium.</li>
+      <li><strong>Оценка еды по фото с ИИ.</strong> Сфотографируйте блюдо и получите черновик калорий и белка по каждому продукту — проверьте и поправьте его перед сохранением. Первый анализ бесплатный, дальше это Premium.</li>
+    </ul>
+    <p>Учёт доз, напоминание в день дозы, чередование мест и запись веса и побочных эффектов бесплатны, без ограничения по времени. Premium добавляет графики трендов веса, обзор времени побочных эффектов и <a href="/ru/glp1-medication-level">кривую расчётного уровня тирзепатида</a>, построенную по вашим записанным дозам.</p>
+
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/ru/home-next-dose.webp?v=9fffa74d" srcset="/screenshots/ru/home-next-dose-400w.webp?v=bee96df3 400w, /screenshots/ru/home-next-dose.webp?v=9fffa74d 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Главный экран Dozify: сколько дней осталось до следующего еженедельного укола"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/ru/log-injection-site-map.webp?v=e61d4667" srcset="/screenshots/ru/log-injection-site-map-400w.webp?v=6ec98bc0 400w, /screenshots/ru/log-injection-site-map.webp?v=e61d4667 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Запись укола на карте тела: следующее место для чередования уже выбрано"></div></figure>
+      
+      
+    </div>
+
+    <h2>Если доза запоздала</h2>
+    <p>Самый частый вопрос о Мунджаро — что делать, если забыли укол, и инструкция отвечает на него числом дней, отсчитанных от пропущенной дозы. Dozify хранит дату каждого записанного укола, так что не нужно отсчитывать назад от полузабытого четверга: вы точно видите, когда был последний. Что делать с этим числом, написано в вашей инструкции; если сомневаетесь, подскажет фармацевт или врач. Приложение не решает за вас. Окна для всех GLP-1 сравниваются в статье <a href="/ru/articles/missed-glp1-dose">что каждая инструкция говорит о пропущенной дозе</a>.</p>
+
+    
+    
+
+    <h2>Чего Dozify делать не будет</h2>
+    <p>Оно не рассчитывает дозы, не пересчитывает между ручками и флаконами, не считает щелчки ручки и не подсказывает, когда повышать дозу: доза — решение вашего врача. Оно не может оценить место укола или симптом: шишка, которая не проходит, сильная боль в животе или неукротимая рвота — повод обратиться к врачу. И оно ничего не обещает насчёт веса. Оно показывает то, что вы записали.</p>
+    <p>В США тирзепатид, назначаемый для контроля веса, продаётся под названием Zepbound®, с тем же еженедельным ритмом.</p>
+
+    
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-mounjaro-tracker-app-ru&mt=8" class="btn btn-primary">Загрузите в App Store</a></p>
+
+    <h2>Вопросы</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Есть ли бесплатное приложение для Мунджаро?</h3>
+        
+        <p>Dozify можно скачать бесплатно, а учёт доз Мунджаро, напоминание в день дозы, чередование мест, вес и побочные эффекты бесплатны без ограничения по времени. Premium — необязательная подписка: 6,99 $ в месяц или 39,99 $ в год в американском App Store (в других странах цены отличаются). Она добавляет учёт доз в KwikPen, отчёт к визиту врача, графики трендов, оценки еды с ИИ после первой и кривую расчётного уровня.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Что делать, если я пропустил(а) дозу Мунджаро?</h3>
+        
+        <p>Американская инструкция говорит ввести её как можно скорее в течение 4 дней (96 часов) после пропущенной дозы, а если прошло больше 4 дней — пропустить и дальше колоть в свой обычный день. Сверьтесь с инструкцией из упаковки и, если сомневаетесь, спросите фармацевта или врача. Dozify показывает, когда была записана последняя доза, но не решает за вас.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Куда колоть Мунджаро?</h3>
+        
+        <p>Американская инструкция называет живот и бедро, а также заднюю поверхность плеча, если укол делает другой человек, и велит менять место при каждой дозе. Карта тела в Dozify помнит, куда пришёлся каждый укол, и указывает на зону, которую вы дольше всего не использовали. <a href="/ru/articles/glp1-injection-sites">Подробнее о местах инъекций</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Работает ли Dozify с шприц-ручкой Мунджаро KwikPen?</h3>
+        
+        <p>Да. Записывать каждую дозу можно бесплатно, какой бы ручкой или флаконом вы ни пользовались. С Premium добавьте ручку как KwikPen, и приложение будет отсчитывать её четыре дозы по мере записи. <a href="/en/articles/kwikpen-doses-left">Как работает счётчик KwikPen</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Есть ли Dozify для Android?</h3>
+        
+        <p>Нет. Dozify работает только на iPhone.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Подскажет ли Dozify, какую дозу Мунджаро вводить?</h3>
+        
+        <p>Нет. Оно записывает дозу, которую выбрал врач, и никогда не предлагает дозу или её изменение.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Dozify сделан компанией Lilly?</h3>
+        
+        <p>Нет. Dozify — независимое приложение. Mounjaro® — товарный знак Eli Lilly and Company, и Dozify не связан с Lilly.</p>
+        
+      </div>
+    </div>
+
+    <h2>Читать дальше</h2>
+    <p>Статьи со ссылками на источники: <a href="/ru/articles/missed-glp1-dose">пропущенная доза — по инструкции каждого препарата</a>, <a href="/ru/articles/glp1-injection-sites">куда колоть и как чередовать места</a>, <a href="/en/articles/kwikpen-doses-left">как считать оставшиеся дозы в KwikPen</a> и <a href="/ru/articles/storing-glp1-pens">как хранить шприц-ручку</a>.</p>
+    <p>Ещё в Dozify: <a href="/ru/glp1-shot-tracker">трекер уколов</a>, <a href="/ru/injection-site-tracker">чередование мест уколов</a>, <a href="/ru/ozempic-tracker-app">приложение для Оземпика</a> и <a href="/ru/best-glp1-tracker-apps">сравнение трекеров GLP-1</a>.</p>
+
+    
+    
+    
+
+    <h2>Источники</h2>
+    
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro" rel="nofollow noopener">European Medicines Agency. Mounjaro: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a622044.html" rel="nofollow noopener">MedlinePlus (NIH). Tirzepatide injection</a></li>
+    </ul>
+
+    <p class="meta">Dozify — это инструмент для учёта, а не медицинское изделие. Приложение не рекомендует дозы и не даёт медицинских советов. Mounjaro®, Zepbound® и KwikPen® — товарные знаки Eli Lilly and Company; Dozify не связан с Lilly.</p>
+    
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/ru" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Правовая информация</h3>
+          
+          <a href="/ru/privacy">Политика конфиденциальности</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/ru/terms">Условия</a>
+          
+          <a href="/ru/editorial-policy">Редакционная политика</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Учёт</h3>
+          
+          <a href="/ru/glp1-shot-tracker">Трекер уколов GLP-1</a>
+          
+          <a href="/ru/mounjaro-tracker-app">Приложение для Мунджаро</a>
+          
+          <a href="/ru/ozempic-tracker-app">Приложение для Оземпика</a>
+          
+          <a href="/ru/injection-site-tracker">Трекер мест инъекций</a>
+          
+          <a href="/ru/glp1-weight-tracker">Трекер веса на GLP-1</a>
+          
+          <a href="/ru/glp1-side-effect-journal">Дневник побочных эффектов</a>
+          
+          <a href="/ru/glp1-vial-tracker">Трекер флаконов</a>
+          
+          <a href="/ru/private-glp1-tracker">Приватный трекер GLP-1</a>
+          
+          <a href="/ru/glp1-appointment-report">Отчёт для врача</a>
+          
+          <a href="/ru/switch-glp1-tracker-app">Переход из другого приложения</a>
+          
+          <a href="/ru/best-glp1-tracker-apps">Сравнить трекеры GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Помощь</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/mounjaro-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/mounjaro-takip-uygulamasi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/mounjaro-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/mounjaro-tracker-app" hreflang="cs" lang="cs">Čeština</a><a href="/da/mounjaro-tracker-app" hreflang="da" lang="da">Dansk</a><a href="/de/mounjaro-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/mounjaro-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/mounjaro-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/mounjaro-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/mounjaro-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/mounjaro-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/mounjaro-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/mounjaro-tracker-app" hreflang="ja" lang="ja">日本語</a><a href="/ko/mounjaro-tracker-app" hreflang="ko" lang="ko">한국어</a><a href="/nb/mounjaro-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/mounjaro-tracker-app" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/mounjaro-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/mounjaro-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/mounjaro-tracker-app" hreflang="ru" lang="ru" aria-current="page">Русский</a><a href="/sv/mounjaro-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/mounjaro-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/mounjaro-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

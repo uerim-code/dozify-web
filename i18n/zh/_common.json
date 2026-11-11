@@ -85,6 +85,14 @@
   "Sources": "参考来源",
   "US ratings": "美国评分",
   "Yes": "是",
-  "Compare GLP-1 tracker apps": "比较GLP-1记录应用"
+  "Compare GLP-1 tracker apps": "比较GLP-1记录应用",
+  "<strong>A PDF for your doctor.</strong> A summary PDF of what you logged is free twice a month; the fuller doctor-visit report is Premium.": "<strong>给医生看的 PDF。</strong>你所记录内容的摘要 PDF 每月可免费生成两次；内容更完整的就诊报告属于 Premium。",
+  "<strong>AI meal-photo estimate.</strong> Photograph a meal and get a draft of calories and protein per item, to check and correct before saving. The first one is free, then it is Premium.": "<strong>AI 餐食拍照估算。</strong>给一餐拍张照，就能得到每样食物的热量和蛋白质草稿，保存前可以核对和修改。第一次免费，之后属于 Premium。",
+  "Is Dozify available for Android?": "Dozify 有 Android 版吗？",
+  "Mounjaro tracker app": "Mounjaro（穆峰达）记录 App",
+  "No. Dozify is iPhone only.": "没有。Dozify 仅限 iPhone。",
+  "Ozempic tracker app": "Ozempic（诺和泰）记录 App",
+  "What Dozify will not do": "Dozify 不会做的事",
+  "When a dose is late": "某一剂晚了怎么办"
  }
 }

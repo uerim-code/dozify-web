@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ozempic app: ugentlig injektion, steder og bivirkninger</title>
+  <meta property="og:url" content="https://dozify.app/da/ozempic-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Ozempic app til iPhone: dage til din næste ugentlige injektion, påmindelse på dagen, rotation af injektionssted, vægt, bivirkninger og en PDF til lægen.">
+  <meta property="og:title" content="Ozempic app: ugentlig injektion, steder og bivirkninger">
+  <meta property="og:description" content="Ozempic app til iPhone: dage til din næste ugentlige injektion, påmindelse på dagen, rotation af injektionssted, vægt, bivirkninger og en PDF til lægen.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify – en privat GLP-1-tracker til injektioner og vægt på iPhone">
+  <meta name="twitter:title" content="Ozempic app: ugentlig injektion, steder og bivirkninger">
+  <meta name="twitter:description" content="Ozempic app til iPhone: dage til din næste ugentlige injektion, påmindelse på dagen, rotation af injektionssted, vægt, bivirkninger og en PDF til lægen.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify – en privat GLP-1-tracker til injektioner og vægt på iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="da_DK">
+
+  <link rel="canonical" href="https://dozify.app/da/ozempic-tracker-app">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/ozempic-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/ozempic-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/ozempic-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/ozempic-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/ozempic-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/ozempic-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/ozempic-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/ozempic-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/ozempic-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/ozempic-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/ozempic-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/ozempic-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/ozempic-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/ozempic-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/ozempic-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/ozempic-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/ozempic-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/ozempic-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/ozempic-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/ozempic-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/ozempic-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/ozempic-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/ozempic-tracker-app">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/da",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "da"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/da",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Registrér GLP-1-injektioner og daglige piller, skift injektionssted, følg vægt, bivirkninger og madstøj, og tag billeder af måltider for AI-kalorier. iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "da"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/da/ozempic-tracker-app#webpage",
+        "url": "https://dozify.app/da/ozempic-tracker-app",
+        "name": "Ozempic app: ugentlig injektion, steder og bivirkninger",
+        "description": "Ozempic app til iPhone: dage til din næste ugentlige injektion, påmindelse på dagen, rotation af injektionssted, vægt, bivirkninger og en PDF til lægen.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "da",
+        "breadcrumb": {
+          "@id": "https://dozify.app/da/ozempic-tracker-app#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Findes der en gratis Ozempic app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozify er gratis at hente, og registrering af Ozempic-doser, påmindelsen på doseringsdagen, rotation af injektionssted, vægt og bivirkninger er gratis uden tidsbegrænsning. Premium er et valgfrit abonnement, 6,99 $ om måneden eller 39,99 $ om året i den amerikanske App Store (priserne varierer fra land til land), som tilføjer rapporten til lægebesøg, tendensgrafer, AI-skøn af måltider efter det første og den estimerede niveaukurve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jeg har glemt min Ozempic-dosis. Hvad siger produktinformationen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Den amerikanske produktinformation siger, at dosen skal tages så hurtigt som muligt inden for 5 dage efter den glemte dosis og springes over, hvis der er gået mere end 5 dage, hvorefter du fortsætter på din sædvanlige dag. Wegovys tidsvindue er kortere. Tjek indlægssedlen i din pakning, og spørg apoteket eller din læge, hvis du er i tvivl. Dozify viser, hvornår din seneste dosis blev registreret; appen bestemmer det ikke for dig."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hvor skal jeg injicere Ozempic?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Den amerikanske produktinformation nævner maven, låret og overarmen og beder om et andet sted hver uge, når du bruger samme område. Dozifys kropskort husker, hvor hver injektion blev sat, og peger på det sted, du har brugt mindst for nylig. Mere om injektionssteder ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kan jeg registrere Ozempic og Wegovy i samme app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Begge findes på lægemiddellisten. Ét aktivt lægemiddel er gratis; at registrere to på samme tid er en del af Premium. Hvis din læge skifter dig fra det ene til det andet, bliver de doser, du allerede har registreret, på samme tidslinje."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Findes Dozify til Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej. Dozify er kun til iPhone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Fortæller Dozify mig, hvilken Ozempic-dosis jeg skal tage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej. Appen registrerer den dosis, din læge har valgt, og foreslår aldrig en dosis eller en ændring af den."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Er Dozify lavet af Novo Nordisk?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej. Dozify er en uafhængig app. Ozempic® og Wegovy® er varemærker tilhørende Novo Nordisk A/S, og Dozify er ikke tilknyttet Novo Nordisk."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/da/ozempic-tracker-app#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Forside",
+            "item": "https://dozify.app/da"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Ozempic app",
+            "item": "https://dozify.app/da/ozempic-tracker-app"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/da" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/da#features">Funktioner</a>
+        
+        <a href="/da#privacy">Privatliv</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/da">Forside</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>Ozempic app</span>
+      
+    </div>
+    <h1>En Ozempic® app: den ugentlige injektion, stedet og hvordan du har det, registreret</h1>
+    
+    <p class="meta">Ozempic er én injektion om ugen, på samme dag. Dozify holder styr på dagene til den næste, minder dig om den på dagen, skifter injektionssted på et kropskort og gemmer din vægt og dine bivirkninger ved siden af hver dosis. Appen registrerer din læges plan; den beregner eller ændrer aldrig en dosis.</p>
+    
+
+    <h2>Det siger produktinformationen for Ozempic</h2>
+    <p>Citeret fra den amerikanske produktinformation på DailyMed, kontrolleret den 11. november 2026. Indlægssedlen i din egen pakning kan formulere det anderledes, og det er den indlægsseddel, der gælder for dig.</p>
+    <ul>
+      <li><strong>Plan:</strong> »Giv OZEMPIC én gang om ugen, på samme dag hver uge, på et hvilket som helst tidspunkt af dagen, med eller uden mad.«</li>
+      <li><strong>Hvor:</strong> »Injicer OZEMPIC subkutant i maven, låret eller overarmen.« Når du injicerer i samme område af kroppen, beder produktinformationen om »et andet injektionssted hver uge«.</li>
+      <li><strong>En glemt dosis:</strong> giv den »så hurtigt som muligt inden for 5 dage efter den glemte dosis. Hvis der er gået mere end 5 dage, springes den glemte dosis over, og den næste dosis gives på den planlagte dag.«</li>
+      <li><strong>Flytning af dagen:</strong> »Ugedagen for administrationen kan om nødvendigt ændres, så længe der er mindst 2 dage (>48 timer) mellem to doser.«</li>
+    </ul>
+    <p>Ozempic er semaglutid, der ordineres mod type 2-diabetes. Wegovy® er semaglutid, der ordineres til vægtkontrol, og dens produktinformation angiver et andet tidsvindue for en glemt dosis, så de to kan ikke bruges i stedet for hinanden: følg indlægssedlen for det produkt, du har fået ordineret. I EU er Ozempic godkendt af Det Europæiske Lægemiddelagentur (EMA), som offentliggør EU-produktinformationen og indlægssedlen.</p>
+
+    
+    
+    
+    
+
+    <h2>Det gør Dozify for dig, der tager Ozempic</h2>
+    <ul>
+      <li><strong>Dage til næste injektion, på den første skærm.</strong> Åbn appen, og den viser, hvilken dag din næste injektion er, og hvor mange dage der er til.</li>
+      <li><strong>En påmindelse på din Ozempic-dag,</strong> på det tidspunkt, du vælger. »Jeg har taget den« i notifikationen registrerer dosen, uden at du skal åbne appen.</li>
+      <li><strong>Rotation af injektionssted.</strong> Tryk der, hvor du injicerede, på kropskortet. Næste uge er det sted, du har brugt mindst for nylig, allerede valgt, og det er netop det, »et andet injektionssted hver uge« beder dig om.</li>
+      <li><strong>Vægt og bivirkninger ved siden af hver dosis.</strong> Registrér kvalme, forstoppelse eller træthed, og hvor slemt det var, og din vægt på få sekunder, på samme tidslinje som dine injektioner.</li>
+      <li><strong>En PDF til lægen.</strong> En oversigts-PDF over det, du har registreret, er gratis to gange om måneden; den mere udførlige rapport til lægebesøg er Premium.</li>
+      <li><strong>AI-skøn ud fra et billede af måltidet.</strong> Tag et billede af et måltid, og få et udkast med kalorier og protein pr. del, som du tjekker og retter, før du gemmer. Det første er gratis, derefter er det en del af Premium.</li>
+    </ul>
+    <p>Dosisregistrering, påmindelsen på doseringsdagen, rotation af injektionssted og registrering af vægt og bivirkninger er gratis, uden tidsbegrænsning. Premium tilføjer desuden vægtkurver, tidsvisningen for bivirkninger og en <a href="/da/glp1-medication-level">estimeret kurve over semaglutidniveauet</a> ud fra dine registrerede doser. Tager du Ozempic som daglig tablet, finder du det på siden om <a href="/da/glp1-pill-tracker">pilletrackeren</a>.</p>
+
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/da/home-next-dose.webp?v=0ca5dbc8" srcset="/screenshots/da/home-next-dose-400w.webp?v=9c5f61d4 400w, /screenshots/da/home-next-dose.webp?v=0ca5dbc8 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Dozifys startskærm, der tæller dagene ned til den næste ugentlige Ozempic-injektion"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/da/side-effect-diary.webp?v=d7de146f" srcset="/screenshots/da/side-effect-diary-400w.webp?v=9fe63dff 400w, /screenshots/da/side-effect-diary.webp?v=d7de146f 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Bivirkningsdagbogen i Dozify med hvert symptom, og hvor slemt det var"></div></figure>
+      
+      
+    </div>
+
+    <h2>Når en dosis bliver forsinket</h2>
+    <p>»Jeg har glemt min Ozempic-dosis« er det spørgsmål, folk skriver oftest, og produktinformationen svarer i dage regnet fra den glemte dosis. Dozify gemmer datoen for hver injektion, du registrerer, så du kan se præcis, hvor mange dage siden den seneste var, i stedet for at stykke ugen sammen igen. Hvad du skal gøre med det tal, står i indlægssedlen; er du i tvivl, så spørg apoteket eller din læge. Appen bestemmer det ikke for dig. Tidsvinduerne for alle GLP-1-lægemidler side om side: <a href="/da/articles/missed-glp1-dose">hvad hver indlægsseddel siger om en glemt dosis</a>.</p>
+
+    
+    
+
+    <h2>Det gør Dozify ikke</h2>
+    <p>Den beregner ikke doser, tæller ikke klik på pennen, omregner ikke mellem produkter og foreslår ikke, hvornår du skal trappe op; din dosis er din læges beslutning. Den kan ikke vurdere et injektionssted eller et symptom: stærke mavesmerter, opkastning, der ikke holder op, eller en knude, der ikke forsvinder, hører hjemme hos en behandler. Og den lover intet om din vægt eller dit blodsukker. Det, den viser, er det, du har registreret.</p>
+
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-ozempic-tracker-app-da&mt=8" class="btn btn-primary">Hent i App Store</a></p>
+
+    <h2>Spørgsmål</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Findes der en gratis Ozempic app?</h3>
+        
+        <p>Dozify er gratis at hente, og registrering af Ozempic-doser, påmindelsen på doseringsdagen, rotation af injektionssted, vægt og bivirkninger er gratis uden tidsbegrænsning. Premium er et valgfrit abonnement, 6,99 $ om måneden eller 39,99 $ om året i den amerikanske App Store (priserne varierer fra land til land), som tilføjer rapporten til lægebesøg, tendensgrafer, AI-skøn af måltider efter det første og den estimerede niveaukurve.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Jeg har glemt min Ozempic-dosis. Hvad siger produktinformationen?</h3>
+        
+        <p>Den amerikanske produktinformation siger, at dosen skal tages så hurtigt som muligt inden for 5 dage efter den glemte dosis og springes over, hvis der er gået mere end 5 dage, hvorefter du fortsætter på din sædvanlige dag. Wegovys tidsvindue er kortere. Tjek indlægssedlen i din pakning, og spørg apoteket eller din læge, hvis du er i tvivl. Dozify viser, hvornår din seneste dosis blev registreret; appen bestemmer det ikke for dig.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Hvor skal jeg injicere Ozempic?</h3>
+        
+        <p>Den amerikanske produktinformation nævner maven, låret og overarmen og beder om et andet sted hver uge, når du bruger samme område. Dozifys kropskort husker, hvor hver injektion blev sat, og peger på det sted, du har brugt mindst for nylig. <a href="/da/articles/glp1-injection-sites">Mere om injektionssteder</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Kan jeg registrere Ozempic og Wegovy i samme app?</h3>
+        
+        <p>Ja. Begge findes på lægemiddellisten. Ét aktivt lægemiddel er gratis; at registrere to på samme tid er en del af Premium. Hvis din læge skifter dig fra det ene til det andet, bliver de doser, du allerede har registreret, på samme tidslinje.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Findes Dozify til Android?</h3>
+        
+        <p>Nej. Dozify er kun til iPhone.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Fortæller Dozify mig, hvilken Ozempic-dosis jeg skal tage?</h3>
+        
+        <p>Nej. Appen registrerer den dosis, din læge har valgt, og foreslår aldrig en dosis eller en ændring af den.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Er Dozify lavet af Novo Nordisk?</h3>
+        
+        <p>Nej. Dozify er en uafhængig app. Ozempic® og Wegovy® er varemærker tilhørende Novo Nordisk A/S, og Dozify er ikke tilknyttet Novo Nordisk.</p>
+        
+      </div>
+    </div>
+
+    <h2>Læs videre</h2>
+    <p>Guides med navngivne kilder: <a href="/da/articles/missed-glp1-dose">en glemt dosis, indlægsseddel for indlægsseddel</a>, <a href="/da/articles/glp1-injection-sites">hvor du injicerer, og hvordan du skifter sted</a>, <a href="/da/articles/glp1-side-effects">bivirkninger ved Ozempic og Wegovy</a> og <a href="/da/articles/storing-glp1-pens">opbevaring af en pen</a>.</p>
+    <p>Andre steder i Dozify: <a href="/da/glp1-shot-tracker">injektionstrackeren</a>, <a href="/da/glp1-pill-tracker">pilletrackeren</a>, <a href="/da/mounjaro-tracker-app">Mounjaro-appen</a> og <a href="/da/best-glp1-tracker-apps">GLP-1-apps sammenlignet</a>.</p>
+
+    
+    
+    
+
+    <h2>Kilder</h2>
+    
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener">DailyMed (NLM). Ozempic (semaglutide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic" rel="nofollow noopener">European Medicines Agency. Ozempic: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a618008.html" rel="nofollow noopener">MedlinePlus (NIH). Semaglutide injection</a></li>
+    </ul>
+
+    <p class="meta">Dozify er et registreringsværktøj, ikke medicinsk udstyr. Appen anbefaler ikke doser og giver ikke medicinsk rådgivning. Ozempic® og Wegovy® er varemærker tilhørende Novo Nordisk A/S; Dozify er ikke tilknyttet Novo Nordisk.</p>
+    
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/da" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Juridisk</h3>
+          
+          <a href="/da/privacy">Privatlivspolitik</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/da/terms">Vilkår</a>
+          
+          <a href="/da/editorial-policy">Redaktionel politik</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Registrering</h3>
+          
+          <a href="/da/glp1-shot-tracker">GLP-1-injektionstracker</a>
+          
+          <a href="/da/mounjaro-tracker-app">Mounjaro app</a>
+          
+          <a href="/da/ozempic-tracker-app">Ozempic app</a>
+          
+          <a href="/da/injection-site-tracker">Tracker til injektionssteder</a>
+          
+          <a href="/da/glp1-weight-tracker">GLP-1-vægttracker</a>
+          
+          <a href="/da/glp1-side-effect-journal">Bivirkningsdagbog</a>
+          
+          <a href="/da/glp1-vial-tracker">Hætteglastracker</a>
+          
+          <a href="/da/private-glp1-tracker">Privat GLP-1-tracker</a>
+          
+          <a href="/da/glp1-appointment-report">Lægerapport</a>
+          
+          <a href="/da/switch-glp1-tracker-app">Skift fra en anden app</a>
+          
+          <a href="/da/best-glp1-tracker-apps">Sammenlign GLP-1-apps</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Hjælp</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/ozempic-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/ozempic-takip-uygulamasi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/ozempic-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/ozempic-tracker-app" hreflang="cs" lang="cs">Čeština</a><a href="/da/ozempic-tracker-app" hreflang="da" lang="da" aria-current="page">Dansk</a><a href="/de/ozempic-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/ozempic-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/ozempic-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/ozempic-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/ozempic-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/ozempic-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/ozempic-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/ozempic-tracker-app" hreflang="ja" lang="ja">日本語</a><a href="/ko/ozempic-tracker-app" hreflang="ko" lang="ko">한국어</a><a href="/nb/ozempic-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/ozempic-tracker-app" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/ozempic-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/ozempic-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/ozempic-tracker-app" hreflang="ru" lang="ru">Русский</a><a href="/sv/ozempic-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/ozempic-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/ozempic-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

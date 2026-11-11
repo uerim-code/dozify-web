@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zepbound Tracker App — Dozify</title>
+  <meta property="og:url" content="https://dozify.app/zepbound-tracker-app">
+  <link rel="canonical" href="https://dozify.app/zepbound-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488"/>
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z"/><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/#features" data-lang="en">Features</a>
+        <a href="/#features" data-lang="tr">Özellikler</a>
+        <a href="/#privacy" data-lang="en">Privacy</a>
+        <a href="/#privacy" data-lang="tr">Gizlilik</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/" data-lang="en">Home</a>
+      <span aria-hidden="true">/</span>
+      <span data-lang="en">Zepbound tracker app</span>
+    </div>
+    <h1 data-lang="en">A Zepbound® tracker app for the weekly shot, site rotation and side effects</h1>
+    <p class="meta" data-lang="en">Zepbound is one injection a week. Dozify shows how many days are left until the next one, reminds you on the day, suggests the next injection site and keeps your weight and side effects next to each dose. It records the plan your prescriber set; it never calculates or changes a dose.</p>
+
+    <h2 data-lang="en">What the Zepbound label says</h2>
+    <p data-lang="en">Quoted from the US prescribing information on DailyMed, checked on 11 November 2026. The leaflet that came with your pen or vial is the one that applies to you.</p>
+    <ul data-lang="en">
+      <li><strong>Schedule:</strong> "Administer ZEPBOUND once weekly at any time of day, with or without meals."</li>
+      <li><strong>Where:</strong> "Inject ZEPBOUND subcutaneously in the abdomen, thigh, or another person should inject in the back of the upper arm. Rotate injection sites with each dose."</li>
+      <li><strong>A missed dose:</strong> give it "as soon as possible within 4 days (96 hours) after the missed dose. If more than 4 days have passed, skip the missed dose and administer the next dose on the regularly scheduled day."</li>
+      <li><strong>Moving the day:</strong> "The day of weekly administration can be changed, if necessary, as long as the time between the two doses is at least 3 days (72 hours)."</li>
+    </ul>
+    <p data-lang="en">The US label lists four presentations: a single-dose pen, a single-dose vial, a multi-dose vial and a KwikPen®, the last two holding four doses each. Zepbound is tirzepatide, the same molecule as Mounjaro®; outside the United States, tirzepatide for weight management is usually sold as Mounjaro, and the <a href="/mounjaro-tracker-app">Mounjaro tracker app</a> page covers it.</p>
+
+    <h2 data-lang="en">What Dozify does for someone on Zepbound</h2>
+    <ul data-lang="en">
+      <li><strong>Days to the next dose, on the first screen.</strong> Open the app and it tells you which day your next injection is and how many days away.</li>
+      <li><strong>A reminder on the dose day,</strong> at the time you actually inject. "I took it" on the notification logs the dose without opening the app.</li>
+      <li><strong>Injection-site rotation.</strong> Tap where you injected on the body map (abdomen, thigh or upper arm, left or right). Next time, the area you have used least recently is already selected.</li>
+      <li><strong>Weight and side effects next to each dose.</strong> Log nausea or constipation with how bad it was, and your weight in a few seconds, on the same timeline as your injections.</li>
+      <li><strong>A PDF for your doctor.</strong> A summary PDF of what you logged is free twice a month; the fuller doctor-visit report is Premium.</li>
+      <li><strong>Vials and KwikPens.</strong> With Premium, the app counts the doses left in a vial or a KwikPen as you log them and keeps the days since a vial was opened. See <a href="/glp1-vial-tracker">vial tracking</a>.</li>
+      <li><strong>AI meal-photo estimate.</strong> Photograph a meal and get a draft of calories and protein per item, to check and correct before saving. The first one is free, then it is Premium.</li>
+    </ul>
+    <p data-lang="en">Dose logging, the dose-day reminder, site rotation and logging your weight and side effects are free, with no time limit. Premium also adds weight trend charts, the side-effect timing view and an <a href="/glp1-medication-level">estimated tirzepatide level curve</a> drawn from your logged doses.</p>
+
+    <div class="screenshot-strip">
+      <figure class="shot" data-lang="en"><div class="device"><img data-lang="en" src="screenshots/en/home-next-dose.webp" width="750" height="1630" loading="lazy" alt="Dozify home screen counting the days to the next weekly Zepbound injection"></div></figure>
+      <figure class="shot" data-lang="en"><div class="device"><img data-lang="en" src="screenshots/en/vial-stock.webp" width="750" height="1630" loading="lazy" alt="Dozify stock screen with the doses left in a vial and the days since it was opened"></div></figure>
+    </div>
+
+    <h2 data-lang="en">When a dose is late</h2>
+    <p data-lang="en">"Missed my Zepbound dose by two days" is a common search, and the label answers it in days counted from the missed dose. Dozify keeps the date of every injection you log, so you can see exactly how many days have passed instead of reconstructing the week. What to do with that number is in your leaflet; if you are unsure, ask your pharmacist or prescriber. The app does not decide it for you. The windows for every GLP-1, side by side: <a href="/articles/missed-glp1-dose">what each leaflet says about a missed dose</a>.</p>
+
+    <h2 data-lang="en">What Dozify will not do</h2>
+    <p data-lang="en">It does not calculate doses, work out how much to draw from a vial, convert between pens and vials or suggest when to step up; your dose is your prescriber's decision. It cannot judge an injection site or a symptom: a lump that stays, severe stomach pain or vomiting that will not stop is for a clinician. And it makes no promise about your weight. What it shows is what you logged.</p>
+
+    <p style="text-align:center;margin:32px 0">
+      <a href="https://apps.apple.com/app/dozify/id6764325653" class="btn btn-primary" data-lang="en">Download on the App Store</a>
+    </p>
+
+    <h2 data-lang="en">Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3 data-lang="en">Is there a free Zepbound tracker app?</h3>
+        <p data-lang="en">Dozify is free to download, and logging Zepbound doses, the dose-day reminder, site rotation, weight and side effects are free with no time limit. Premium is an optional subscription, $6.99 a month or $39.99 a year on the US App Store, that adds vial and KwikPen dose counts, the doctor-visit report, trend charts, AI meal estimates after the first one and the estimated level curve.</p>
+      </div>
+      <div class="faq-item">
+        <h3 data-lang="en">I missed my Zepbound dose by a few days. What does the label say?</h3>
+        <p data-lang="en">The US label says to take it as soon as possible within 4 days (96 hours) of the missed dose, and to skip it if more than 4 days have passed, then carry on on your usual day. Check the leaflet that came with your medicine and ask your pharmacist or prescriber if you are unsure. Dozify shows when your last dose was logged; it does not decide for you.</p>
+      </div>
+      <div class="faq-item">
+        <h3 data-lang="en">Where do I inject Zepbound?</h3>
+        <p data-lang="en">The US label names the abdomen and the thigh, and the back of the upper arm when someone else injects, and says to rotate sites with each dose. Dozify's body map remembers where each injection went and points to the area you have used least recently. <a href="/articles/glp1-injection-sites">More on injection sites</a>.</p>
+      </div>
+      <div class="faq-item">
+        <h3 data-lang="en">Does Dozify work with Zepbound vials?</h3>
+        <p data-lang="en">Yes. Logging each dose is free whether you use a pen or a vial. With Premium, the app also tracks what is left in a vial and the days since you opened it. It never tells you how much to draw up; that comes from your prescriber and the instructions with your vial.</p>
+      </div>
+      <div class="faq-item">
+        <h3 data-lang="en">Is Dozify available for Android?</h3>
+        <p data-lang="en">No. Dozify is iPhone only.</p>
+      </div>
+      <div class="faq-item">
+        <h3 data-lang="en">Is Dozify made by Lilly?</h3>
+        <p data-lang="en">No. Dozify is an independent app. Zepbound® and Mounjaro® are trademarks of Eli Lilly and Company, and Dozify is not affiliated with Lilly.</p>
+      </div>
+    </div>
+
+    <h2 data-lang="en">Read next</h2>
+    <p data-lang="en">Guides, with their sources named: <a href="/articles/missed-glp1-dose">a missed dose, leaflet by leaflet</a>, <a href="/articles/glp1-injection-sites">where to inject and how to rotate</a>, <a href="/articles/kwikpen-doses-left">counting the doses left in a KwikPen</a> and <a href="/articles/glp1-dose-schedule">the dosage chart from each label</a>.</p>
+    <p data-lang="en">Elsewhere in Dozify: <a href="/mounjaro-tracker-app">the Mounjaro tracker</a>, <a href="/glp1-vial-tracker">vial tracking</a>, <a href="/injection-site-tracker">site rotation</a> and <a href="/best-glp1-tracker-apps">GLP-1 tracker apps compared</a>.</p>
+
+    <h2 data-lang="en">Sources</h2>
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b" rel="nofollow noopener">DailyMed (NLM). Zepbound (tirzepatide) injection: US prescribing information</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a622044.html" rel="nofollow noopener">MedlinePlus (NIH). Tirzepatide injection</a></li>
+    </ul>
+
+    <p class="meta" data-lang="en">Dozify is a tracking tool, not a medical device. It does not recommend doses and does not provide medical advice. Zepbound®, Mounjaro® and KwikPen® are trademarks of Eli Lilly and Company; Dozify is not affiliated with Lilly.</p>
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488"/>
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z"/><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z"/>
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3 data-lang="en">Legal</h3>
+          <h3 data-lang="tr">Yasal</h3>
+          <a href="/privacy" data-lang="en">Privacy Policy</a>
+          <a href="/privacy" data-lang="tr">Gizlilik Politikası</a>
+          <a href="/kvkk">KVKK</a>
+          <a href="/terms" data-lang="en">Terms</a>
+          <a href="/terms" data-lang="tr">Kullanım Koşulları</a>
+          <a href="/editorial-policy" data-lang="en">Editorial policy</a>
+          <a href="/editorial-policy" data-lang="tr">Yayın ilkeleri</a>
+        </div>
+        <div class="footer-col">
+          <h3 data-lang="en">Tracking</h3>
+          <h3 data-lang="tr">Takip</h3>
+          <a href="/glp1-shot-tracker" data-lang="en">GLP-1 shot tracker</a>
+          <a href="/glp1-shot-tracker" data-lang="tr">GLP-1 iğne takibi</a>
+          <a href="/mounjaro-tracker-app" data-lang="en">Mounjaro tracker app</a>
+          <a href="/mounjaro-tracker-app" data-lang="tr">Mounjaro takip uygulaması</a>
+          <a href="/ozempic-tracker-app" data-lang="en">Ozempic tracker app</a>
+          <a href="/ozempic-tracker-app" data-lang="tr">Ozempic takip uygulaması</a>
+          <a href="/injection-site-tracker" data-lang="en">Injection site tracker</a>
+          <a href="/injection-site-tracker" data-lang="tr">Enjeksiyon bölgesi takibi</a>
+          <a href="/glp1-weight-tracker" data-lang="en">GLP-1 weight tracker</a>
+          <a href="/glp1-weight-tracker" data-lang="tr">GLP-1 kilo takibi</a>
+          <a href="/glp1-side-effect-journal" data-lang="en">Side-effect journal</a>
+          <a href="/glp1-side-effect-journal" data-lang="tr">Yan etki günlüğü</a>
+          <a href="/glp1-vial-tracker" data-lang="en">Vial tracker</a>
+          <a href="/glp1-vial-tracker" data-lang="tr">Flakon takibi</a>
+          <a href="/private-glp1-tracker" data-lang="en">Private GLP-1 tracker</a>
+          <a href="/private-glp1-tracker" data-lang="tr">Gizli GLP-1 takibi</a>
+          <a href="/glp1-appointment-report" data-lang="en">Doctor report</a>
+          <a href="/glp1-appointment-report" data-lang="tr">Doktor raporu</a>
+          <a href="/switch-glp1-tracker-app" data-lang="en">Switch from another app</a>
+          <a href="/switch-glp1-tracker-app" data-lang="tr">Başka uygulamadan geçiş</a>
+          <a href="/best-glp1-tracker-apps" data-lang="en">Compare GLP-1 tracker apps</a>
+          <a href="/best-glp1-tracker-apps" data-lang="tr">GLP-1 takip uygulamalarını karşılaştır</a>
+        </div>
+        <div class="footer-col">
+          <h3 data-lang="en">Help</h3>
+          <h3 data-lang="tr">Yardım</h3>
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -107,6 +107,11 @@ INTENT: dict[str, dict[str, tuple[str, str]]] = {
                                      "tr": ("değerlendirme", "sağlık uygulamaları veri güvenliği")},
     "articles/measurements-vs-scale": {"en": ("information", "body measurements vs scale weight loss"),
                                      "tr": ("bilgi", "vücut ölçüsü mü tartı mı")},
+    "mounjaro-tracker-app":         {"en": ("app search", "mounjaro tracker app"),
+                                     "tr": ("uygulama arayışı", "mounjaro takip uygulaması")},
+    "ozempic-tracker-app":          {"en": ("app search", "ozempic tracker app"),
+                                     "tr": ("uygulama arayışı", "ozempic takip uygulaması")},
+    "zepbound-tracker-app":         {"en": ("app search", "zepbound tracker app")},
     "articles/units-vs-milligrams": {"en": ("information, safety", "compounded semaglutide units to mg"),
                                      "tr": ("bilgi, güvenlik", "semaglutid ünite mg dönüşümü")},
 }
@@ -388,6 +393,23 @@ META: dict[str, dict[str, tuple[str, str]]] = {
                "Log Wegovy, Ozempic tablet, Rybelsus or Foundayo daily, with a free morning reminder and the label's empty-stomach note. One history with your pens."),
         "tr": ("Wegovy Hap Takibi — Günlük GLP-1 Tablet Kaydı",
                "Wegovy, Ozempic tablet, Rybelsus ya da Foundayo'yu her gün kaydet; ücretsiz sabah hatırlatıcısı ve prospektüsteki aç karnına notu yanında. Kalemle tek geçmiş."),
+    },
+    "mounjaro-tracker-app": {
+        "en": ("Mounjaro Tracker App: Dose Day, Sites, Side Effects",
+               "Track Mounjaro on iPhone: days to your next weekly dose, a dose-day reminder, injection-site rotation, weight and side effects. Free core features."),
+        "tr": ("Mounjaro Takip Uygulaması: Doz Günü, Bölge, Yan Etki",
+               "Mounjaro'yu iPhone'da takip et: sıradaki doza kalan gün, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etkiler. Temel özellikler ücretsiz."),
+    },
+    "ozempic-tracker-app": {
+        "en": ("Ozempic Tracker App: Weekly Shot, Sites, Side Effects",
+               "Track Ozempic on iPhone: days to your next weekly shot, a reminder on the day, site rotation, weight and side effects, and a PDF for your doctor."),
+        "tr": ("Ozempic Takip Uygulaması: Haftalık İğne, Bölge, Yan Etki",
+               "Ozempic'i iPhone'da takip et: sıradaki iğneye kalan gün, doz günü hatırlatıcısı, bölge rotasyonu, kilo, yan etkiler ve doktor için PDF."),
+    },
+    # English only: Zepbound is a US brand (see build-languages.PAGES).
+    "zepbound-tracker-app": {
+        "en": ("Zepbound Tracker App: Weekly Dose, Sites, Vials",
+               "Track Zepbound on iPhone: days to your next weekly dose, a reminder on the day, site rotation, vial and KwikPen counts, weight and side effects."),
     },
     "glp1-medication-level": {
         "en": ("GLP-1 Medication Level Chart — Estimated From Your Doses",

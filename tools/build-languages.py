@@ -106,6 +106,13 @@ PAGES: dict[str, tuple[str, str]] = {
     "articles/food-noise.html":         ("articles/food-noise", "makaleler/yemek-gurultusu"),
     "articles/protein-on-glp1.html":    ("articles/protein-on-glp1", "makaleler/glp1-ve-protein"),
     "articles/kwikpen-doses-left.html": ("articles/kwikpen-doses-left", "makaleler/kwikpen-kalan-doz"),
+    "mounjaro-tracker-app.html":      ("mounjaro-tracker-app", "mounjaro-takip-uygulamasi"),
+    "ozempic-tracker-app.html":       ("ozempic-tracker-app", "ozempic-takip-uygulamasi"),
+    # No Turkish page: Zepbound is not sold in Turkey, where tirzepatide is
+    # Mounjaro. A Turkish page for a brand nobody there can be prescribed would
+    # be a page written for a query that does not exist. None means "no
+    # Turkish copy"; every builder and check below skips it.
+    "zepbound-tracker-app.html":      ("zepbound-tracker-app", None),
 }
 
 # The share image is the same for every page, so its description is written
@@ -147,7 +154,10 @@ def rewrite_links(html: str, lang: str) -> str:
     # Longest first, so /articles/what-is-glp1 is not eaten by /articles.
     for src, (en, tr) in sorted(PAGES.items(), key=lambda kv: -len(kv[1][0])):
         old = "/" + PAGES[src][0]
-        new = "/" + lang + "/" + (en if lang == "en" else tr)
+        if lang == "tr" and tr is None:
+            new = "/en/" + en  # no Turkish copy: the English page is the one that exists
+        else:
+            new = "/" + lang + "/" + (en if lang == "en" else tr)
         if PAGES[src][0] == "":
             continue  # the bare "/" is handled below
         html = html.replace(f'href="{old}"', f'href="{new}"')
@@ -160,12 +170,13 @@ def rewrite_links(html: str, lang: str) -> str:
 
 
 def head_tags(lang: str, en_slug: str, tr_slug: str) -> str:
-    en_url, tr_url = url_for("en", en_slug), url_for("tr", tr_slug)
+    en_url = url_for("en", en_slug)
+    tr_url = url_for("tr", tr_slug) if tr_slug is not None else None
     self_url = en_url if lang == "en" else tr_url
     return (
         f'\n  <link rel="canonical" href="{self_url}">'
         f'\n  <link rel="alternate" hreflang="en" href="{en_url}">'
-        f'\n  <link rel="alternate" hreflang="tr" href="{tr_url}">'
+        + (f'\n  <link rel="alternate" hreflang="tr" href="{tr_url}">' if tr_url else "")
         + "".join(f'\n  <link rel="alternate" hreflang="{I18N_LANGS[l][0]}" href="{url_for(l, en_slug)}">'
                   for l in langs_for(en_slug))
         + f'\n  <link rel="alternate" hreflang="x-default" href="{en_url}">'
@@ -294,7 +305,7 @@ def build_page(src: str, lang: str, en_slug: str, tr_slug: str) -> str:
     html = rewrite_links(html, lang)
 
     other_url = url_for("tr" if lang == "en" else "en",
-                        tr_slug if lang == "en" else en_slug)
+                        (tr_slug or "") if lang == "en" else en_slug)
     switcher = SWITCHER[lang].format(other=other_url)
     html = re.sub(r"(</nav>)", switcher + r"\1", html, count=1)
 
@@ -379,11 +390,13 @@ def write_sitemap(pages: list[tuple[str, str, str]]) -> int:
                 stamp = datetime.date.today().isoformat()
         except Exception:
             stamp = ""
-        en_url, tr_url = url_for("en", en_slug), url_for("tr", tr_slug)
+        en_url = url_for("en", en_slug)
+        tr_url = url_for("tr", tr_slug) if tr_slug is not None else None
         extra = [(I18N_LANGS[l][0], url_for(l, en_slug)) for l in langs_for(en_slug)]
-        alts = ([("en", en_url), ("tr", tr_url)] + extra + [("x-default", en_url)])
+        own = [("en", en_url)] + ([("tr", tr_url)] if tr_url else [])
+        alts = own + extra + [("x-default", en_url)]
         alt_xml = "".join(f'    <xhtml:link rel="alternate" hreflang="{c}" href="{u}"/>\n' for c, u in alts)
-        for self_url in [en_url, tr_url] + [u for _c, u in extra]:
+        for self_url in [u for _c, u in own] + [u for _c, u in extra]:
             rows.append(
                 f"  <url>\n    <loc>{self_url}</loc>\n"
                 + (f"    <lastmod>{stamp}</lastmod>\n" if stamp else "")
@@ -513,6 +526,8 @@ def main() -> int:
             shutil.rmtree(tree)
     for src, (en_slug, tr_slug) in PAGES.items():
         for lang in ("en", "tr"):
+            if lang == "tr" and tr_slug is None:
+                continue
             slug = en_slug if lang == "en" else tr_slug
             out = path_for(lang, slug)
             out.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오젬픽 기록 앱: 주 1회 주사 알림, 주사 위치, 부작용</title>
+  <meta property="og:url" content="https://dozify.app/ko/ozempic-tracker-app">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="iPhone에서 오젬픽 기록: 다음 주사까지 남은 날짜, 당일 알림, 주사 부위 순환, 체중과 부작용, 의사에게 보여 줄 PDF까지.">
+  <meta property="og:title" content="오젬픽 기록 앱: 주 1회 주사 알림, 주사 위치, 부작용">
+  <meta property="og:description" content="iPhone에서 오젬픽 기록: 다음 주사까지 남은 날짜, 당일 알림, 주사 부위 순환, 체중과 부작용, 의사에게 보여 줄 PDF까지.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — iPhone용 개인 GLP-1 주사·체중 기록 앱">
+  <meta name="twitter:title" content="오젬픽 기록 앱: 주 1회 주사 알림, 주사 위치, 부작용">
+  <meta name="twitter:description" content="iPhone에서 오젬픽 기록: 다음 주사까지 남은 날짜, 당일 알림, 주사 부위 순환, 체중과 부작용, 의사에게 보여 줄 PDF까지.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — iPhone용 개인 GLP-1 주사·체중 기록 앱">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="ko_KR">
+
+  <link rel="canonical" href="https://dozify.app/ko/ozempic-tracker-app">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/ozempic-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/ozempic-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/ozempic-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/ozempic-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/ozempic-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/ozempic-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/ozempic-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/ozempic-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/ozempic-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/ozempic-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/ozempic-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/ozempic-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/ozempic-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/ozempic-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/ozempic-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/ozempic-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/ozempic-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/ozempic-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/ozempic-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/ozempic-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/ozempic-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/ozempic-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/ozempic-tracker-app">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/ko",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ko"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/ko",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "위고비·마운자로 등 GLP-1 주사와 매일 먹는 알약을 기록하고, 주사 부위 순환, 체중·부작용·푸드 노이즈까지 관리하세요. 식사 사진으로 AI 칼로리·단백질 계산도 돼요.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "ko"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/ko/ozempic-tracker-app#webpage",
+        "url": "https://dozify.app/ko/ozempic-tracker-app",
+        "name": "오젬픽 기록 앱: 주 1회 주사 알림, 주사 위치, 부작용",
+        "description": "iPhone에서 오젬픽 기록: 다음 주사까지 남은 날짜, 당일 알림, 주사 부위 순환, 체중과 부작용, 의사에게 보여 줄 PDF까지.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "ko",
+        "breadcrumb": {
+          "@id": "https://dozify.app/ko/ozempic-tracker-app#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "무료 오젬픽 기록 앱이 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozify는 무료로 내려받을 수 있고, 오젬픽 투여 기록, 투여일 알림, 주사 부위 순환, 체중과 부작용 기록은 기간 제한 없이 무료예요. Premium은 선택형 구독으로, 미국 App Store 기준 월 $6.99 또는 연 $39.99이며(가격은 나라마다 달라요), 진료용 리포트, 추세 차트, 첫 분석 이후의 AI 식사 사진 분석, 추정 농도 곡선이 추가돼요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "오젬픽 주사를 깜빡했어요. 허가사항에는 뭐라고 적혀 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "미국 허가사항은 놓친 투여일로부터 5일 이내라면 가능한 한 빨리 투여하고, 5일이 넘게 지났다면 건너뛴 뒤 원래 요일에 이어 가라고 해요. 위고비는 허용 기간이 더 짧아요. 내 약 상자에 든 설명서를 확인하고, 확실하지 않으면 약사나 처방의에게 물어보세요. Dozify는 마지막 투여가 언제 기록됐는지 보여 줄 뿐, 대신 정해 주지 않아요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "오젬픽 주사 위치는 어디인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "미국 허가사항은 복부, 허벅지, 위팔을 들고, 같은 부위를 쓸 때는 매주 다른 지점에 주사하라고 해요. Dozify의 인체 지도는 매번 어디에 주사했는지 기억하고, 가장 오래 쓰지 않은 지점을 알려 줘요. 주사 위치 더 알아보기 ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "오젬픽과 위고비를 한 앱에서 기록할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 둘 다 약물 목록에 있어요. 활성 약물 1개는 무료이고, 두 가지를 동시에 기록하는 건 Premium이에요. 처방의가 하나에서 다른 하나로 바꿔도 이미 기록한 투여는 같은 타임라인에 그대로 남아요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify는 Android에서도 쓸 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. Dozify는 iPhone 전용이에요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify가 오젬픽을 몇 mg 맞아야 하는지 알려 주나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 처방의가 정한 용량을 기록할 뿐, 용량이나 용량 변경을 제안하지 않아요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify는 노보 노디스크가 만든 앱인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. Dozify는 독립적인 앱이에요. 오젬픽®(Ozempic®)과 위고비®(Wegovy®)는 Novo Nordisk A/S의 상표이며, Dozify는 노보 노디스크와 관련이 없어요."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/ko/ozempic-tracker-app#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://dozify.app/ko"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "오젬픽 기록 앱",
+            "item": "https://dozify.app/ko/ozempic-tracker-app"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/ko" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/ko#features">기능</a>
+        
+        <a href="/ko#privacy">개인정보</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/ko">홈</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>오젬픽 기록 앱</span>
+      
+    </div>
+    <h1>오젬픽® 기록 앱: 주 1회 주사, 주사 위치, 몸 상태까지 기록</h1>
+    
+    <p class="meta">오젬픽은 매주 같은 요일에 한 번 맞는 주사예요. Dozify는 다음 주사까지 며칠 남았는지 세어 주고, 당일에 알려 주고, 인체 지도에서 주사 부위를 순환하고, 체중과 부작용을 투여 기록 옆에 남겨요. 처방의의 계획을 기록할 뿐, 용량을 계산하거나 바꾸지 않아요.</p>
+    
+
+    <h2>오젬픽 허가사항에 적힌 내용</h2>
+    <p>DailyMed에 실린 미국 처방 정보(허가사항)에서 인용했으며, 2026년 11월 11일에 확인했어요. 내 약 상자에 든 설명서는 표현이 다를 수 있고, 나에게 적용되는 건 그 설명서예요.</p>
+    <ul>
+      <li><strong>투여 일정:</strong> "오젬픽은 주 1회, 매주 같은 요일에, 하루 중 아무 때나, 식사와 관계없이 투여한다."</li>
+      <li><strong>주사 위치:</strong> "오젬픽은 복부, 허벅지 또는 위팔에 피하 주사한다." 같은 신체 부위에 주사할 때는 "매주 다른 주사 지점"을 쓰라고 허가사항에 적혀 있어요.</li>
+      <li><strong>투여를 놓쳤을 때:</strong> "놓친 투여일로부터 5일 이내라면 가능한 한 빨리 투여한다. 5일이 넘게 지났다면 놓친 용량은 건너뛰고 다음 용량을 원래 정해진 요일에 투여한다."</li>
+      <li><strong>투여 요일 변경:</strong> "필요하면 주 1회 투여 요일을 바꿀 수 있으며, 이때 두 투여 사이의 간격은 최소 2일(48시간 초과)이어야 한다."</li>
+    </ul>
+    <p>오젬픽은 제2형 당뇨병에 처방되는 세마글루타이드예요. 위고비®는 체중 관리에 처방되는 세마글루타이드이고, 허가사항의 투여를 놓쳤을 때 허용 기간이 달라서 둘은 서로 바꿔 쓸 수 없어요. 처방받은 제품의 설명서를 따르세요. 유럽연합(EU)에서는 유럽의약품청(EMA)이 오젬픽을 허가했으며, EU 제품 정보와 환자용 설명서를 공개하고 있어요.</p>
+
+    
+    
+    
+    
+
+    <h2>오젬픽을 쓰는 분을 위해 Dozify가 하는 일</h2>
+    <ul>
+      <li><strong>다음 주사까지 남은 날짜를 첫 화면에.</strong> 앱을 열면 다음 주사가 무슨 요일이고 며칠 남았는지 바로 알려 줘요.</li>
+      <li><strong>오젬픽 맞는 날 알림,</strong> 내가 정한 시간에. 알림에서 "투여했어요"를 누르면 앱을 열지 않고도 투여가 기록돼요.</li>
+      <li><strong>주사 부위 순환.</strong> 인체 지도에서 주사한 곳을 누르세요. 다음 주에는 가장 오래 쓰지 않은 지점이 미리 선택돼 있어요. 허가사항이 말하는 "매주 다른 주사 지점"이 바로 이거예요.</li>
+      <li><strong>투여 기록 옆에 체중과 부작용을.</strong> 메스꺼움, 변비, 피로를 얼마나 심했는지와 함께, 체중도 몇 초 만에 주사와 같은 타임라인에 기록해요.</li>
+      <li><strong>의사에게 보여 줄 PDF.</strong> 기록한 내용을 담은 요약 PDF는 한 달에 두 번 무료이고, 더 자세한 진료용 리포트는 Premium이에요.</li>
+      <li><strong>AI 식사 사진 분석.</strong> 식사를 찍으면 음식별 칼로리와 단백질 초안이 나오고, 저장하기 전에 확인하고 고칠 수 있어요. 첫 분석은 무료이고, 그다음부터는 Premium이에요.</li>
+    </ul>
+    <p>투여 기록, 투여일 알림, 주사 부위 순환, 체중과 부작용 기록은 기간 제한 없이 무료예요. Premium에서는 체중 추세 차트, 부작용 타이밍 보기, 그리고 기록한 투여를 바탕으로 그린 <a href="/ko/glp1-medication-level">추정 세마글루타이드 농도 곡선</a>도 볼 수 있어요. 오젬픽을 매일 먹는 정제로 복용한다면 <a href="/ko/glp1-pill-tracker">알약 기록</a> 페이지를 보세요.</p>
+
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/ko/home-next-dose.webp?v=e9b4792d" srcset="/screenshots/ko/home-next-dose-400w.webp?v=2f3d8a7f 400w, /screenshots/ko/home-next-dose.webp?v=e9b4792d 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="다음 주 1회 오젬픽 주사까지 남은 날짜를 세어 주는 Dozify 홈 화면"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/ko/side-effect-diary.webp?v=65c9f213" srcset="/screenshots/ko/side-effect-diary-400w.webp?v=214f7446 400w, /screenshots/ko/side-effect-diary.webp?v=65c9f213 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="증상마다 얼마나 심했는지 기록하는 Dozify 부작용 일지"></div></figure>
+      
+      
+    </div>
+
+    <h2>투여가 늦어졌을 때</h2>
+    <p>"오젬픽 주사를 깜빡했어요"는 사람들이 가장 많이 검색하는 질문이고, 허가사항은 놓친 투여일부터 센 날짜 수로 답해요. Dozify는 기록한 모든 주사의 날짜를 남기니, 한 주를 되짚지 않아도 마지막 주사가 며칠 전이었는지 정확히 볼 수 있어요. 그 날짜로 무엇을 해야 하는지는 설명서에 있고, 확실하지 않으면 약사나 처방의에게 물어보세요. 앱이 대신 정해 주지는 않아요. 모든 GLP-1의 허용 기간을 나란히: <a href="/ko/articles/missed-glp1-dose">투여를 놓쳤을 때 각 설명서가 말하는 것</a>.</p>
+
+    
+    
+
+    <h2>Dozify가 하지 않는 일</h2>
+    <p>용량을 계산하거나, 펜 클릭 수를 세거나, 제품 사이를 환산하거나, 증량 시점을 제안하지 않아요. 용량은 처방의가 정할 일이에요. 주사 부위나 증상을 판단할 수도 없어요. 심한 복통, 멈추지 않는 구토, 없어지지 않는 멍울은 의료진에게 보여야 해요. 그리고 체중이나 혈당에 대해 어떤 약속도 하지 않아요. 앱이 보여 주는 건 내가 기록한 내용이에요.</p>
+
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-ozempic-tracker-app-ko&mt=8" class="btn btn-primary">App Store에서 다운로드</a></p>
+
+    <h2>질문</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>무료 오젬픽 기록 앱이 있나요?</h3>
+        
+        <p>Dozify는 무료로 내려받을 수 있고, 오젬픽 투여 기록, 투여일 알림, 주사 부위 순환, 체중과 부작용 기록은 기간 제한 없이 무료예요. Premium은 선택형 구독으로, 미국 App Store 기준 월 $6.99 또는 연 $39.99이며(가격은 나라마다 달라요), 진료용 리포트, 추세 차트, 첫 분석 이후의 AI 식사 사진 분석, 추정 농도 곡선이 추가돼요.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>오젬픽 주사를 깜빡했어요. 허가사항에는 뭐라고 적혀 있나요?</h3>
+        
+        <p>미국 허가사항은 놓친 투여일로부터 5일 이내라면 가능한 한 빨리 투여하고, 5일이 넘게 지났다면 건너뛴 뒤 원래 요일에 이어 가라고 해요. 위고비는 허용 기간이 더 짧아요. 내 약 상자에 든 설명서를 확인하고, 확실하지 않으면 약사나 처방의에게 물어보세요. Dozify는 마지막 투여가 언제 기록됐는지 보여 줄 뿐, 대신 정해 주지 않아요.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>오젬픽 주사 위치는 어디인가요?</h3>
+        
+        <p>미국 허가사항은 복부, 허벅지, 위팔을 들고, 같은 부위를 쓸 때는 매주 다른 지점에 주사하라고 해요. Dozify의 인체 지도는 매번 어디에 주사했는지 기억하고, 가장 오래 쓰지 않은 지점을 알려 줘요. <a href="/ko/articles/glp1-injection-sites">주사 위치 더 알아보기</a>.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>오젬픽과 위고비를 한 앱에서 기록할 수 있나요?</h3>
+        
+        <p>네. 둘 다 약물 목록에 있어요. 활성 약물 1개는 무료이고, 두 가지를 동시에 기록하는 건 Premium이에요. 처방의가 하나에서 다른 하나로 바꿔도 이미 기록한 투여는 같은 타임라인에 그대로 남아요.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Dozify는 Android에서도 쓸 수 있나요?</h3>
+        
+        <p>아니요. Dozify는 iPhone 전용이에요.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Dozify가 오젬픽을 몇 mg 맞아야 하는지 알려 주나요?</h3>
+        
+        <p>아니요. 처방의가 정한 용량을 기록할 뿐, 용량이나 용량 변경을 제안하지 않아요.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Dozify는 노보 노디스크가 만든 앱인가요?</h3>
+        
+        <p>아니요. Dozify는 독립적인 앱이에요. 오젬픽®(Ozempic®)과 위고비®(Wegovy®)는 Novo Nordisk A/S의 상표이며, Dozify는 노보 노디스크와 관련이 없어요.</p>
+        
+      </div>
+    </div>
+
+    <h2>다음 읽을거리</h2>
+    <p>출처를 밝힌 가이드: <a href="/ko/articles/missed-glp1-dose">투여를 놓쳤을 때, 설명서별 안내</a>, <a href="/ko/articles/glp1-injection-sites">주사 위치와 순환 방법</a>, <a href="/ko/articles/glp1-side-effects">오젬픽과 위고비의 부작용</a>, <a href="/ko/articles/storing-glp1-pens">펜 보관하기</a>.</p>
+    <p>Dozify의 다른 페이지: <a href="/ko/glp1-shot-tracker">주사 기록</a>, <a href="/ko/glp1-pill-tracker">알약 기록</a>, <a href="/ko/mounjaro-tracker-app">마운자로 기록 앱</a>, <a href="/ko/best-glp1-tracker-apps">GLP-1 기록 앱 비교</a>.</p>
+
+    
+    
+    
+
+    <h2>출처</h2>
+    
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener">DailyMed (NLM). Ozempic (semaglutide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic" rel="nofollow noopener">European Medicines Agency. Ozempic: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a618008.html" rel="nofollow noopener">MedlinePlus (NIH). Semaglutide injection</a></li>
+    </ul>
+
+    <p class="meta">Dozify는 기록 도구이며 의료기기가 아니에요. 용량을 권장하지 않으며 의학적 조언을 제공하지 않아요. 오젬픽®(Ozempic®)과 위고비®(Wegovy®)는 Novo Nordisk A/S의 상표이며, Dozify는 노보 노디스크와 관련이 없어요.</p>
+    
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/ko" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>법적 고지</h3>
+          
+          <a href="/ko/privacy">개인정보 처리방침</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/ko/terms">이용약관</a>
+          
+          <a href="/ko/editorial-policy">편집 정책</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>기록</h3>
+          
+          <a href="/ko/glp1-shot-tracker">GLP-1 주사 기록</a>
+          
+          <a href="/ko/mounjaro-tracker-app">마운자로 기록 앱</a>
+          
+          <a href="/ko/ozempic-tracker-app">오젬픽 기록 앱</a>
+          
+          <a href="/ko/injection-site-tracker">주사 부위 기록</a>
+          
+          <a href="/ko/glp1-weight-tracker">GLP-1 체중 기록</a>
+          
+          <a href="/ko/glp1-side-effect-journal">부작용 일지</a>
+          
+          <a href="/ko/glp1-vial-tracker">바이알 기록</a>
+          
+          <a href="/ko/private-glp1-tracker">개인 GLP-1 기록 앱</a>
+          
+          <a href="/ko/glp1-appointment-report">진료용 리포트</a>
+          
+          <a href="/ko/switch-glp1-tracker-app">다른 앱에서 옮겨 오기</a>
+          
+          <a href="/ko/best-glp1-tracker-apps">GLP-1 기록 앱 비교</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>도움말</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/ozempic-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/ozempic-takip-uygulamasi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/ozempic-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/ozempic-tracker-app" hreflang="cs" lang="cs">Čeština</a><a href="/da/ozempic-tracker-app" hreflang="da" lang="da">Dansk</a><a href="/de/ozempic-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/ozempic-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/ozempic-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/ozempic-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/ozempic-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/ozempic-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/ozempic-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/ozempic-tracker-app" hreflang="ja" lang="ja">日本語</a><a href="/ko/ozempic-tracker-app" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/nb/ozempic-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/ozempic-tracker-app" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/ozempic-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/ozempic-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/ozempic-tracker-app" hreflang="ru" lang="ru">Русский</a><a href="/sv/ozempic-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/ozempic-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/ozempic-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

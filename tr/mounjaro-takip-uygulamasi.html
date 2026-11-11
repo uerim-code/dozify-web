@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mounjaro Takip Uygulaması: Doz Günü, Bölge, Yan Etki</title>
+  <meta property="og:url" content="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=4d4dd91f">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Mounjaro'yu iPhone'da takip et: sıradaki doza kalan gün, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etkiler. Temel özellikler ücretsiz.">
+  <meta name="keywords" content="mounjaro takip uygulaması, glp-1, glp1, takip, ozempic, wegovy, mounjaro, zepbound, semaglutid, tirzepatid, iğne, doz, kilo, yan etki, flakon, titrasyon, hatırlatıcı">
+  <meta property="og:title" content="Mounjaro Takip Uygulaması: Doz Günü, Bölge, Yan Etki">
+  <meta property="og:description" content="Mounjaro'yu iPhone'da takip et: sıradaki doza kalan gün, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etkiler. Temel özellikler ücretsiz.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — iPhone için gizli GLP-1 enjeksiyon ve kilo takip uygulaması">
+  <meta name="twitter:title" content="Mounjaro Takip Uygulaması: Doz Günü, Bölge, Yan Etki">
+  <meta name="twitter:description" content="Mounjaro'yu iPhone'da takip et: sıradaki doza kalan gün, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etkiler. Temel özellikler ücretsiz.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — iPhone için gizli GLP-1 enjeksiyon ve kilo takip uygulaması">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="canonical" href="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/mounjaro-takip-uygulamasi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/mounjaro-tracker-app">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/mounjaro-tracker-app">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/tr",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "tr"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/tr",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "GLP-1 iğne ve hapını kaydet, bölge değiştir; kiloyu, yan etkileri ve yemek gürültüsünü izle, öğün fotoğrafından AI ile kalori ve protein tahmini al.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "tr"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/tr/mounjaro-takip-uygulamasi#webpage",
+        "url": "https://dozify.app/tr/mounjaro-takip-uygulamasi",
+        "name": "Mounjaro Takip Uygulaması: Doz Günü, Bölge, Yan Etki",
+        "description": "Mounjaro'yu iPhone'da takip et: sıradaki doza kalan gün, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etkiler. Temel özellikler ücretsiz.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "tr",
+        "breadcrumb": {
+          "@id": "https://dozify.app/tr/mounjaro-takip-uygulamasi#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ücretsiz bir Mounjaro takip uygulaması var mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dozify'ı indirmek ücretsiz; Mounjaro doz kaydı, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etki kaydı süre sınırı olmadan ücretsiz. Premium isteğe bağlı bir abonelik (ABD App Store'da aylık 6,99 $ ya da yıllık 39,99 $; fiyat ülkeye göre değişir). KwikPen doz sayımını, doktor randevusu raporunu, trend grafiklerini, ilkinden sonraki AI öğün tahminlerini ve tahmini seviye eğrisini ekler."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mounjaro dozumu unutursam ne olur?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ABD prospektüsü, unutulan dozun 4 gün (96 saat) içinde mümkün olan en kısa sürede yapılmasını, 4 günden fazla geçtiyse atlanıp normal güne devam edilmesini söylüyor. Kutundaki prospektüse bak; emin değilsen eczacına ya da hekimine sor. Dozify son dozunun ne zaman kaydedildiğini gösterir, senin yerine karar vermez."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mounjaro nereye yapılır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ABD prospektüsü karın ve uyluğu, başka biri yapıyorsa üst kolun arkasını sayıyor ve bölgenin her dozda değiştirilmesini söylüyor. Dozify'ın vücut haritası her iğnenin nereye yapıldığını hatırlar ve en uzun süredir kullanmadığın bölgeyi gösterir. Enjeksiyon bölgeleri hakkında daha fazlası ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify Mounjaro KwikPen ile çalışıyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Hangi kalemi ya da flakonu kullanırsan kullan her dozu kaydetmek ücretsiz. Premium'la kalemi KwikPen olarak eklersen uygulama dört dozunu sen kaydettikçe geriye doğru sayar. KwikPen sayımı nasıl işliyor ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify'ın Android sürümü var mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Dozify yalnızca iPhone'da var."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify hangi Mounjaro dozunu kullanacağımı söyler mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Hekiminin seçtiği dozu kaydeder; asla bir doz ya da doz değişikliği önermez."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dozify'ı Lilly mi yapıyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Dozify bağımsız bir uygulama. Mounjaro®, Eli Lilly and Company'nin tescilli markasıdır ve Dozify'ın Lilly ile bir bağlantısı yoktur."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/tr/mounjaro-takip-uygulamasi#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana sayfa",
+            "item": "https://dozify.app/tr"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Mounjaro takip uygulaması",
+            "item": "https://dozify.app/tr/mounjaro-takip-uygulamasi"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/tr" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        
+        <a href="/tr#features">Özellikler</a>
+        
+        <a href="/tr#privacy">Gizlilik</a>
+      <a class="lang-switch" href="https://dozify.app/en/mounjaro-tracker-app" hreflang="en" lang="en" rel="alternate">English</a></nav>
+    </div>
+  </header>
+
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      
+      <a href="/tr">Ana sayfa</a>
+      <span aria-hidden="true">/</span>
+      
+      <span>Mounjaro takip uygulaması</span>
+    </div>
+    
+    <h1>Mounjaro® takip uygulaması: haftalık doz günü, enjeksiyon bölgesi ve yan etkiler tek yerde</h1>
+    
+    <p class="meta">Mounjaro kullanırken hafta tek bir günün etrafında döner. Dozify o güne kaç gün kaldığını gösterir, günü gelince hatırlatır, sıradaki enjeksiyon bölgesini önerir; kilonu ve yan etkilerini her dozun yanında tutar. Hekiminin belirlediği planı kaydeder; doz hesaplamaz, dozu değiştirmez.</p>
+
+    
+    
+    
+    
+
+    <h2>Mounjaro prospektüsü ne diyor</h2>
+    <p>DailyMed'deki ABD prospektüsünden çeviri, 11 Kasım 2026'da kontrol edildi. Kutundan çıkan prospektüs bunu farklı cümlelerle anlatabilir; senin için geçerli olan o prospektüstür.</p>
+    <ul>
+      <li><strong>Program:</strong> "Mounjaro haftada bir kez, günün herhangi bir saatinde, yemekle ya da yemeksiz uygulanır."</li>
+      <li><strong>Nereye:</strong> "Karın ya da uyluk bölgesine deri altına enjekte edilir; üst kolun arka kısmına ise başka biri tarafından yapılır. Enjeksiyon bölgesi her dozda değiştirilir."</li>
+      <li><strong>Unutulan doz:</strong> "Unutulan dozdan sonraki 4 gün (96 saat) içinde, mümkün olan en kısa sürede" yapılır. "4 günden fazla geçtiyse unutulan doz atlanır ve sonraki doz normal gününde yapılır."</li>
+      <li><strong>Günü değiştirmek:</strong> "Gerekirse haftalık uygulama günü, iki doz arasında en az 3 gün (72 saat) olması şartıyla değiştirilebilir."</li>
+    </ul>
+    <p>Mounjaro ülkeye göre tek dozluk kalem, flakon ya da dört dozluk KwikPen® olarak bulunur. Avrupa Birliği'nde ruhsatını Avrupa İlaç Ajansı (EMA) verir; AB ürün bilgisi ve prospektüsü de orada yayımlanır.</p>
+
+    
+    
+    
+
+    <h2>Dozify, Mounjaro kullanan biri için ne yapar</h2>
+    <ul>
+      <li><strong>Sıradaki doza kaç gün kaldığı, ilk ekranda.</strong> Uygulamayı açarsın; sıradaki iğnenin hangi gün olduğunu ve kaç gün kaldığını söyler.</li>
+      <li><strong>Doz gününde hatırlatma,</strong> iğneni gerçekten yaptığın saatte. Bildirimdeki "Aldım"a dokunmak, uygulamayı açmadan dozu kaydeder.</li>
+      <li><strong>Enjeksiyon bölgesi rotasyonu.</strong> Vücut haritasında iğneyi yaptığın yere dokunursun (karın, uyluk ya da üst kol; sağ ya da sol). Bir dahaki sefere en uzun süredir kullanmadığın bölge zaten seçili gelir.</li>
+      <li><strong>Kilo ve yan etkiler her dozun yanında.</strong> Bulantıyı ya da kabızlığı ne kadar şiddetli olduğuyla, kilonu da birkaç saniyede kaydedersin; hepsi iğnelerinle aynı zaman çizelgesinde durur.</li>
+      <li><strong>Doktor için PDF.</strong> Kaydettiklerinin özet PDF'i ayda iki kez ücretsiz; daha kapsamlı doktor randevusu raporu Premium.</li>
+      <li><strong>KwikPen'de kalan doz.</strong> Kalemini KwikPen olarak eklersen kaydettiğin her iğne kalemden bir doz düşer, bitmeden önce uyarı gelir. Premium.</li>
+      <li><strong>Fotoğraftan AI öğün tahmini.</strong> Öğününün fotoğrafını çek; kalori ve proteinin kalem kalem taslağını al, kaydetmeden önce kontrol edip düzelt. İlki ücretsiz, sonrası Premium.</li>
+    </ul>
+    <p>Doz kaydı, doz günü hatırlatıcısı, bölge rotasyonu ve kilo ile yan etki kaydı süre sınırı olmadan ücretsiz. Premium bunlara kilo trend grafiklerini, yan etki zamanlama görünümünü ve kaydettiğin dozlardan çizilen <a href="/tr/ilac-seviyesi-egrisi">tahmini tirzepatid seviyesi eğrisini</a> ekler.</p>
+
+    <div class="screenshot-strip">
+      
+      
+      <figure class="shot"><div class="device"><img src="/screenshots/tr/home-next-dose.webp?v=e094a0b7" srcset="/screenshots/tr/home-next-dose-400w.webp?v=27ceaabc 400w, /screenshots/tr/home-next-dose.webp?v=e094a0b7 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Dozify ana ekranı: sıradaki haftalık iğneye kalan gün"></div></figure>
+      <figure class="shot"><div class="device"><img src="/screenshots/tr/log-injection-site-map.webp?v=2d03cfb3" srcset="/screenshots/tr/log-injection-site-map-400w.webp?v=92e02212 400w, /screenshots/tr/log-injection-site-map.webp?v=2d03cfb3 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Vücut haritasında iğne kaydı; sıradaki rotasyon bölgesi seçili"></div></figure>
+    </div>
+
+    
+    
+
+    <h2>Doz geciktiğinde</h2>
+    <p>Mounjaro'yla ilgili en sık soru unutulan iğne ve prospektüs bunu, unutulan dozdan itibaren sayılan gün sayısıyla cevaplıyor. Dozify kaydettiğin her iğnenin tarihini tutar; yarım hatırladığın bir perşembeden geriye saymak yerine sonuncusunun tam olarak ne zaman olduğunu görürsün. O sayıyla ne yapılacağı prospektüsünde yazar; emin değilsen eczacın ya da hekimin söyler. Uygulama bunu senin yerine kararlaştırmaz. Bütün GLP-1'lerin penceresi <a href="/tr/makaleler/kacirilan-glp1-dozu">kaçırılan doz için her prospektüsün ne dediği</a> yazısında yan yana.</p>
+
+    
+    
+    
+
+    <h2>Dozify'ın yapmadığı</h2>
+    <p>Doz hesaplamaz, kalemle flakon arasında dönüşüm yapmaz, kalem tıkı saymaz, ne zaman doz artırılacağını söylemez; dozun hekiminin kararıdır. Enjeksiyon bölgesini ya da bir belirtiyi değerlendiremez: geçmeyen bir sertlik, şiddetli karın ağrısı ya da durmayan kusma bir hekimin işidir. Kilon hakkında da hiçbir söz vermez. Gösterdiği şey, senin kaydettiğindir.</p>
+    <p>ABD'de kilo yönetimi için reçete edilen tirzepatid Zepbound® adıyla satılıyor; Dozify ikisini de tanır.</p>
+
+    <p style="text-align:center;margin:32px 0">
+      
+      <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-mounjaro-tracker-app-tr&mt=8" class="btn btn-primary">App Store'dan indir</a>
+    </p>
+
+    
+    <h2>Sorular</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        
+        <h3>Ücretsiz bir Mounjaro takip uygulaması var mı?</h3>
+        
+        <p>Dozify'ı indirmek ücretsiz; Mounjaro doz kaydı, doz günü hatırlatıcısı, bölge rotasyonu, kilo ve yan etki kaydı süre sınırı olmadan ücretsiz. Premium isteğe bağlı bir abonelik (ABD App Store'da aylık 6,99 $ ya da yıllık 39,99 $; fiyat ülkeye göre değişir). KwikPen doz sayımını, doktor randevusu raporunu, trend grafiklerini, ilkinden sonraki AI öğün tahminlerini ve tahmini seviye eğrisini ekler.</p>
+      </div>
+      <div class="faq-item">
+        
+        <h3>Mounjaro dozumu unutursam ne olur?</h3>
+        
+        <p>ABD prospektüsü, unutulan dozun 4 gün (96 saat) içinde mümkün olan en kısa sürede yapılmasını, 4 günden fazla geçtiyse atlanıp normal güne devam edilmesini söylüyor. Kutundaki prospektüse bak; emin değilsen eczacına ya da hekimine sor. Dozify son dozunun ne zaman kaydedildiğini gösterir, senin yerine karar vermez.</p>
+      </div>
+      <div class="faq-item">
+        
+        <h3>Mounjaro nereye yapılır?</h3>
+        
+        <p>ABD prospektüsü karın ve uyluğu, başka biri yapıyorsa üst kolun arkasını sayıyor ve bölgenin her dozda değiştirilmesini söylüyor. Dozify'ın vücut haritası her iğnenin nereye yapıldığını hatırlar ve en uzun süredir kullanmadığın bölgeyi gösterir. <a href="/tr/makaleler/glp1-enjeksiyon-bolgeleri">Enjeksiyon bölgeleri hakkında daha fazlası</a>.</p>
+      </div>
+      <div class="faq-item">
+        
+        <h3>Dozify Mounjaro KwikPen ile çalışıyor mu?</h3>
+        
+        <p>Evet. Hangi kalemi ya da flakonu kullanırsan kullan her dozu kaydetmek ücretsiz. Premium'la kalemi KwikPen olarak eklersen uygulama dört dozunu sen kaydettikçe geriye doğru sayar. <a href="/tr/makaleler/kwikpen-kalan-doz">KwikPen sayımı nasıl işliyor</a>.</p>
+      </div>
+      <div class="faq-item">
+        
+        <h3>Dozify'ın Android sürümü var mı?</h3>
+        
+        <p>Hayır. Dozify yalnızca iPhone'da var.</p>
+      </div>
+      <div class="faq-item">
+        
+        <h3>Dozify hangi Mounjaro dozunu kullanacağımı söyler mi?</h3>
+        
+        <p>Hayır. Hekiminin seçtiği dozu kaydeder; asla bir doz ya da doz değişikliği önermez.</p>
+      </div>
+      <div class="faq-item">
+        
+        <h3>Dozify'ı Lilly mi yapıyor?</h3>
+        
+        <p>Hayır. Dozify bağımsız bir uygulama. Mounjaro®, Eli Lilly and Company'nin tescilli markasıdır ve Dozify'ın Lilly ile bir bağlantısı yoktur.</p>
+      </div>
+    </div>
+
+    
+    
+    
+
+    <h2>Sonra şunlar</h2>
+    <p>Kaynağı yazılı rehberler: <a href="/tr/makaleler/kacirilan-glp1-dozu">kaçırılan doz, prospektüs prospektüs</a>, <a href="/tr/makaleler/glp1-enjeksiyon-bolgeleri">nereye yapılır ve rotasyon nasıl olur</a>, <a href="/tr/makaleler/kwikpen-kalan-doz">KwikPen'de kalan dozu saymak</a> ve <a href="/tr/makaleler/glp1-kalemi-saklama">kalemi saklamak</a>.</p>
+    <p>Dozify'ın diğer yanları: <a href="/tr/glp1-igne-takibi">iğne takibi</a>, <a href="/tr/enjeksiyon-bolgesi-takibi">bölge rotasyonu</a>, <a href="/tr/ozempic-takip-uygulamasi">Ozempic takibi</a> ve <a href="/tr/glp1-takip-uygulamalari-karsilastirma">GLP-1 takip uygulamaları karşılaştırması</a>.</p>
+
+    
+    <h2>Kaynaklar</h2>
+    <ul class="sources" translate="no">
+      <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+      <li><a href="https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro" rel="nofollow noopener">European Medicines Agency. Mounjaro: EPAR and package leaflet</a></li>
+      <li><a href="https://medlineplus.gov/druginfo/meds/a622044.html" rel="nofollow noopener">MedlinePlus (NIH). Tirzepatide injection</a></li>
+    </ul>
+
+    
+    <p class="meta">Dozify bir takip aracıdır, tıbbi cihaz değildir. Doz önermez ve tıbbi tavsiye vermez. Mounjaro®, Zepbound® ve KwikPen®, Eli Lilly and Company'nin tescilli markalarıdır; Dozify'ın Lilly ile bağlantısı yoktur.</p>
+  </main>
+
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/tr" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          
+          <h3>Yasal</h3>
+          
+          <a href="/tr/gizlilik">Gizlilik Politikası</a>
+          <a href="/tr/kvkk">KVKK</a>
+          
+          <a href="/tr/kullanim-kosullari">Kullanım Koşulları</a>
+          
+          <a href="/tr/yayin-ilkeleri">Yayın ilkeleri</a>
+        </div>
+        <div class="footer-col">
+          
+          <h3>Takip</h3>
+          
+          <a href="/tr/glp1-igne-takibi">GLP-1 iğne takibi</a>
+          
+          <a href="/tr/mounjaro-takip-uygulamasi">Mounjaro takip uygulaması</a>
+          
+          <a href="/tr/ozempic-takip-uygulamasi">Ozempic takip uygulaması</a>
+          
+          <a href="/tr/enjeksiyon-bolgesi-takibi">Enjeksiyon bölgesi takibi</a>
+          
+          <a href="/tr/glp1-kilo-takibi">GLP-1 kilo takibi</a>
+          
+          <a href="/tr/yan-etki-gunlugu">Yan etki günlüğü</a>
+          
+          <a href="/tr/flakon-takibi">Flakon takibi</a>
+          
+          <a href="/tr/gizli-glp1-takibi">Gizli GLP-1 takibi</a>
+          
+          <a href="/tr/doktor-raporu">Doktor raporu</a>
+          
+          <a href="/tr/baska-uygulamadan-gecis">Başka uygulamadan geçiş</a>
+          
+          <a href="/tr/glp1-takip-uygulamalari-karsilastirma">GLP-1 takip uygulamalarını karşılaştır</a>
+        </div>
+        <div class="footer-col">
+          
+          <h3>Yardım</h3>
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/mounjaro-tracker-app" hreflang="en" lang="en">English</a><a href="/tr/mounjaro-takip-uygulamasi" hreflang="tr" lang="tr" aria-current="page">Türkçe</a><a href="/ar/mounjaro-tracker-app" hreflang="ar" lang="ar">العربية</a><a href="/cs/mounjaro-tracker-app" hreflang="cs" lang="cs">Čeština</a><a href="/da/mounjaro-tracker-app" hreflang="da" lang="da">Dansk</a><a href="/de/mounjaro-tracker-app" hreflang="de" lang="de">Deutsch</a><a href="/el/mounjaro-tracker-app" hreflang="el" lang="el">Ελληνικά</a><a href="/es/mounjaro-tracker-app" hreflang="es" lang="es">Español</a><a href="/fi/mounjaro-tracker-app" hreflang="fi" lang="fi">Suomi</a><a href="/fr/mounjaro-tracker-app" hreflang="fr" lang="fr">Français</a><a href="/hi/mounjaro-tracker-app" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/mounjaro-tracker-app" hreflang="it" lang="it">Italiano</a><a href="/ja/mounjaro-tracker-app" hreflang="ja" lang="ja">日本語</a><a href="/ko/mounjaro-tracker-app" hreflang="ko" lang="ko">한국어</a><a href="/nb/mounjaro-tracker-app" hreflang="nb" lang="nb">Norsk</a><a href="/nl/mounjaro-tracker-app" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/mounjaro-tracker-app" hreflang="pl" lang="pl">Polski</a><a href="/pt/mounjaro-tracker-app" hreflang="pt" lang="pt">Português</a><a href="/ru/mounjaro-tracker-app" hreflang="ru" lang="ru">Русский</a><a href="/sv/mounjaro-tracker-app" hreflang="sv" lang="sv">Svenska</a><a href="/uk/mounjaro-tracker-app" hreflang="uk" lang="uk">Українська</a><a href="/zh/mounjaro-tracker-app" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

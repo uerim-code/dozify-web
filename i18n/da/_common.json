@@ -85,6 +85,14 @@
   "Sources": "Kilder",
   "US ratings": "Bedømmelser i USA",
   "Yes": "Ja",
-  "Compare GLP-1 tracker apps": "Sammenlign GLP-1-apps"
+  "Compare GLP-1 tracker apps": "Sammenlign GLP-1-apps",
+  "<strong>A PDF for your doctor.</strong> A summary PDF of what you logged is free twice a month; the fuller doctor-visit report is Premium.": "<strong>En PDF til lægen.</strong> En oversigts-PDF over det, du har registreret, er gratis to gange om måneden; den mere udførlige rapport til lægebesøg er Premium.",
+  "<strong>AI meal-photo estimate.</strong> Photograph a meal and get a draft of calories and protein per item, to check and correct before saving. The first one is free, then it is Premium.": "<strong>AI-skøn ud fra et billede af måltidet.</strong> Tag et billede af et måltid, og få et udkast med kalorier og protein pr. del, som du tjekker og retter, før du gemmer. Det første er gratis, derefter er det en del af Premium.",
+  "Is Dozify available for Android?": "Findes Dozify til Android?",
+  "Mounjaro tracker app": "Mounjaro app",
+  "No. Dozify is iPhone only.": "Nej. Dozify er kun til iPhone.",
+  "Ozempic tracker app": "Ozempic app",
+  "What Dozify will not do": "Det gør Dozify ikke",
+  "When a dose is late": "Når en dosis bliver forsinket"
  }
 }
