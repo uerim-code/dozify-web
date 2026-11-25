@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLP-1 膳食纤维与饮水计算器：每日参考值</title>
+  <meta property="og:url" content="https://dozify.app/zh/glp1-fiber-water-calculator">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="按年龄和性别并排查看美国国家科学院与 EFSA 的每日膳食纤维和饮水参考值，并了解使用 GLP-1 时有哪些不同。">
+  <meta property="og:title" content="GLP-1 膳食纤维与饮水计算器：每日参考值">
+  <meta property="og:description" content="按年龄和性别并排查看美国国家科学院与 EFSA 的每日膳食纤维和饮水参考值，并了解使用 GLP-1 时有哪些不同。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — 一款注重隐私的 iPhone GLP-1 注射与体重记录应用">
+  <meta name="twitter:title" content="GLP-1 膳食纤维与饮水计算器：每日参考值">
+  <meta name="twitter:description" content="按年龄和性别并排查看美国国家科学院与 EFSA 的每日膳食纤维和饮水参考值，并了解使用 GLP-1 时有哪些不同。">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — 一款注重隐私的 iPhone GLP-1 注射与体重记录应用">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="zh_CN">
+
+  <link rel="canonical" href="https://dozify.app/zh/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/glp1-lif-su-hesaplama">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/zh",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "zh-Hans"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/zh/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/zh",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "记录 GLP-1 注射和每日口服药，轮换注射部位，追踪体重、副作用和食物噪音，拍照即可用 AI 估算卡路里和蛋白质。iPhone 应用。",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "zh-Hans"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/zh/glp1-fiber-water-calculator#tool",
+        "name": "使用 GLP-1 期间的膳食纤维与饮水：按年龄和性别查每日参考值",
+        "url": "https://dozify.app/zh/glp1-fiber-water-calculator",
+        "description": "按年龄和性别并排查看美国国家科学院与 EFSA 的每日膳食纤维和饮水参考值，并了解使用 GLP-1 时有哪些不同。",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "zh-Hans"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/zh/glp1-fiber-water-calculator#webpage",
+        "url": "https://dozify.app/zh/glp1-fiber-water-calculator",
+        "name": "GLP-1 膳食纤维与饮水计算器：每日参考值",
+        "description": "按年龄和性别并排查看美国国家科学院与 EFSA 的每日膳食纤维和饮水参考值，并了解使用 GLP-1 时有哪些不同。",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "zh-Hans",
+        "breadcrumb": {
+          "@id": "https://dozify.app/zh/glp1-fiber-water-calculator#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "我的 GLP-1 说明书有没有写要喝多少水？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "没有。它告诉你要补充液体以帮助降低脱水的可能，并报告持续不退的恶心、呕吐或腹泻。本页的升数来自一般营养参考值，而不是说明书。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "为什么美国和欧洲的饮水数值不一样？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "它们根据不同人群的摄入数据得出，由不同机构发布。两者都是来自饮品和食物的总水量，也都是健康成人的平均值，而不是对任何个人的要求。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "我应该吃膳食纤维补充剂吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "这个问题要问你的医生或药师。该建议首先从食物中的膳食纤维入手，只在处理腹泻的情境下才提到纤维胶囊或粉剂。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "我输入的内容会被保存吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会。查询在你的浏览器里完成，不会发送或存储任何内容。"
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/zh/glp1-fiber-water-calculator#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "lastReviewed": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10490"
+          },
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10925"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for water (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1459"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1462"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Fiber",
+            "url": "https://medlineplus.gov/ency/article/002470.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Water in diet",
+            "url": "https://medlineplus.gov/ency/article/002471.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — How to get more fibre into your diet",
+            "url": "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — Water, drinks and hydration",
+            "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars 2025",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — OZEMPIC prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/zh/glp1-fiber-water-calculator#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://dozify.app/zh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "文章",
+            "item": "https://dozify.app/zh/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "膳食纤维与饮水计算器",
+            "item": "https://dozify.app/zh/glp1-fiber-water-calculator"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/zh" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/zh#features">功能</a>
+        
+        <a href="/zh#privacy">隐私</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/zh">首页</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/zh/articles">文章</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>膳食纤维与饮水计算器</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>使用 GLP-1 期间的膳食纤维与饮水：按年龄和性别查每日参考值</h1>
+        
+        <p class="article-meta">作者：Ümit Can Erim · 发布于 2026 年 11 月 25 日 · 来源核对于 2026 年 11 月 25 日 · <a href="/zh/editorial-policy">这些指南是如何撰写的</a></p>
+        
+        <p class="article-lede">没有任何 GLP-1 说明书给出膳食纤维或饮水的每日数值。现有的是美国国家科学院（National Academies）和欧洲食品安全局（EFSA）为健康成人发布的一般参考值。本页会把适用于你的年龄段和性别的数值并排列出，并清楚说明它们在哪些情况下不再适用。</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>请先阅读这一段。</strong>这些是针对健康成人群体的参考值，不是为你设定的量。如果你有心脏或肾脏疾病，或被告知要限制饮水，笼统的“多喝水”可能是错误的指示：请听从你的医生。如果你正在怀孕或哺乳，数值不同，本页没有列出。</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="fw-heading">
+        <h2 id="fw-heading">查询参考值</h2>
+        
+        <p class="calc-noscript">计算器需要 JavaScript。数值表在它下面的一节。</p>
+        
+        <form class="calc-form" id="fiber-water-calc" novalidate>
+          <fieldset class="calc-field">
+            <legend>参考值按性别发布</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-sex-f" name="fw-sex" value="female" checked>
+              <label for="fw-sex-f">女性</label>
+              
+              <input type="radio" id="fw-sex-m" name="fw-sex" value="male">
+              <label for="fw-sex-m">男性</label>
+              
+            </div>
+          </fieldset>
+          <fieldset class="calc-field">
+            <legend>年龄</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-age-young" name="fw-age" value="young" checked>
+              <label for="fw-age-young">19 至 50 岁</label>
+              
+              <input type="radio" id="fw-age-older" name="fw-age" value="older">
+              <label for="fw-age-older">51 岁及以上</label>
+              
+            </div>
+          </fieldset>
+          <div class="calc-field">
+            <label for="fw-kcal">每日热量（可选）</label>
+            
+            <input id="fw-kcal" name="fw-kcal" type="number" inputmode="numeric" min="800" max="5000" step="10" aria-describedby="fw-kcal-hint fw-error">
+            <p class="calc-hint" id="fw-kcal-hint">如果你大致知道自己吃多少，还会按热量给出膳食纤维数值，这正是美国参考值的计算方式。</p>
+            
+            <p class="calc-hint" id="fw-error" hidden>请输入 800 到 5,000 之间的数字，或留空。</p>
+            
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-big">膳食纤维：每天 <output id="fw-fiber">25</output> 克</p>
+          
+          <p>这是美国针对你所在人群的适宜摄入量（Adequate Intake）。作为对比，EFSA 认为成人每天 25 克即为适宜，英国的指导则是 30 克。</p>
+          
+          <p id="fw-kcal-line" hidden>按热量：每 1,000 kcal 14 克 × <output id="fw-kcal-out">1,800</output> kcal = 每天 <output id="fw-fiber-kcal">25</output> 克。</p>
+          
+          <p class="calc-big">水：每天 <output id="fw-water">2.7</output> 升，饮品和食物合计</p>
+          
+          <p>这是美国的总水适宜摄入量。其中饮品通常提供约 <output id="fw-drinks">2.2</output> 升，大约是 <output id="fw-glasses">9</output> 杯 250 ml；其余来自食物。EFSA 的总水参考值是每天 <output id="fw-efsa">2.0</output> 升。</p>
+          
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>背后的数值</h2>
+        
+        <p>美国的数值来自美国国家科学院《膳食参考摄入量》（Dietary Reference Intakes）中的适宜摄入量。膳食纤维定为每 1,000 kcal 14 克，折算下来 19 至 50 岁男性每天 38 克、女性 25 克，51 岁起为 30 克和 21 克。总水量男性每天 3.7 升、女性 2.7 升，其中饮品分别约为 3.0 升和 2.2 升。美国国家医学图书馆的 MedlinePlus 给出了同样的 2.7 至 3.7 升范围，并指出其中也包括来自食物的水分。</p>
+        
+        <p>在欧洲，EFSA 将总水量定为男性每天 2.5 升、女性 2.0 升，并认为成人每天 25 克膳食纤维即为适宜。英国 NHS 建议每天 30 克膳食纤维，以及 6 到 8 杯液体。</p>
+        
+        <p>这些都是健康人群的平均值。这些机构都表示，个人需要量会因体型、活动量、气候和健康状况而不同，所以计算器把数值并排列出，而不是替你挑一个。</p>
+        
+
+        <h2>使用 GLP-1 时有什么不同</h2>
+        
+        <p>关于 GLP-1 治疗期间营养的 2025 年联合建议指出，应鼓励摄入充足的液体和来自食物的膳食纤维。它也提到，高蛋白、高脂肪或高纤维的食物会进一步减慢胃排空，可能加重便秘，因此有时需要暂时少吃；在治疗最初几天避免油腻或高纤维食物，可能有助于缓解恶心。MedlinePlus 建议在几周内逐步增加膳食纤维。所以参考值是长期的数字，而不是开始用药当天就要一下子达到的目标。</p>
+        
+        <p>关于饮水，处方信息给出的是警告而不是数字：呕吐和腹泻可能导致脱水，而脱水可能引起肾脏问题，因此症状持续时应告知你的医疗人员。<a href="/zh/articles/hydration-on-a-glp1">使用 GLP-1 期间的饮水</a>这篇指南引用了这条警告，以及需要留意的脱水迹象。</p>
+        
+        <p>人们常查的第三个数字是蛋白质；<a href="/zh/glp1-protein-calculator">蛋白质计算器</a>会根据你的体重算出来，并展示公式。</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>把喝了几杯水和你的剂量放在一起记</h3>
+        
+        <p>Dozify 以杯为单位记录饮水，并把副作用和你的 GLP-1 剂量放在同一条时间线上，这样你可以拿一周的情况和自己的平常比较，而不是和陌生人的数字比较。饮水记录是免费的。</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-fiber-water-calculator-zh&mt=8" class="btn btn-primary">在 App Store 下载</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>问题</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>我的 GLP-1 说明书有没有写要喝多少水？</h3>
+            
+            <p>没有。它告诉你要补充液体以帮助降低脱水的可能，并报告持续不退的恶心、呕吐或腹泻。本页的升数来自一般营养参考值，而不是说明书。</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>为什么美国和欧洲的饮水数值不一样？</h3>
+            
+            <p>它们根据不同人群的摄入数据得出，由不同机构发布。两者都是来自饮品和食物的总水量，也都是健康成人的平均值，而不是对任何个人的要求。</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>我应该吃膳食纤维补充剂吗？</h3>
+            
+            <p>这个问题要问你的医生或药师。该建议首先从食物中的膳食纤维入手，只在处理腹泻的情境下才提到纤维胶囊或粉剂。</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>我输入的内容会被保存吗？</h3>
+            
+            <p>不会。查询在你的浏览器里完成，不会发送或存储任何内容。</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>科普信息，不构成医疗建议。Dozify 是一款个人记录应用，不是医疗器械。本页展示已发布的人群参考值，不设定液体或膳食纤维摄入量，不诊断脱水或便秘，也不评估任何人的肾功能。请始终遵循药物随附的说明以及你的处方医生、药师或营养师的建议。如有严重症状，请就医。</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>参考资料</h2>
+        <ol>
+          <li><a href="https://nap.nationalacademies.org/catalog/10490" rel="nofollow noopener" target="_blank">National Academies. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)</a></li>
+          <li><a href="https://nap.nationalacademies.org/catalog/10925" rel="nofollow noopener" target="_blank">National Academies. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1459" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for water (2010)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1462" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002470.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Fiber</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002471.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Water in diet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/" rel="nofollow noopener" target="_blank">NHS. How to get more fibre into your diet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/" rel="nofollow noopener" target="_blank">NHS. Water, drinks and hydration</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/" rel="nofollow noopener" target="_blank">Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars. 2025;15:100181</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener" target="_blank">DailyMed (NIH). OZEMPIC prescribing information</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/zh" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>法律信息</h3>
+          
+          <a href="/zh/privacy">隐私政策</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/zh/terms">条款</a>
+          
+          <a href="/zh/editorial-policy">编辑方针</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>记录</h3>
+          
+          <a href="/zh/glp1-shot-tracker">GLP-1 注射记录</a>
+          
+          <a href="/zh/mounjaro-tracker-app">Mounjaro（穆峰达）记录 App</a>
+          
+          <a href="/zh/ozempic-tracker-app">Ozempic（诺和泰）记录 App</a>
+          
+          <a href="/zh/injection-site-tracker">注射部位记录</a>
+          
+          <a href="/zh/glp1-weight-tracker">GLP-1 体重记录</a>
+          
+          <a href="/zh/glp1-side-effect-journal">副作用日记</a>
+          
+          <a href="/zh/glp1-vial-tracker">药瓶记录</a>
+          
+          <a href="/zh/private-glp1-tracker">私密 GLP-1 记录</a>
+          
+          <a href="/zh/glp1-appointment-report">就诊报告</a>
+          
+          <a href="/zh/switch-glp1-tracker-app">从其他应用迁移</a>
+          
+          <a href="/zh/best-glp1-tracker-apps">比较GLP-1记录应用</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>计算器</h3>
+          
+          <a href="/zh/glp1-protein-calculator">蛋白质计算器</a>
+          
+          <a href="/zh/glp1-fiber-water-calculator">膳食纤维与饮水计算器</a>
+          
+          <a href="/zh/glp1-injection-calendar">注射日历（.ics）</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>帮助</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-fiber-water-calculator" hreflang="en" lang="en">English</a><a href="/tr/glp1-lif-su-hesaplama" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-fiber-water-calculator" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-fiber-water-calculator" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-fiber-water-calculator" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-fiber-water-calculator" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-fiber-water-calculator" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-fiber-water-calculator" hreflang="es" lang="es">Español</a><a href="/fi/glp1-fiber-water-calculator" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-fiber-water-calculator" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-fiber-water-calculator" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-fiber-water-calculator" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-fiber-water-calculator" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-fiber-water-calculator" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-fiber-water-calculator" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-fiber-water-calculator" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-fiber-water-calculator" hreflang="pl" lang="pl">Polski</a><a href="/pt/glp1-fiber-water-calculator" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-fiber-water-calculator" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-fiber-water-calculator" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-fiber-water-calculator" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-fiber-water-calculator" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulačka vlákniny a vody na GLP-1: referenční hodnoty</title>
+  <meta property="og:url" content="https://dozify.app/cs/glp1-fiber-water-calculator">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="Denní referenční hodnoty vlákniny a vody pro tvůj věk a pohlaví od amerických National Academies a EFSA vedle sebe a co se mění na GLP-1.">
+  <meta property="og:title" content="Kalkulačka vlákniny a vody na GLP-1: referenční hodnoty">
+  <meta property="og:description" content="Denní referenční hodnoty vlákniny a vody pro tvůj věk a pohlaví od amerických National Academies a EFSA vedle sebe a co se mění na GLP-1.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — soukromé sledování injekcí GLP-1 a hmotnosti pro iPhone">
+  <meta name="twitter:title" content="Kalkulačka vlákniny a vody na GLP-1: referenční hodnoty">
+  <meta name="twitter:description" content="Denní referenční hodnoty vlákniny a vody pro tvůj věk a pohlaví od amerických National Academies a EFSA vedle sebe a co se mění na GLP-1.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — soukromé sledování injekcí GLP-1 a hmotnosti pro iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="cs_CZ">
+
+  <link rel="canonical" href="https://dozify.app/cs/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/glp1-lif-su-hesaplama">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/cs",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "cs"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/cs/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/cs",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Zapisuj injekce i tablety GLP-1, střídej místa vpichu, sleduj váhu, nežádoucí účinky a myšlenky na jídlo a odhadni kalorie z fotky. Pro iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "cs"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/cs/glp1-fiber-water-calculator#tool",
+        "name": "Vláknina a voda na GLP-1: denní referenční hodnoty pro tvůj věk a pohlaví",
+        "url": "https://dozify.app/cs/glp1-fiber-water-calculator",
+        "description": "Denní referenční hodnoty vlákniny a vody pro tvůj věk a pohlaví od amerických National Academies a EFSA vedle sebe a co se mění na GLP-1.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "cs"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/cs/glp1-fiber-water-calculator#webpage",
+        "url": "https://dozify.app/cs/glp1-fiber-water-calculator",
+        "name": "Kalkulačka vlákniny a vody na GLP-1: referenční hodnoty",
+        "description": "Denní referenční hodnoty vlákniny a vody pro tvůj věk a pohlaví od amerických National Academies a EFSA vedle sebe a co se mění na GLP-1.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "cs",
+        "breadcrumb": {
+          "@id": "https://dozify.app/cs/glp1-fiber-water-calculator#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Říká příbalová informace mého GLP-1, kolik vody pít?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ne. Říká, že máš pít tekutiny, aby se snížila možnost dehydratace, a hlásit nevolnost, zvracení nebo průjem, které neustupují. Hodnoty v litrech na této stránce pocházejí z obecných výživových referencí, ne z příbalové informace."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Proč se americké a evropské hodnoty pro vodu liší?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Byly odvozeny z údajů o příjmu v různých populacích a zveřejnily je různé instituce. Obě se týkají celkové vody z nápojů i jídla a obě jsou průměry pro zdravé dospělé, ne požadavek pro jednoho konkrétního člověka."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mám brát doplněk vlákniny?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To je otázka pro tvého lékaře nebo lékárníka. Stanovisko začíná vlákninou z potravy a kapsle nebo prášky s vlákninou zmiňuje jen v souvislosti se zvládáním průjmu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ukládá se něco, co zadám?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ne. Vyhledávání probíhá ve tvém prohlížeči a nic se neodesílá ani neukládá."
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/cs/glp1-fiber-water-calculator#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "lastReviewed": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10490"
+          },
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10925"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for water (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1459"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1462"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Fiber",
+            "url": "https://medlineplus.gov/ency/article/002470.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Water in diet",
+            "url": "https://medlineplus.gov/ency/article/002471.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — How to get more fibre into your diet",
+            "url": "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — Water, drinks and hydration",
+            "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars 2025",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — OZEMPIC prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/cs/glp1-fiber-water-calculator#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Domů",
+            "item": "https://dozify.app/cs"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Články",
+            "item": "https://dozify.app/cs/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Kalkulačka vlákniny a vody",
+            "item": "https://dozify.app/cs/glp1-fiber-water-calculator"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/cs" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/cs#features">Funkce</a>
+        
+        <a href="/cs#privacy">Soukromí</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/cs">Domů</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/cs/articles">Články</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>Kalkulačka vlákniny a vody</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>Vláknina a voda na GLP-1: denní referenční hodnoty pro tvůj věk a pohlaví</h1>
+        
+        <p class="article-meta">Autor: Ümit Can Erim · Publikováno 25. listopadu 2026 · Zdroje ověřeny 25. listopadu 2026 · <a href="/cs/editorial-policy">Jak tyto průvodce píšeme</a></p>
+        
+        <p class="article-lede">Žádná příbalová informace GLP-1 neuvádí denní množství vlákniny ani vody. Existují ale obecné referenční hodnoty pro zdravé dospělé, které zveřejňují americké National Academies a Evropský úřad pro bezpečnost potravin (EFSA). Tato stránka vyhledá ty, které platí pro tvou věkovou skupinu a pohlaví, ukáže je vedle sebe a jasně řekne, kde přestávají platit.</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>Nejdřív si přečti toto.</strong> Jde o populační referenční hodnoty pro zdravé dospělé, ne o množství stanovené pro tebe. Pokud máš onemocnění srdce nebo ledvin, nebo ti bylo řečeno, že máš omezit tekutiny, obecné „pij víc“ může být špatný pokyn: řiď se svým lékařem. Pokud jsi těhotná nebo kojíš, hodnoty jsou jiné a tato stránka je neukazuje.</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="fw-heading">
+        <h2 id="fw-heading">Vyhledej referenční hodnoty</h2>
+        
+        <p class="calc-noscript">Kalkulačka potřebuje JavaScript. Tabulka hodnot je v oddílu pod ní.</p>
+        
+        <form class="calc-form" id="fiber-water-calc" novalidate>
+          <fieldset class="calc-field">
+            <legend>Referenční hodnoty se zveřejňují podle pohlaví</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-sex-f" name="fw-sex" value="female" checked>
+              <label for="fw-sex-f">Žena</label>
+              
+              <input type="radio" id="fw-sex-m" name="fw-sex" value="male">
+              <label for="fw-sex-m">Muž</label>
+              
+            </div>
+          </fieldset>
+          <fieldset class="calc-field">
+            <legend>Věk</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-age-young" name="fw-age" value="young" checked>
+              <label for="fw-age-young">19 až 50</label>
+              
+              <input type="radio" id="fw-age-older" name="fw-age" value="older">
+              <label for="fw-age-older">51 a více</label>
+              
+            </div>
+          </fieldset>
+          <div class="calc-field">
+            <label for="fw-kcal">Kalorie denně (nepovinné)</label>
+            
+            <input id="fw-kcal" name="fw-kcal" type="number" inputmode="numeric" min="800" max="5000" step="10" aria-describedby="fw-kcal-hint fw-error">
+            <p class="calc-hint" id="fw-kcal-hint">Pokud zhruba víš, kolik sníš, hodnota vlákniny se uvede i v přepočtu na kalorie, tak jak je postavená americká referenční hodnota.</p>
+            
+            <p class="calc-hint" id="fw-error" hidden>Zadej číslo mezi 800 a 5 000, nebo pole nech prázdné.</p>
+            
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-big">Vláknina: <output id="fw-fiber">25</output> g denně</p>
+          
+          <p>To je americký přiměřený příjem (Adequate Intake) pro tvou skupinu. Pro srovnání: EFSA považuje za dostatečných 25 g denně pro dospělé a britská doporučení uvádějí 30 g.</p>
+          
+          <p id="fw-kcal-line" hidden>Podle kalorií: 14 g na 1 000 kcal × <output id="fw-kcal-out">1 800</output> kcal = <output id="fw-fiber-kcal">25</output> g denně.</p>
+          
+          <p class="calc-big">Voda: <output id="fw-water">2,7</output> litru denně, z nápojů a jídla dohromady</p>
+          
+          <p>To je americký přiměřený příjem celkové vody. Nápoje z toho obvykle dodají asi <output id="fw-drinks">2,2</output> litru, zhruba <output id="fw-glasses">9</output> sklenic po 250 ml; zbytek pochází z jídla. Referenční hodnota EFSA pro celkovou vodu je <output id="fw-efsa">2,0</output> litru denně.</p>
+          
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>Hodnoty, ze kterých to vychází</h2>
+        
+        <p>Americké hodnoty jsou přiměřené příjmy (Adequate Intakes) z Dietary Reference Intakes od National Academies. Vláknina je stanovena na 14 g na 1 000 kcal, což vychází na 38 g denně pro muže a 25 g pro ženy ve věku 19 až 50 let a 30 g a 21 g od 51 let. Celková voda je 3,7 litru denně pro muže a 2,7 pro ženy, z čehož nápoje tvoří asi 3,0 a 2,2 litru. MedlinePlus od americké National Library of Medicine uvádí stejné rozmezí 2,7 až 3,7 litru a upozorňuje, že se do něj počítá i voda z jídla.</p>
+        
+        <p>V Evropě stanovuje EFSA celkovou vodu na 2,5 litru denně pro muže a 2,0 pro ženy a za dostatečných pro dospělé považuje 25 g vlákniny denně. Britská NHS uvádí 30 g vlákniny denně a 6 až 8 hrnků nebo sklenic tekutin.</p>
+        
+        <p>Jde o průměry pro zdravé lidi. Všechny tyto instituce uvádějí, že individuální potřeba se liší podle velikosti těla, aktivity, podnebí a zdraví, a proto kalkulačka ukazuje hodnoty vedle sebe, místo aby za tebe jednu vybrala.</p>
+        
+
+        <h2>Co je na GLP-1 jinak</h2>
+        
+        <p>Společné stanovisko z roku 2025 k výživě během léčby GLP-1 uvádí, že je třeba podporovat dostatečný příjem tekutin a vlákniny z potravy. Upozorňuje také, že potraviny s vysokým obsahem bílkovin, tuku nebo vlákniny dále zpomalují vyprazdňování žaludku a mohou zhoršit zácpu, což může znamenat je na čas omezit, a že vyhýbání se tučným jídlům nebo jídlům bohatým na vlákninu v prvních dnech léčby může pomoci proti nevolnosti. MedlinePlus radí přidávat vlákninu postupně během několika týdnů. Referenční hodnota je tedy dlouhodobé číslo, ne něco, na co skočit hned v den, kdy začínáš.</p>
+        
+        <p>U tekutin obsahuje souhrn údajů o přípravku místo čísla varování: zvracení a průjem mohou způsobit dehydrataci a dehydratace může vést k problémům s ledvinami, takže přetrvávající potíže je třeba hlásit lékaři. Průvodce <a href="/cs/articles/hydration-on-a-glp1">tekutiny na GLP-1</a> toto varování cituje i s příznaky dehydratace, kterých si všímat.</p>
+        
+        <p>Bílkoviny jsou třetí číslo, které lidé hledají; <a href="/cs/glp1-protein-calculator">kalkulačka bílkovin</a> ho spočítá z tvé hmotnosti s uvedeným vzorcem.</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>Počítej sklenice vedle svých dávek</h3>
+        
+        <p>Dozify zapisuje vodu ve sklenicích a nežádoucí účinky na stejnou časovou osu jako tvé dávky GLP-1, takže můžeš týden porovnat se svým vlastním normálem, a ne s číslem někoho cizího. Zápis vody je zdarma.</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-fiber-water-calculator-cs&mt=8" class="btn btn-primary">Stáhnout v App Store</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>Otázky</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Říká příbalová informace mého GLP-1, kolik vody pít?</h3>
+            
+            <p>Ne. Říká, že máš pít tekutiny, aby se snížila možnost dehydratace, a hlásit nevolnost, zvracení nebo průjem, které neustupují. Hodnoty v litrech na této stránce pocházejí z obecných výživových referencí, ne z příbalové informace.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Proč se americké a evropské hodnoty pro vodu liší?</h3>
+            
+            <p>Byly odvozeny z údajů o příjmu v různých populacích a zveřejnily je různé instituce. Obě se týkají celkové vody z nápojů i jídla a obě jsou průměry pro zdravé dospělé, ne požadavek pro jednoho konkrétního člověka.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Mám brát doplněk vlákniny?</h3>
+            
+            <p>To je otázka pro tvého lékaře nebo lékárníka. Stanovisko začíná vlákninou z potravy a kapsle nebo prášky s vlákninou zmiňuje jen v souvislosti se zvládáním průjmu.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Ukládá se něco, co zadám?</h3>
+            
+            <p>Ne. Vyhledávání probíhá ve tvém prohlížeči a nic se neodesílá ani neukládá.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>Vzdělávací informace, ne lékařská rada. Dozify je aplikace pro osobní záznamy, ne zdravotnický prostředek. Tato stránka ukazuje zveřejněné populační referenční hodnoty; nestanovuje příjem tekutin ani vlákniny, nediagnostikuje dehydrataci ani zácpu a nikomu nehodnotí funkci ledvin. Vždy se řiď pokyny, které jsou přiložené k tvému léku, a radou lékaře, který ti ho předepsal, lékárníka nebo nutričního terapeuta. Pokud máš závažné potíže, vyhledej lékařskou pomoc.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>Zdroje</h2>
+        <ol>
+          <li><a href="https://nap.nationalacademies.org/catalog/10490" rel="nofollow noopener" target="_blank">National Academies. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)</a></li>
+          <li><a href="https://nap.nationalacademies.org/catalog/10925" rel="nofollow noopener" target="_blank">National Academies. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1459" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for water (2010)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1462" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002470.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Fiber</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002471.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Water in diet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/" rel="nofollow noopener" target="_blank">NHS. How to get more fibre into your diet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/" rel="nofollow noopener" target="_blank">NHS. Water, drinks and hydration</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/" rel="nofollow noopener" target="_blank">Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars. 2025;15:100181</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener" target="_blank">DailyMed (NIH). OZEMPIC prescribing information</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/cs" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Právní informace</h3>
+          
+          <a href="/cs/privacy">Zásady ochrany osobních údajů</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/cs/terms">Podmínky</a>
+          
+          <a href="/cs/editorial-policy">Redakční zásady</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Sledování</h3>
+          
+          <a href="/cs/glp1-shot-tracker">Sledování injekcí GLP-1</a>
+          
+          <a href="/cs/mounjaro-tracker-app">Aplikace pro Mounjaro</a>
+          
+          <a href="/cs/ozempic-tracker-app">Aplikace pro Ozempic</a>
+          
+          <a href="/cs/injection-site-tracker">Sledování míst vpichu</a>
+          
+          <a href="/cs/glp1-weight-tracker">Sledování hmotnosti na GLP-1</a>
+          
+          <a href="/cs/glp1-side-effect-journal">Deník nežádoucích účinků</a>
+          
+          <a href="/cs/glp1-vial-tracker">Sledování lahviček</a>
+          
+          <a href="/cs/private-glp1-tracker">Soukromé sledování GLP-1</a>
+          
+          <a href="/cs/glp1-appointment-report">Zpráva pro lékaře</a>
+          
+          <a href="/cs/switch-glp1-tracker-app">Přechod z jiné aplikace</a>
+          
+          <a href="/cs/best-glp1-tracker-apps">Porovnání aplikací pro sledování GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Kalkulačky</h3>
+          
+          <a href="/cs/glp1-protein-calculator">Kalkulačka bílkovin</a>
+          
+          <a href="/cs/glp1-fiber-water-calculator">Kalkulačka vlákniny a vody</a>
+          
+          <a href="/cs/glp1-injection-calendar">Kalendář injekcí (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Nápověda</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-fiber-water-calculator" hreflang="en" lang="en">English</a><a href="/tr/glp1-lif-su-hesaplama" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-fiber-water-calculator" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-fiber-water-calculator" hreflang="cs" lang="cs" aria-current="page">Čeština</a><a href="/da/glp1-fiber-water-calculator" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-fiber-water-calculator" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-fiber-water-calculator" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-fiber-water-calculator" hreflang="es" lang="es">Español</a><a href="/fi/glp1-fiber-water-calculator" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-fiber-water-calculator" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-fiber-water-calculator" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-fiber-water-calculator" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-fiber-water-calculator" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-fiber-water-calculator" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-fiber-water-calculator" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-fiber-water-calculator" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-fiber-water-calculator" hreflang="pl" lang="pl">Polski</a><a href="/pt/glp1-fiber-water-calculator" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-fiber-water-calculator" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-fiber-water-calculator" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-fiber-water-calculator" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-fiber-water-calculator" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

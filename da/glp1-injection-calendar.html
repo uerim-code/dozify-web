@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLP-1 injektionskalender: ugentlige datoer som .ics-fil</title>
+  <meta property="og:url" content="https://dozify.app/da/glp1-injection-calendar">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="Vælg din ugentlige injektionsdag, og få de næste otte datoer som .ics-fil til Apple Kalender, Google Kalender eller Outlook. Kun datoer, ingen dosis.">
+  <meta property="og:title" content="GLP-1 injektionskalender: ugentlige datoer som .ics-fil">
+  <meta property="og:description" content="Vælg din ugentlige injektionsdag, og få de næste otte datoer som .ics-fil til Apple Kalender, Google Kalender eller Outlook. Kun datoer, ingen dosis.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify – en privat GLP-1-tracker til injektioner og vægt på iPhone">
+  <meta name="twitter:title" content="GLP-1 injektionskalender: ugentlige datoer som .ics-fil">
+  <meta name="twitter:description" content="Vælg din ugentlige injektionsdag, og få de næste otte datoer som .ics-fil til Apple Kalender, Google Kalender eller Outlook. Kun datoer, ingen dosis.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify – en privat GLP-1-tracker til injektioner og vægt på iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="da_DK">
+
+  <link rel="canonical" href="https://dozify.app/da/glp1-injection-calendar">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-injection-calendar">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/haftalik-igne-takvimi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-injection-calendar">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-injection-calendar">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-injection-calendar">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-injection-calendar">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-injection-calendar">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-injection-calendar">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-injection-calendar">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-injection-calendar">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-injection-calendar">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-injection-calendar">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-injection-calendar">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-injection-calendar">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-injection-calendar">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-injection-calendar">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-injection-calendar">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-injection-calendar">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-injection-calendar">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-injection-calendar">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-injection-calendar">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-injection-calendar">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-injection-calendar">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/da",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "da"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/da/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/da",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Registrér GLP-1-injektioner og daglige piller, skift injektionssted, følg vægt, bivirkninger og madstøj, og tag billeder af måltider for AI-kalorier. iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "da"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/da/glp1-injection-calendar#tool",
+        "name": "Ugentlig GLP-1-injektionskalender: dine næste otte datoer som kalenderfil",
+        "url": "https://dozify.app/da/glp1-injection-calendar",
+        "description": "Vælg din ugentlige injektionsdag, og få de næste otte datoer som .ics-fil til Apple Kalender, Google Kalender eller Outlook. Kun datoer, ingen dosis.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "da"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/da/glp1-injection-calendar#webpage",
+        "url": "https://dozify.app/da/glp1-injection-calendar",
+        "name": "GLP-1 injektionskalender: ugentlige datoer som .ics-fil",
+        "description": "Vælg din ugentlige injektionsdag, og få de næste otte datoer som .ics-fil til Apple Kalender, Google Kalender eller Outlook. Kun datoer, ingen dosis.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "da",
+        "breadcrumb": {
+          "@id": "https://dozify.app/da/glp1-injection-calendar#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Fortæller kalenderen mig, hvilken dosis jeg skal tage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej. Den indeholder kun datoer. Din dosis og enhver ændring af den fastsættes af din læge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jeg glemte en injektion. Tilpasser kalenderen sig?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej. En kalenderfil ændrer sig ikke, efter den er lavet. Hvad du skal gøre efter en glemt dosis, står i indlægssedlen til dit lægemiddel; er det uklart, så spørg på apoteket eller din læge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hvordan tilføjer jeg filen til Google Kalender?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "På en computer åbner du Google Kalender, går til Indstillinger og derefter Import og eksport og vælger den downloadede fil. På en iPhone tilbyder filen at tilføje begivenhederne til Apple Kalender, når du åbner den."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Virker kalenderen til daglige tabletter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nej; den laver kun ugentlige datoer. Til en daglig tablet passer en gentagen påmindelse på telefonen eller Dozifys pilletracker bedre."
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/da/glp1-injection-calendar#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — OZEMPIC prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NLM) — Mounjaro (tirzepatide) US prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0"
+          },
+          {
+            "@type": "WebPage",
+            "name": "IETF — RFC 5545 iCalendar",
+            "url": "https://www.rfc-editor.org/rfc/rfc5545"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/da/glp1-injection-calendar#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Forside",
+            "item": "https://dozify.app/da"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Artikler",
+            "item": "https://dozify.app/da/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Injektionskalender",
+            "item": "https://dozify.app/da/glp1-injection-calendar"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/da" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/da#features">Funktioner</a>
+        
+        <a href="/da#privacy">Privatliv</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/da">Forside</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/da/articles">Artikler</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>Injektionskalender</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>Ugentlig GLP-1-injektionskalender: dine næste otte datoer som kalenderfil</h1>
+        
+        <p class="article-meta">Af Ümit Can Erim · Udgivet 25. november 2026 · <a href="/da/editorial-policy">Sådan skrives disse guides</a></p>
+        
+        <p class="article-lede">Vælg den ugedag, din læge har fastsat til din ugentlige injektion, og den dato, der skal tælles fra. Siden viser de næste otte datoer og giver dig en .ics-fil, som Apple Kalender, Google Kalender og Outlook kan importere. Den indeholder kun datoer: ingen dosis, ingen mængde, intet om at ændre nogen af dem.</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="dc-heading">
+        <h2 id="dc-heading">Lav kalenderen</h2>
+        
+        <p class="calc-noscript">Kalenderen kræver JavaScript for at vise datoerne og lave filen.</p>
+        
+        <form class="calc-form" id="dose-calendar" novalidate>
+          <fieldset class="calc-field">
+            <legend>Injektionsdag</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="dc-day-1" name="dc-day" value="1" checked>
+              <label for="dc-day-1">Mandag</label>
+              
+              <input type="radio" id="dc-day-2" name="dc-day" value="2">
+              <label for="dc-day-2">Tirsdag</label>
+              
+              <input type="radio" id="dc-day-3" name="dc-day" value="3">
+              <label for="dc-day-3">Onsdag</label>
+              
+              <input type="radio" id="dc-day-4" name="dc-day" value="4">
+              <label for="dc-day-4">Torsdag</label>
+              
+              <input type="radio" id="dc-day-5" name="dc-day" value="5">
+              <label for="dc-day-5">Fredag</label>
+              
+              <input type="radio" id="dc-day-6" name="dc-day" value="6">
+              <label for="dc-day-6">Lørdag</label>
+              
+              <input type="radio" id="dc-day-0" name="dc-day" value="0">
+              <label for="dc-day-0">Søndag</label>
+              
+            </div>
+          </fieldset>
+          <div class="calc-field">
+            <label for="dc-start">Tæl fra</label>
+            
+            <input id="dc-start" name="dc-start" type="date" required aria-describedby="dc-start-hint dc-error">
+            <p class="calc-hint" id="dc-start-hint">Den første dato på listen er den valgte ugedag på eller efter denne dato.</p>
+            
+            <p class="calc-hint" id="dc-error" hidden>Vælg en dato at tælle fra.</p>
+            
+          </div>
+          <div class="calc-field">
+            <label for="dc-time">Påmindelsestidspunkt (valgfrit)</label>
+            
+            <input id="dc-time" name="dc-time" type="time" aria-describedby="dc-time-hint">
+            <p class="calc-hint" id="dc-time-hint">Med et tidspunkt bliver hver dato en begivenhed på 15 minutter med en påmindelse. Uden bliver de heldagsbegivenheder.</p>
+            
+          </div>
+          <div class="calc-field">
+            <label for="dc-title">Begivenhedens navn (valgfrit)</label>
+            
+            <input id="dc-title" name="dc-title" type="text" maxlength="60" autocomplete="off" aria-describedby="dc-title-hint">
+            <p class="calc-hint" id="dc-title-hint">Står feltet tomt, hedder begivenhederne <span id="dc-default-title">Ugentlig injektion</span>. Et neutralt navn holder årsagen privat i en delt kalender.</p>
+            
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <div id="dc-output">
+            <p><strong>Dine næste otte datoer</strong></p>
+            
+            <ol class="calc-dates" id="dc-list"></ol>
+            <p><button type="button" class="btn btn-primary" id="dc-download">Download .ics-filen</button></p>
+            <p id="dc-done" hidden>Filen ligger i dine overførsler. Åbn den, så tilbyder din kalenderapp at tilføje de otte begivenheder.</p>
+            
+          </div>
+          <p id="dc-note" hidden>Lavet på dozify.app ud fra den dag, du valgte. Kalenderen indeholder kun datoer; den fastsætter eller ændrer ikke en dosis. Følg indlægssedlen i din pakning og din læge.</p>
+          
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>Hvad kalenderen gør</h2>
+        
+        <p>Den tager den ugedag, du vælger, og den dato, du tæller fra, finder den første dag, der passer, og lægger syv dage til syv gange mere. Filen laves i din browser og gemmes direkte på din enhed; intet sendes til Dozify eller andre. Importér den én gang, så ligger de otte begivenheder i din kalender som alle andre.</p>
+        
+        <p>Ugentlige lægemidler som semaglutid (Ozempic®, Wegovy®) og tirzepatid (Mounjaro®, Zepbound®) er godkendt til brug én gang om ugen, og selve dagen aftaler du med din læge. Kalenderen tager udgangspunkt i den beslutning; den træffer den ikke.</p>
+        
+
+        <h2>Hvad den overlader til indlægssedlen</h2>
+        
+        <p>Produktinformationerne siger også, hvad man gør efter en glemt dosis, og hvornår ugedagen kan ændres, og formuleringen er forskellig fra lægemiddel til lægemiddel. En kalenderfil kan ikke vide, hvad der gælder for dig, så den prøver ikke. To guides citerer indlægssedlerne side om side: <a href="/da/articles/missed-glp1-dose">hvad hver indlægsseddel siger om en glemt dosis</a> og <a href="/da/articles/glp1-reminders-that-work">skift injektionsdag uden at miste påmindelsen</a>. For doser, som de står i hver produktinformation, se <a href="/da/articles/glp1-dose-schedule">GLP-1-doseringsplanen ifølge produktinformationen</a>.</p>
+        
+
+        <h2>Når otte uger ikke er nok</h2>
+        
+        <p>En kalenderfil ligger fast i det øjeblik, den er lavet. Flytter dagen sig, skal den slettes og laves igen, og den kan ikke fortælle dig, om sidste uges injektion faktisk blev taget. Det er det, <a href="/da/glp1-shot-tracker">Dozifys injektionstracker</a> er til: den minder dig om det på doseringsdagen, registrerer hver injektion med sted og tidspunkt og følger den plan, du indtaster, uanset om det er ugentligt, dagligt eller med nogle dages mellemrum. Påmindelser og dosisregistrering er gratis, uden tidsbegrænsning.</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>En påmindelse, der ved, om du tog den</h3>
+        
+        <p>Dozify minder dig om det på dagen, registrerer injektionen og injektionsstedet og holder din vægt og dine bivirkninger på samme tidslinje. Ingen konto; dine data bliver på din iPhone. Appen registrerer den plan, du og din læge har besluttet; den foreslår aldrig en dosis.</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-injection-calendar-da&mt=8" class="btn btn-primary">Hent i App Store</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>Spørgsmål</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Fortæller kalenderen mig, hvilken dosis jeg skal tage?</h3>
+            
+            <p>Nej. Den indeholder kun datoer. Din dosis og enhver ændring af den fastsættes af din læge.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Jeg glemte en injektion. Tilpasser kalenderen sig?</h3>
+            
+            <p>Nej. En kalenderfil ændrer sig ikke, efter den er lavet. Hvad du skal gøre efter en glemt dosis, står i indlægssedlen til dit lægemiddel; er det uklart, så spørg på apoteket eller din læge.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Hvordan tilføjer jeg filen til Google Kalender?</h3>
+            
+            <p>På en computer åbner du Google Kalender, går til Indstillinger og derefter Import og eksport og vælger den downloadede fil. På en iPhone tilbyder filen at tilføje begivenhederne til Apple Kalender, når du åbner den.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Virker kalenderen til daglige tabletter?</h3>
+            
+            <p>Nej; den laver kun ugentlige datoer. Til en daglig tablet passer en gentagen påmindelse på telefonen eller <a href="/da/glp1-pill-tracker">Dozifys pilletracker</a> bedre.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>Oplysende information, ikke medicinsk rådgivning. Dozify er en app til personlig registrering, ikke medicinsk udstyr. Denne side gør den ugedag, du vælger, til kalenderdatoer; den anbefaler ikke en dosis, en doseringsdag eller en ændring af nogen af dem. Følg altid den vejledning, der fulgte med dit lægemiddel, og rådene fra din læge eller apoteket. Ozempic®, Wegovy®, Mounjaro® og Zepbound® er varemærker tilhørende deres respektive ejere; Dozify har ingen tilknytning til disse virksomheder.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>Kilder</h2>
+        <ol>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener" target="_blank">DailyMed (NIH). OZEMPIC prescribing information</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener" target="_blank">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc5545" rel="nofollow noopener" target="_blank">IETF. RFC 5545: Internet Calendaring and Scheduling Core Object Specification (iCalendar)</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/da" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Juridisk</h3>
+          
+          <a href="/da/privacy">Privatlivspolitik</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/da/terms">Vilkår</a>
+          
+          <a href="/da/editorial-policy">Redaktionel politik</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Registrering</h3>
+          
+          <a href="/da/glp1-shot-tracker">GLP-1-injektionstracker</a>
+          
+          <a href="/da/mounjaro-tracker-app">Mounjaro app</a>
+          
+          <a href="/da/ozempic-tracker-app">Ozempic app</a>
+          
+          <a href="/da/injection-site-tracker">Tracker til injektionssteder</a>
+          
+          <a href="/da/glp1-weight-tracker">GLP-1-vægttracker</a>
+          
+          <a href="/da/glp1-side-effect-journal">Bivirkningsdagbog</a>
+          
+          <a href="/da/glp1-vial-tracker">Hætteglastracker</a>
+          
+          <a href="/da/private-glp1-tracker">Privat GLP-1-tracker</a>
+          
+          <a href="/da/glp1-appointment-report">Lægerapport</a>
+          
+          <a href="/da/switch-glp1-tracker-app">Skift fra en anden app</a>
+          
+          <a href="/da/best-glp1-tracker-apps">Sammenlign GLP-1-apps</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Beregnere</h3>
+          
+          <a href="/da/glp1-protein-calculator">Proteinberegner</a>
+          
+          <a href="/da/glp1-fiber-water-calculator">Beregner for fibre og vand</a>
+          
+          <a href="/da/glp1-injection-calendar">Injektionskalender (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Hjælp</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-injection-calendar" hreflang="en" lang="en">English</a><a href="/tr/haftalik-igne-takvimi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-injection-calendar" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-injection-calendar" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-injection-calendar" hreflang="da" lang="da" aria-current="page">Dansk</a><a href="/de/glp1-injection-calendar" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-injection-calendar" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-injection-calendar" hreflang="es" lang="es">Español</a><a href="/fi/glp1-injection-calendar" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-injection-calendar" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-injection-calendar" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-injection-calendar" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-injection-calendar" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-injection-calendar" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-injection-calendar" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-injection-calendar" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-injection-calendar" hreflang="pl" lang="pl">Polski</a><a href="/pt/glp1-injection-calendar" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-injection-calendar" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-injection-calendar" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-injection-calendar" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-injection-calendar" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

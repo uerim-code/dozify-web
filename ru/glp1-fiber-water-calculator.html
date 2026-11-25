@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор клетчатки и воды на GLP-1: нормы по возрасту</title>
+  <meta property="og:url" content="https://dozify.app/ru/glp1-fiber-water-calculator">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="Суточные нормы клетчатки и воды для вашего возраста и пола по данным Национальных академий США и EFSA — рядом, и что меняется на GLP-1.">
+  <meta property="og:title" content="Калькулятор клетчатки и воды на GLP-1: нормы по возрасту">
+  <meta property="og:description" content="Суточные нормы клетчатки и воды для вашего возраста и пола по данным Национальных академий США и EFSA — рядом, и что меняется на GLP-1.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — приватный трекер уколов GLP-1 и веса для iPhone">
+  <meta name="twitter:title" content="Калькулятор клетчатки и воды на GLP-1: нормы по возрасту">
+  <meta name="twitter:description" content="Суточные нормы клетчатки и воды для вашего возраста и пола по данным Национальных академий США и EFSA — рядом, и что меняется на GLP-1.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — приватный трекер уколов GLP-1 и веса для iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="ru_RU">
+
+  <link rel="canonical" href="https://dozify.app/ru/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/glp1-lif-su-hesaplama">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/ru",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ru"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/ru/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/ru",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Отмечайте уколы и таблетки GLP-1, чередуйте места инъекций, следите за весом и побочками, считайте калории и белок по фото с ИИ. Для iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "ru"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/ru/glp1-fiber-water-calculator#tool",
+        "name": "Клетчатка и вода на GLP-1: суточные нормы для вашего возраста и пола",
+        "url": "https://dozify.app/ru/glp1-fiber-water-calculator",
+        "description": "Суточные нормы клетчатки и воды для вашего возраста и пола по данным Национальных академий США и EFSA — рядом, и что меняется на GLP-1.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ru"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/ru/glp1-fiber-water-calculator#webpage",
+        "url": "https://dozify.app/ru/glp1-fiber-water-calculator",
+        "name": "Калькулятор клетчатки и воды на GLP-1: нормы по возрасту",
+        "description": "Суточные нормы клетчатки и воды для вашего возраста и пола по данным Национальных академий США и EFSA — рядом, и что меняется на GLP-1.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "ru",
+        "breadcrumb": {
+          "@id": "https://dozify.app/ru/glp1-fiber-water-calculator#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Сказано ли в инструкции к моему GLP-1, сколько воды пить?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Там сказано пить жидкость, чтобы снизить риск обезвоживания, и сообщать о тошноте, рвоте или диарее, которые не проходят. Цифры в литрах на этой странице взяты из общих справочников по питанию, а не из инструкции."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему американские и европейские нормы воды различаются?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Они выведены из разных данных о потреблении населения и опубликованы разными организациями. Обе — это общая вода из напитков и еды, и обе — средние значения для здоровых взрослых, а не требование для конкретного человека."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Стоит ли принимать клетчатку в виде добавки?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Это вопрос к врачу или фармацевту. Рекомендации начинают с клетчатки из продуктов, а капсулы или порошки с клетчаткой упоминают только в связи с лечением диареи."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Сохраняется ли что-нибудь из введённого?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Поиск выполняется в вашем браузере, ничего не отправляется и не хранится."
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/ru/glp1-fiber-water-calculator#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "lastReviewed": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10490"
+          },
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10925"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for water (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1459"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1462"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Fiber",
+            "url": "https://medlineplus.gov/ency/article/002470.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Water in diet",
+            "url": "https://medlineplus.gov/ency/article/002471.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — How to get more fibre into your diet",
+            "url": "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — Water, drinks and hydration",
+            "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars 2025",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — OZEMPIC prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/ru/glp1-fiber-water-calculator#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://dozify.app/ru"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Статьи",
+            "item": "https://dozify.app/ru/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Калькулятор клетчатки и воды",
+            "item": "https://dozify.app/ru/glp1-fiber-water-calculator"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/ru" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/ru#features">Возможности</a>
+        
+        <a href="/ru#privacy">Конфиденциальность</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/ru">Главная</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/ru/articles">Статьи</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>Калькулятор клетчатки и воды</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>Клетчатка и вода на GLP-1: суточные нормы для вашего возраста и пола</h1>
+        
+        <p class="article-meta">Автор: Ümit Can Erim · Опубликовано 25 ноября 2026 · Источники проверены 25 ноября 2026 · <a href="/ru/editorial-policy">Как пишутся эти статьи</a></p>
+        
+        <p class="article-lede">Ни в одной инструкции к GLP-1 нет суточной цифры для клетчатки или воды. Зато существуют общие референсные нормы для здоровых взрослых, опубликованные Национальными академиями США и Европейским агентством по безопасности продуктов питания (EFSA). Эта страница находит нормы для вашей возрастной группы и пола, показывает их рядом и прямо говорит, где они перестают действовать.</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>Сначала прочитайте это.</strong> Это популяционные нормы для здоровых взрослых, а не количество, установленное для вас. Если у вас болезнь сердца или почек или вам велели ограничивать жидкость, общее «пейте больше» может оказаться неправильным указанием: следуйте указаниям врача. Если вы беременны или кормите грудью, нормы другие, и эта страница их не показывает.</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="fw-heading">
+        <h2 id="fw-heading">Найти нормы</h2>
+        
+        <p class="calc-noscript">Для калькулятора нужен JavaScript. Таблица норм — в разделе ниже.</p>
+        
+        <form class="calc-form" id="fiber-water-calc" novalidate>
+          <fieldset class="calc-field">
+            <legend>Нормы публикуются отдельно по полу</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-sex-f" name="fw-sex" value="female" checked>
+              <label for="fw-sex-f">Женский</label>
+              
+              <input type="radio" id="fw-sex-m" name="fw-sex" value="male">
+              <label for="fw-sex-m">Мужской</label>
+              
+            </div>
+          </fieldset>
+          <fieldset class="calc-field">
+            <legend>Возраст</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-age-young" name="fw-age" value="young" checked>
+              <label for="fw-age-young">от 19 до 50</label>
+              
+              <input type="radio" id="fw-age-older" name="fw-age" value="older">
+              <label for="fw-age-older">51 и старше</label>
+              
+            </div>
+          </fieldset>
+          <div class="calc-field">
+            <label for="fw-kcal">Калорий в день (необязательно)</label>
+            
+            <input id="fw-kcal" name="fw-kcal" type="number" inputmode="numeric" min="800" max="5000" step="10" aria-describedby="fw-kcal-hint fw-error">
+            <p class="calc-hint" id="fw-kcal-hint">Если вы примерно знаете, сколько едите, норма клетчатки будет показана и в пересчёте на калории — так построена американская норма.</p>
+            
+            <p class="calc-hint" id="fw-error" hidden>Введите число от 800 до 5000 или оставьте поле пустым.</p>
+            
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-big">Клетчатка: <output id="fw-fiber">25</output> г в день</p>
+          
+          <p>Это американская адекватная норма потребления для вашей группы. Для сравнения: EFSA считает достаточными для взрослых 25 г в день, а британские рекомендации — 30 г.</p>
+          
+          <p id="fw-kcal-line" hidden>По калориям: 14 г на 1000 ккал × <output id="fw-kcal-out">1800</output> ккал = <output id="fw-fiber-kcal">25</output> г в день.</p>
+          
+          <p class="calc-big">Вода: <output id="fw-water">2,7</output> литра в день — из напитков и еды вместе</p>
+          
+          <p>Это американская адекватная норма общего потребления воды. Напитки обычно дают из неё около <output id="fw-drinks">2,2</output> литра, примерно <output id="fw-glasses">9</output> стаканов по 250 мл; остальное поступает с едой. Норма EFSA для общего потребления воды — <output id="fw-efsa">2,0</output> литра в день.</p>
+          
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>На чём основаны значения</h2>
+        
+        <p>Американские цифры — это адекватные нормы потребления из Норм потребления (Dietary Reference Intakes) Национальных академий. Клетчатка рассчитывается как 14 г на 1000 ккал, что даёт 38 г в день для мужчин и 25 г для женщин в возрасте от 19 до 50 лет и 30 г и 21 г начиная с 51 года. Общее потребление воды — 3,7 литра в день для мужчин и 2,7 для женщин, из которых на напитки приходится около 3,0 и 2,2 литра. MedlinePlus, ресурс Национальной медицинской библиотеки США, приводит тот же диапазон 2,7–3,7 литра и отмечает, что в него входит и вода из еды.</p>
+        
+        <p>В Европе EFSA устанавливает общее потребление воды в 2,5 литра в день для мужчин и 2,0 для женщин и считает достаточными для взрослых 25 г клетчатки в день. NHS в Великобритании называет 30 г клетчатки в день и 6–8 чашек или стаканов жидкости.</p>
+        
+        <p>Это средние значения для здоровых людей. Каждая из этих организаций говорит, что индивидуальные потребности зависят от размеров тела, активности, климата и здоровья, поэтому калькулятор показывает значения рядом, а не выбирает одно за вас.</p>
+        
+
+        <h2>Что меняется на GLP-1</h2>
+        
+        <p>Совместные рекомендации 2025 года по питанию во время терапии GLP-1 говорят, что следует поощрять достаточное потребление жидкости и клетчатки из продуктов. В них также отмечено, что продукты с большим количеством белка, жира или клетчатки ещё больше замедляют опорожнение желудка и могут усиливать запор, поэтому на время их, возможно, придётся ограничить, а отказ от жирной пищи и продуктов с высоким содержанием клетчатки в первые дни лечения может помочь при тошноте. MedlinePlus советует увеличивать клетчатку постепенно, в течение нескольких недель. Так что норма — это ориентир на долгий срок, а не то, к чему нужно перейти в первый же день.</p>
+        
+        <p>Что касается жидкости, в инструкции есть предупреждение, а не цифра: рвота и диарея могут вызвать обезвоживание, а обезвоживание может привести к проблемам с почками, поэтому о стойких симптомах следует сообщать медицинскому специалисту. В статье о <a href="/ru/articles/hydration-on-a-glp1">жидкости на GLP-1</a> процитировано это предупреждение и признаки обезвоживания, на которые стоит обращать внимание.</p>
+        
+        <p>Белок — третья цифра, которую ищут; <a href="/ru/glp1-protein-calculator">калькулятор белка</a> рассчитывает её по вашему весу по показанной формуле.</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>Считайте стаканы рядом с дозами</h3>
+        
+        <p>Dozify записывает воду в стаканах и побочные эффекты на одной шкале времени с вашими дозами GLP-1, так что неделю можно сравнить с вашей собственной обычной, а не с чужой цифрой. Учёт воды бесплатный.</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-fiber-water-calculator-ru&mt=8" class="btn btn-primary">Загрузите в App Store</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>Вопросы</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Сказано ли в инструкции к моему GLP-1, сколько воды пить?</h3>
+            
+            <p>Нет. Там сказано пить жидкость, чтобы снизить риск обезвоживания, и сообщать о тошноте, рвоте или диарее, которые не проходят. Цифры в литрах на этой странице взяты из общих справочников по питанию, а не из инструкции.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Почему американские и европейские нормы воды различаются?</h3>
+            
+            <p>Они выведены из разных данных о потреблении населения и опубликованы разными организациями. Обе — это общая вода из напитков и еды, и обе — средние значения для здоровых взрослых, а не требование для конкретного человека.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Стоит ли принимать клетчатку в виде добавки?</h3>
+            
+            <p>Это вопрос к врачу или фармацевту. Рекомендации начинают с клетчатки из продуктов, а капсулы или порошки с клетчаткой упоминают только в связи с лечением диареи.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Сохраняется ли что-нибудь из введённого?</h3>
+            
+            <p>Нет. Поиск выполняется в вашем браузере, ничего не отправляется и не хранится.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>Образовательная информация, а не медицинский совет. Dozify — приложение для личного учёта, а не медицинское изделие. Эта страница показывает опубликованные популяционные нормы; она не устанавливает потребление жидкости или клетчатки, не диагностирует обезвоживание или запор и не оценивает чью-либо функцию почек. Всегда следуйте инструкции, прилагаемой к вашему препарату, и советам врача, фармацевта или диетолога. При тяжёлых симптомах обратитесь за медицинской помощью.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>Источники</h2>
+        <ol>
+          <li><a href="https://nap.nationalacademies.org/catalog/10490" rel="nofollow noopener" target="_blank">Национальные академии США. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)</a></li>
+          <li><a href="https://nap.nationalacademies.org/catalog/10925" rel="nofollow noopener" target="_blank">Национальные академии США. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1459" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for water (2010)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1462" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002470.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Клетчатка (Fiber)</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002471.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Вода в рационе (Water in diet)</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/" rel="nofollow noopener" target="_blank">NHS. Как получать больше клетчатки (How to get more fibre into your diet)</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/" rel="nofollow noopener" target="_blank">NHS. Вода, напитки и гидратация (Water, drinks and hydration)</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/" rel="nofollow noopener" target="_blank">Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars. 2025;15:100181</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener" target="_blank">DailyMed (NIH). OZEMPIC prescribing information</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/ru" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Правовая информация</h3>
+          
+          <a href="/ru/privacy">Политика конфиденциальности</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/ru/terms">Условия</a>
+          
+          <a href="/ru/editorial-policy">Редакционная политика</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Учёт</h3>
+          
+          <a href="/ru/glp1-shot-tracker">Трекер уколов GLP-1</a>
+          
+          <a href="/ru/mounjaro-tracker-app">Приложение для Мунджаро</a>
+          
+          <a href="/ru/ozempic-tracker-app">Приложение для Оземпика</a>
+          
+          <a href="/ru/injection-site-tracker">Трекер мест инъекций</a>
+          
+          <a href="/ru/glp1-weight-tracker">Трекер веса на GLP-1</a>
+          
+          <a href="/ru/glp1-side-effect-journal">Дневник побочных эффектов</a>
+          
+          <a href="/ru/glp1-vial-tracker">Трекер флаконов</a>
+          
+          <a href="/ru/private-glp1-tracker">Приватный трекер GLP-1</a>
+          
+          <a href="/ru/glp1-appointment-report">Отчёт для врача</a>
+          
+          <a href="/ru/switch-glp1-tracker-app">Переход из другого приложения</a>
+          
+          <a href="/ru/best-glp1-tracker-apps">Сравнить трекеры GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Калькуляторы</h3>
+          
+          <a href="/ru/glp1-protein-calculator">Калькулятор белка</a>
+          
+          <a href="/ru/glp1-fiber-water-calculator">Калькулятор клетчатки и воды</a>
+          
+          <a href="/ru/glp1-injection-calendar">Календарь уколов (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Помощь</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-fiber-water-calculator" hreflang="en" lang="en">English</a><a href="/tr/glp1-lif-su-hesaplama" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-fiber-water-calculator" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-fiber-water-calculator" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-fiber-water-calculator" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-fiber-water-calculator" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-fiber-water-calculator" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-fiber-water-calculator" hreflang="es" lang="es">Español</a><a href="/fi/glp1-fiber-water-calculator" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-fiber-water-calculator" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-fiber-water-calculator" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-fiber-water-calculator" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-fiber-water-calculator" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-fiber-water-calculator" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-fiber-water-calculator" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-fiber-water-calculator" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-fiber-water-calculator" hreflang="pl" lang="pl">Polski</a><a href="/pt/glp1-fiber-water-calculator" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-fiber-water-calculator" hreflang="ru" lang="ru" aria-current="page">Русский</a><a href="/sv/glp1-fiber-water-calculator" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-fiber-water-calculator" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-fiber-water-calculator" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

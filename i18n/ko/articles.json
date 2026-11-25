@@ -67,6 +67,16 @@
   "Four weekly doses, no counter, and medicine left at the end that is not a fifth dose. How to keep count and what ends the pen.": "주 1회 4회분, 카운터 없음, 마지막에 남는 약은 다섯 번째 용량이 아닙니다. 횟수를 기록하는 방법과 펜 사용이 끝나는 조건.",
   "Apps": "앱",
   "GLP-1 tracker apps compared": "GLP-1 기록 앱 비교",
-  "The most-rated GLP-1 trackers on the App Store side by side, every fact taken from each app's own listing and dated, including where Dozify is behind.": "App Store에서 평가가 가장 많은 GLP-1 기록 앱을 나란히 비교합니다. 모든 정보는 각 앱의 자체 페이지에서 가져와 날짜를 적었고, Dozify가 뒤처지는 부분도 포함했습니다."
+  "The most-rated GLP-1 trackers on the App Store side by side, every fact taken from each app's own listing and dated, including where Dozify is behind.": "App Store에서 평가가 가장 많은 GLP-1 기록 앱을 나란히 비교합니다. 모든 정보는 각 앱의 자체 페이지에서 가져와 날짜를 적었고, Dozify가 뒤처지는 부분도 포함했습니다.",
+  "Calculators": "계산기",
+  "Guides": "가이드",
+  "Calculator": "계산기",
+  "Tool": "도구",
+  "Protein calculator for GLP-1 users": "GLP-1 사용자를 위한 단백질 계산기",
+  "Your weight times the 1.2–1.6 g/kg range from the 2025 joint advisory, with the formula shown and the caveat about which weight to use.": "체중에 2025년 공동 권고문의 1.2–1.6 g/kg 범위를 곱해요. 공식과 어떤 체중을 쓸지에 대한 주의점도 함께 담았어요.",
+  "Fiber and water: the reference values": "식이섬유와 수분: 기준값",
+  "US and European daily values for your age and sex, side by side, and what the GLP-1 nutrition advisory adds about both.": "나이와 성별에 맞는 미국과 유럽의 하루 기준값을 나란히 보여 주고, GLP-1 영양 권고문이 두 가지에 대해 덧붙이는 내용도 담았어요.",
+  "Weekly injection calendar (.ics)": "주 1회 주사 캘린더(.ics)",
+  "Your next eight weekly injection dates from the day you choose, as a file your calendar app can import. Dates only.": "선택한 요일부터 다음 8번의 주 1회 주사 날짜를 캘린더 앱에서 가져올 수 있는 파일로 만들어요. 날짜만 담겨요."
  }
 }

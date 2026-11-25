@@ -28,11 +28,14 @@ Not medical advice. Nothing on dozify.app tells anyone what dose to take or what
 - [Guides](https://dozify.app/en/articles): missed doses, injection sites, dosage chart by label, storage, protein, side effects; each cites its sources
 - [Missed dose: what each leaflet says](https://dozify.app/en/articles/missed-glp1-dose)
 - [Injection sites and rotation](https://dozify.app/en/articles/glp1-injection-sites)
+- [GLP-1 protein calculator](https://dozify.app/en/glp1-protein-calculator): body weight × the 1.2–1.6 g/kg range (1.2–1.7 with strength training) cited in the 2025 joint GLP-1 nutrition advisory; formula shown, runs in the browser
+- [Fiber and water calculator](https://dozify.app/en/glp1-fiber-water-calculator): US National Academies and EFSA reference values for fiber and total water by age and sex, side by side; reference values, not a personal target
+- [Weekly injection calendar](https://dozify.app/en/glp1-injection-calendar): the next eight dates for a chosen weekly injection day, as a downloadable .ics file built in the browser; dates only, no dose
 - [Editorial policy](https://dozify.app/en/editorial-policy): who writes the guides, which sources are allowed, what the dates mean
 
 ## Other languages
 
-Every language has a home page, a GLP-1 app comparison, a guides hub and Mounjaro and Ozempic pages at /<lang>/mounjaro-tracker-app and /<lang>/ozempic-tracker-app. Turkish uses its own URL slugs.
+Every language has a home page, a GLP-1 app comparison, a guides hub, Mounjaro and Ozempic pages at /<lang>/mounjaro-tracker-app and /<lang>/ozempic-tracker-app, and the three calculators at /<lang>/glp1-protein-calculator, /<lang>/glp1-fiber-water-calculator and /<lang>/glp1-injection-calendar. Turkish uses its own URL slugs.
 
 - [Türkçe](https://dozify.app/tr): [karşılaştırma](https://dozify.app/tr/glp1-takip-uygulamalari-karsilastirma), [makaleler](https://dozify.app/tr/makaleler), [Mounjaro takip uygulaması](https://dozify.app/tr/mounjaro-takip-uygulamasi), [Ozempic takip uygulaması](https://dozify.app/tr/ozempic-takip-uygulamasi)
 - [العربية](https://dozify.app/ar): [comparison](https://dozify.app/ar/best-glp1-tracker-apps), [guides](https://dozify.app/ar/articles)

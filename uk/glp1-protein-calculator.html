@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор білка на GLP-1: скільки грамів на день</title>
+  <meta property="og:url" content="https://dozify.app/uk/glp1-protein-calculator">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="Розрахуйте добовий діапазон білка на семаглутиді чи тирзепатиді за вагою: 1,2–1,6 г/кг зі спільних рекомендацій 2025 року, з формулою та джерелами.">
+  <meta property="og:title" content="Калькулятор білка на GLP-1: скільки грамів на день">
+  <meta property="og:description" content="Розрахуйте добовий діапазон білка на семаглутиді чи тирзепатиді за вагою: 1,2–1,6 г/кг зі спільних рекомендацій 2025 року, з формулою та джерелами.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — приватний трекер ін’єкцій GLP-1 і ваги для iPhone">
+  <meta name="twitter:title" content="Калькулятор білка на GLP-1: скільки грамів на день">
+  <meta name="twitter:description" content="Розрахуйте добовий діапазон білка на семаглутиді чи тирзепатиді за вагою: 1,2–1,6 г/кг зі спільних рекомендацій 2025 року, з формулою та джерелами.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — приватний трекер ін’єкцій GLP-1 і ваги для iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="uk_UA">
+
+  <link rel="canonical" href="https://dozify.app/uk/glp1-protein-calculator">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-protein-calculator">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/glp1-protein-hesaplama">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-protein-calculator">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-protein-calculator">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-protein-calculator">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-protein-calculator">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-protein-calculator">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-protein-calculator">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-protein-calculator">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-protein-calculator">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-protein-calculator">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-protein-calculator">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-protein-calculator">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-protein-calculator">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-protein-calculator">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-protein-calculator">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-protein-calculator">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-protein-calculator">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-protein-calculator">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-protein-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-protein-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-protein-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-protein-calculator">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/uk",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "uk"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/uk/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/uk",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Записуйте уколи й таблетки GLP-1, чергуйте місця ін’єкцій, стежте за вагою та побічними ефектами, рахуйте калорії й білок по фото з AI. Для iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "uk"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/uk/glp1-protein-calculator#tool",
+        "name": "Калькулятор білка на GLP-1: скільки грамів на день за масою тіла",
+        "url": "https://dozify.app/uk/glp1-protein-calculator",
+        "description": "Розрахуйте добовий діапазон білка на семаглутиді чи тирзепатиді за вагою: 1,2–1,6 г/кг зі спільних рекомендацій 2025 року, з формулою та джерелами.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "uk"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/uk/glp1-protein-calculator#webpage",
+        "url": "https://dozify.app/uk/glp1-protein-calculator",
+        "name": "Калькулятор білка на GLP-1: скільки грамів на день",
+        "description": "Розрахуйте добовий діапазон білка на семаглутиді чи тирзепатиді за вагою: 1,2–1,6 г/кг зі спільних рекомендацій 2025 року, з формулою та джерелами.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "uk",
+        "breadcrumb": {
+          "@id": "https://dozify.app/uk/glp1-protein-calculator#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Це моя норма білка?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ні. Це опублікований діапазон, помножений на введену вами вагу. Вашу власну норму встановлює лікар чи дієтолог, особливо якщо у вас хвороба нирок."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чому силові тренування піднімають верхню межу діапазону?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Бо рекомендації наводять 1,2–1,7 г/кг для людей, які роблять силові тренування, проти 1,2–1,6 г/кг під час схуднення. Калькулятор лише перемикається між цими двома опублікованими діапазонами."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чи зберігає калькулятор мою вагу?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ні. Розрахунок виконується у вашому браузері; нічого з того, що ви вводите, нікуди не надсилається й не зберігається."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чи змінюють цифру семаглутид або тирзепатид?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Діапазон для обох однаковий: його взято з рекомендацій із харчування, а не з інструкції до жодного з них. На цих препаратах змінюється апетит, тому, щоб набрати діапазон, може знадобитися планування."
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/uk/glp1-protein-calculator#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "lastReviewed": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars 2025",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NLM) — Wegovy (semaglutide) US prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NLM) — Zepbound (tirzepatide) US prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/uk/glp1-protein-calculator#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Головна",
+            "item": "https://dozify.app/uk"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Статті",
+            "item": "https://dozify.app/uk/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Калькулятор білка",
+            "item": "https://dozify.app/uk/glp1-protein-calculator"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/uk" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/uk#features">Функції</a>
+        
+        <a href="/uk#privacy">Конфіденційність</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/uk">Головна</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/uk/articles">Статті</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>Калькулятор білка</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>Калькулятор білка на GLP-1: скільки грамів на день за масою тіла</h1>
+        
+        <p class="article-meta">Автор: Ümit Can Erim · Опубліковано 25 листопада 2026 · Джерела перевірено 25 листопада 2026 · <a href="/uk/editorial-policy">Як пишуться ці посібники</a></p>
+        
+        <p class="article-lede">Введіть свою вагу, і сторінка помножить її на діапазон білка, який спільні рекомендації 2025 року щодо харчування на GLP-1 наводять для людей, що худнуть: 1,2–1,6 г на кілограм на день, або до 1,7 г за силових тренувань. Під результатом показано формулу, а також єдине питання, на яке вона не може відповісти за вас: яку вагу в неї підставляти.</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>Прочитайте спершу.</strong> Це загальна інформація про харчування, а не ціль, встановлена для вас. Якщо у вас хвороба нирок, норму білка встановлює лікар, і вона може бути нижчою за будь-яку цифру тут. Дипломований дієтолог може перетворити цей діапазон на план, що відповідає вашому організму, вашим ліками і тому, що ви справді можете їсти.</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="pc-heading">
+        <h2 id="pc-heading">Розрахувати діапазон</h2>
+        
+        <p class="calc-noscript">Для калькулятора потрібен JavaScript. Формулу нижче так само можна порахувати на папері.</p>
+        
+        <form class="calc-form" id="protein-calc" novalidate>
+          <div class="calc-field">
+            <label for="pc-weight">Маса тіла</label>
+            
+            <div class="calc-row">
+              <input id="pc-weight" name="pc-weight" type="number" inputmode="decimal" min="30" max="660" step="0.1" value="80" required aria-describedby="pc-error">
+              <div class="calc-choices">
+                <input type="radio" id="pc-unit-kg" name="pc-unit" value="kg" checked>
+                <label for="pc-unit-kg">кг</label>
+                <input type="radio" id="pc-unit-lb" name="pc-unit" value="lb">
+                <label for="pc-unit-lb">фунти</label>
+              </div>
+            </div>
+            <p class="calc-hint" id="pc-error" hidden>Введіть вагу від 30 до 300 кг (від 66 до 660 фунтів).</p>
+            
+          </div>
+          <fieldset class="calc-field">
+            <legend>Ви робите силові тренування майже щотижня?</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="pc-train-no" name="pc-training" value="no" checked>
+              <label for="pc-train-no">Ні</label>
+              
+              <input type="radio" id="pc-train-yes" name="pc-training" value="yes">
+              <label for="pc-train-yes">Так</label>
+              
+            </div>
+          </fieldset>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <div id="pc-output">
+            <p class="calc-big"><output id="pc-low">96</output>–<output id="pc-high">128</output> г білка на день</p>
+            
+            <p>Це 1,2–<output id="pc-factor-high">1,6</output> г на кг × <output id="pc-kg">80</output> кг.</p>
+            
+            <p id="pc-lb-note" hidden><output id="pc-lb">176</output> фунтів перераховано за 2,205 фунта на кілограм.</p>
+            
+            <p>Для порівняння: загальна норма для дорослих 0,8 г на кг становила б <output id="pc-rda">64</output> г, а рекомендації як альтернативу згадують і фіксовані 80–120 г на день, яких може бути простіше дотримуватися.</p>
+            
+            <p id="pc-heavy-note" hidden><strong>За такої ваги прочитайте розділ «Яку вагу підставляти» нижче, перш ніж користуватися цією цифрою.</strong> У рекомендаціях сказано, що множення фактичної маси тіла в людей з ожирінням може значно завищувати потребу в білку.</p>
+            
+          </div>
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>Формула</h2>
+        
+        <p class="calc-formula">грамів на день = маса тіла (кг) × від 1,2 до 1,6 · за силових тренувань: × від 1,2 до 1,7 · фунти ÷ 2,205 = кілограми</p>
+        
+        <p>Більше калькулятор нічого не робить. Він не враховує вік, стать чи функцію нирок і не знає, що вам сказала ваша медична команда.</p>
+        
+
+        <h2>Яку вагу підставляти</h2>
+        
+        <p>Саме цю частину більшість калькуляторів пропускає. У рекомендаціях сказано, що незрозуміло, на що множити ці цифри: на фактичну масу тіла, скориговану чи ідеальну масу тіла або на знежирену масу. Арифметика показує, чому це важливо: за 80 кг 1,2–1,6 г/кг — це 96–128 г на день, а за 120 кг той самий діапазон дає 144–192 г, що близько до рівня, якого рекомендації радять уникати тривалий час. Рекомендації цього питання не вирішують, тож і ця сторінка теж. Запитайте свого лікаря чи дієтолога, яку вагу вони використовують для вас, і введіть саме її.</p>
+        
+
+        <h2>Звідки беруться цифри</h2>
+        
+        <p>Джерело — «Nutritional priorities to support GLP-1 therapy for obesity», спільні рекомендації 2025 року Американського коледжу медицини способу життя, Американського товариства з питань харчування, Асоціації медицини ожиріння та Товариства з вивчення ожиріння (The Obesity Society). Їхні цифри, усі в грамах на кілограм маси тіла на день:</p>
+        
+        <ul>
+          <li>0,8 г/кг: рекомендована норма для дорослого населення загалом; у рекомендаціях зазначено, що її переглядають.</li>
+          <li>1,2–1,6 г/кг: пропонується під час активного схуднення.</li>
+          <li>1,2–1,7 г/кг: пропонується за силових тренувань.</li>
+          <li>Споживання не повинно опускатися нижче 0,4–0,5 г/кг, а тривалого споживання понад 2 г/кг слід уникати.</li>
+        </ul>
+        
+        <p>Жодної з цих цифр немає в інструкції до жодного GLP-1 — ні до семаглутиду (Ozempic®, Wegovy®), ні до тирзепатиду (Mounjaro®, Zepbound®). В інструкціях сказано, що препарат застосовують зі зниженокалорійною дієтою та збільшеною фізичною активністю, а зміст цієї дієти залишено на вас і вашу медичну команду. Рекомендації додають, що сам лише білок навряд чи збереже м’язи без силових тренувань.</p>
+        
+
+        <h2>Коли діапазон важко набрати</h2>
+        
+        <p>Коли апетит менший, проблема рідко в самій цифрі — важко до неї дійти. Рекомендації пропонують з’їдати білкову частину страви першою, обирати невеликі, але поживні продукти, як-от рибу, яйця, грецький йогурт і кисломолочний сир, і їсти частіше й меншими порціями, коли апетиту мало. Усе це, разом із продуктами з рекомендацій, розібрано в повному посібнику: <a href="/uk/articles/protein-on-glp1">скільки білка потрібно на GLP-1 і як його набрати</a>. Клітковина й рідина — дві інші речі, про які питають; <a href="/uk/glp1-fiber-water-calculator">калькулятор клітковини й води</a> показує опубліковані норми.</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>Білок за день — поруч із вашими дозами</h3>
+        
+        <p>Dozify зберігає ваш харчовий журнал, вагу й дози GLP-1 разом на вашому iPhone і може оцінити білок за фото страви (перший аналіз безкоштовно, далі Premium). Застосунок записує, що ви їсте й приймаєте; він ніколи не пропонує дозу.</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-protein-calculator-uk&mt=8" class="btn btn-primary">Завантажити в App Store</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>Запитання</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Це моя норма білка?</h3>
+            
+            <p>Ні. Це опублікований діапазон, помножений на введену вами вагу. Вашу власну норму встановлює лікар чи дієтолог, особливо якщо у вас хвороба нирок.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Чому силові тренування піднімають верхню межу діапазону?</h3>
+            
+            <p>Бо рекомендації наводять 1,2–1,7 г/кг для людей, які роблять силові тренування, проти 1,2–1,6 г/кг під час схуднення. Калькулятор лише перемикається між цими двома опублікованими діапазонами.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Чи зберігає калькулятор мою вагу?</h3>
+            
+            <p>Ні. Розрахунок виконується у вашому браузері; нічого з того, що ви вводите, нікуди не надсилається й не зберігається.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Чи змінюють цифру семаглутид або тирзепатид?</h3>
+            
+            <p>Діапазон для обох однаковий: його взято з рекомендацій із харчування, а не з інструкції до жодного з них. На цих препаратах змінюється апетит, тому, щоб набрати діапазон, може знадобитися планування.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>Освітня інформація, а не медична порада. Dozify — застосунок для особистого відстеження, а не медичний виріб. Ця сторінка множить опублікований діапазон харчування на введене вами число; вона не встановлює жодній людині норму білка, дієту, дозу чи план дій. Завжди дотримуйтеся інструкції, що додається до вашого препарату, і порад вашого лікаря чи дієтолога. Ozempic®, Wegovy®, Mounjaro® і Zepbound® є товарними знаками відповідних власників; Dozify не пов’язаний із цими компаніями.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>Джерела</h2>
+        <ol>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/" rel="nofollow noopener" target="_blank">Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory from the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association, and The Obesity Society. Obesity Pillars. 2025;15:100181</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b" rel="nofollow noopener" target="_blank">DailyMed (NLM). Wegovy (семаглутид): інструкція для застосування в США</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b" rel="nofollow noopener" target="_blank">DailyMed (NLM). Zepbound (тирзепатид): інструкція для застосування в США</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/uk" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Правова інформація</h3>
+          
+          <a href="/uk/privacy">Політика конфіденційності</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/uk/terms">Умови</a>
+          
+          <a href="/uk/editorial-policy">Редакційна політика</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Відстеження</h3>
+          
+          <a href="/uk/glp1-shot-tracker">Трекер ін’єкцій GLP-1</a>
+          
+          <a href="/uk/mounjaro-tracker-app">Застосунок для Мунджаро</a>
+          
+          <a href="/uk/ozempic-tracker-app">Застосунок для Оземпіку</a>
+          
+          <a href="/uk/injection-site-tracker">Трекер місць ін’єкцій</a>
+          
+          <a href="/uk/glp1-weight-tracker">Трекер ваги на GLP-1</a>
+          
+          <a href="/uk/glp1-side-effect-journal">Щоденник побічних ефектів</a>
+          
+          <a href="/uk/glp1-vial-tracker">Трекер флаконів</a>
+          
+          <a href="/uk/private-glp1-tracker">Приватний трекер GLP-1</a>
+          
+          <a href="/uk/glp1-appointment-report">Звіт для лікаря</a>
+          
+          <a href="/uk/switch-glp1-tracker-app">Перехід з іншого застосунку</a>
+          
+          <a href="/uk/best-glp1-tracker-apps">Порівняти трекери GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Калькулятори</h3>
+          
+          <a href="/uk/glp1-protein-calculator">Калькулятор білка</a>
+          
+          <a href="/uk/glp1-fiber-water-calculator">Калькулятор клітковини й води</a>
+          
+          <a href="/uk/glp1-injection-calendar">Календар уколів (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Допомога</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-protein-calculator" hreflang="en" lang="en">English</a><a href="/tr/glp1-protein-hesaplama" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-protein-calculator" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-protein-calculator" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-protein-calculator" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-protein-calculator" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-protein-calculator" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-protein-calculator" hreflang="es" lang="es">Español</a><a href="/fi/glp1-protein-calculator" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-protein-calculator" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-protein-calculator" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-protein-calculator" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-protein-calculator" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-protein-calculator" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-protein-calculator" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-protein-calculator" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-protein-calculator" hreflang="pl" lang="pl">Polski</a><a href="/pt/glp1-protein-calculator" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-protein-calculator" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-protein-calculator" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-protein-calculator" hreflang="uk" lang="uk" aria-current="page">Українська</a><a href="/zh/glp1-protein-calculator" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

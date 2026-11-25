@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator białka GLP-1: ile gramów dziennie na masę ciała</title>
+  <meta property="og:url" content="https://dozify.app/pl/glp1-protein-calculator">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="Oblicz dzienny zakres białka przy semaglutydzie lub tirzepatydzie na podstawie masy ciała: 1,2–1,6 g/kg według stanowiska z 2025 r. Wzór i źródła na stronie.">
+  <meta property="og:title" content="Kalkulator białka GLP-1: ile gramów dziennie na masę ciała">
+  <meta property="og:description" content="Oblicz dzienny zakres białka przy semaglutydzie lub tirzepatydzie na podstawie masy ciała: 1,2–1,6 g/kg według stanowiska z 2025 r. Wzór i źródła na stronie.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — prywatny tracker zastrzyków GLP-1 i wagi na iPhone'a">
+  <meta name="twitter:title" content="Kalkulator białka GLP-1: ile gramów dziennie na masę ciała">
+  <meta name="twitter:description" content="Oblicz dzienny zakres białka przy semaglutydzie lub tirzepatydzie na podstawie masy ciała: 1,2–1,6 g/kg według stanowiska z 2025 r. Wzór i źródła na stronie.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — prywatny tracker zastrzyków GLP-1 i wagi na iPhone'a">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="pl_PL">
+
+  <link rel="canonical" href="https://dozify.app/pl/glp1-protein-calculator">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-protein-calculator">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/glp1-protein-hesaplama">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-protein-calculator">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-protein-calculator">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-protein-calculator">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-protein-calculator">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-protein-calculator">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-protein-calculator">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-protein-calculator">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-protein-calculator">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-protein-calculator">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-protein-calculator">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-protein-calculator">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-protein-calculator">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-protein-calculator">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-protein-calculator">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-protein-calculator">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-protein-calculator">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-protein-calculator">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-protein-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-protein-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-protein-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-protein-calculator">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/pl",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "pl"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/pl/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/pl",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Zapisuj zastrzyki i tabletki GLP-1, zmieniaj miejsca wkłuć, śledź wagę, skutki uboczne i food noise, a AI oszacuje kalorie i białko ze zdjęcia. iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "pl"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/pl/glp1-protein-calculator#tool",
+        "name": "Kalkulator białka przy GLP-1: ile gramów dziennie przy Twojej masie ciała",
+        "url": "https://dozify.app/pl/glp1-protein-calculator",
+        "description": "Oblicz dzienny zakres białka przy semaglutydzie lub tirzepatydzie na podstawie masy ciała: 1,2–1,6 g/kg według stanowiska z 2025 r. Wzór i źródła na stronie.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "pl"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/pl/glp1-protein-calculator#webpage",
+        "url": "https://dozify.app/pl/glp1-protein-calculator",
+        "name": "Kalkulator białka GLP-1: ile gramów dziennie na masę ciała",
+        "description": "Oblicz dzienny zakres białka przy semaglutydzie lub tirzepatydzie na podstawie masy ciała: 1,2–1,6 g/kg według stanowiska z 2025 r. Wzór i źródła na stronie.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "pl",
+        "breadcrumb": {
+          "@id": "https://dozify.app/pl/glp1-protein-calculator#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Czy to mój cel białkowy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nie. To opublikowany zakres pomnożony przez wpisaną przez Ciebie masę ciała. Twój własny cel powinien ustalić lekarz lub dietetyk, zwłaszcza jeśli masz chorobę nerek."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dlaczego trening siłowy podnosi górną granicę zakresu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ponieważ stanowisko podaje 1,2–1,7 g/kg dla osób trenujących siłowo, wobec 1,2–1,6 g/kg w trakcie redukcji masy ciała. Kalkulator jedynie przełącza się między tymi dwoma opublikowanymi zakresami."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy kalkulator zapisuje moją masę ciała?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nie. Obliczenia odbywają się w Twojej przeglądarce; nic, co wpiszesz, nie jest nigdzie wysyłane ani zapisywane."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy semaglutyd lub tirzepatyd zmieniają tę liczbę?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zakres jest taki sam dla obu; pochodzi z zaleceń żywieniowych, a nie z ulotki któregokolwiek z nich. To, co zmienia się przy tych lekach, to apetyt, dlatego osiągnięcie zakresu może wymagać planowania."
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/pl/glp1-protein-calculator#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "lastReviewed": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars 2025",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NLM) — Wegovy (semaglutide) US prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NLM) — Zepbound (tirzepatide) US prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/pl/glp1-protein-calculator#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Strona główna",
+            "item": "https://dozify.app/pl"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Artykuły",
+            "item": "https://dozify.app/pl/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Kalkulator białka",
+            "item": "https://dozify.app/pl/glp1-protein-calculator"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/pl" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/pl#features">Funkcje</a>
+        
+        <a href="/pl#privacy">Prywatność</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/pl">Strona główna</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/pl/articles">Artykuły</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>Kalkulator białka</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>Kalkulator białka przy GLP-1: ile gramów dziennie przy Twojej masie ciała</h1>
+        
+        <p class="article-meta">Autor: Ümit Can Erim · Opublikowano 25 listopada 2026 · Źródła sprawdzono 25 listopada 2026 · <a href="/pl/editorial-policy">Jak powstają te poradniki</a></p>
+        
+        <p class="article-lede">Wpisz swoją masę ciała, a ta strona pomnoży ją przez zakres białka, który wspólne stanowisko z 2025 roku dotyczące żywienia przy GLP-1 podaje dla osób redukujących masę ciała: 1,2–1,6 g na kilogram dziennie lub do 1,7 g przy treningu siłowym. Wzór widać pod wynikiem, razem z jedynym pytaniem, na które kalkulator nie odpowie za Ciebie: jaką masę ciała wpisać.</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>Przeczytaj najpierw.</strong> To ogólne informacje żywieniowe, a nie cel ustalony dla Ciebie. Jeśli masz chorobę nerek, spożycie białka ustala Twój lekarz i może być ono niższe niż cokolwiek na tej stronie. Dyplomowany dietetyk może zamienić ten zakres w plan dopasowany do Twojego organizmu, Twoich leków i tego, co naprawdę jesteś w stanie zjeść.</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="pc-heading">
+        <h2 id="pc-heading">Oblicz zakres</h2>
+        
+        <p class="calc-noscript">Kalkulator wymaga JavaScriptu. Poniższy wzór działa tak samo z kartką i długopisem.</p>
+        
+        <form class="calc-form" id="protein-calc" novalidate>
+          <div class="calc-field">
+            <label for="pc-weight">Masa ciała</label>
+            
+            <div class="calc-row">
+              <input id="pc-weight" name="pc-weight" type="number" inputmode="decimal" min="30" max="660" step="0.1" value="80" required aria-describedby="pc-error">
+              <div class="calc-choices">
+                <input type="radio" id="pc-unit-kg" name="pc-unit" value="kg" checked>
+                <label for="pc-unit-kg">kg</label>
+                <input type="radio" id="pc-unit-lb" name="pc-unit" value="lb">
+                <label for="pc-unit-lb">lb</label>
+              </div>
+            </div>
+            <p class="calc-hint" id="pc-error" hidden>Wpisz masę ciała od 30 do 300 kg (od 66 do 660 lb).</p>
+            
+          </div>
+          <fieldset class="calc-field">
+            <legend>Czy w większość tygodni trenujesz siłowo?</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="pc-train-no" name="pc-training" value="no" checked>
+              <label for="pc-train-no">Nie</label>
+              
+              <input type="radio" id="pc-train-yes" name="pc-training" value="yes">
+              <label for="pc-train-yes">Tak</label>
+              
+            </div>
+          </fieldset>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <div id="pc-output">
+            <p class="calc-big"><output id="pc-low">96</output>–<output id="pc-high">128</output> g białka dziennie</p>
+            
+            <p>To 1,2–<output id="pc-factor-high">1,6</output> g na kg × <output id="pc-kg">80</output> kg.</p>
+            
+            <p id="pc-lb-note" hidden><output id="pc-lb">176</output> lb przeliczono według 2,205 lb na kilogram.</p>
+            
+            <p>Dla porównania: ogólna norma dla dorosłych, 0,8 g na kg, dałaby <output id="pc-rda">64</output> g, a stanowisko wspomina też o stałych 80–120 g dziennie jako alternatywie, której łatwiej może być się trzymać.</p>
+            
+            <p id="pc-heavy-note" hidden><strong>Przy tej masie ciała przeczytaj poniższą sekcję „Jaką masę ciała wpisać”, zanim użyjesz tej liczby.</strong> Stanowisko mówi, że mnożenie rzeczywistej masy ciała u osób z otyłością może znacznie zawyżać zapotrzebowanie na białko.</p>
+            
+          </div>
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>Wzór</h2>
+        
+        <p class="calc-formula">gramy dziennie = masa ciała (kg) × 1,2 do 1,6 · przy treningu siłowym: × 1,2 do 1,7 · funty ÷ 2,205 = kilogramy</p>
+        
+        <p>To wszystko, co robi kalkulator. Nie uwzględnia wieku, płci ani czynności nerek i nie wie, co powiedział Ci Twój zespół medyczny.</p>
+        
+
+        <h2>Jaką masę ciała wpisać</h2>
+        
+        <p>To część, którą większość kalkulatorów pomija. Stanowisko mówi, że nie jest jasne, czy te wartości należy mnożyć przez rzeczywistą masę ciała, masę skorygowaną lub należną, czy przez beztłuszczową masę ciała. Rachunek pokazuje, dlaczego to ważne: przy 80 kg 1,2–1,6 g/kg to 96–128 g dziennie; przy 120 kg ten sam zakres daje 144–192 g, blisko poziomu, którego według stanowiska należy unikać przez dłuższy czas. Stanowisko tego nie rozstrzyga, więc ta strona też nie. Zapytaj lekarza lub dietetyka, jaką masę ciała przyjmują w Twoim przypadku, i wpisz właśnie ją.</p>
+        
+
+        <h2>Skąd pochodzą liczby</h2>
+        
+        <p>Źródłem jest „Nutritional priorities to support GLP-1 therapy for obesity”, wspólne stanowisko z 2025 roku American College of Lifestyle Medicine, American Society for Nutrition, Obesity Medicine Association i The Obesity Society. Podane w nim wartości, wszystkie w gramach na kilogram masy ciała dziennie:</p>
+        
+        <ul>
+          <li>0,8 g/kg: zalecane spożycie dla ogólnej populacji dorosłych, które według stanowiska jest obecnie weryfikowane.</li>
+          <li>1,2–1,6 g/kg: proponowane w trakcie aktywnej redukcji masy ciała.</li>
+          <li>1,2–1,7 g/kg: proponowane przy treningu siłowym.</li>
+          <li>Spożycie nie powinno spadać poniżej 0,4–0,5 g/kg, a należy unikać długotrwałego spożycia powyżej 2 g/kg.</li>
+        </ul>
+        
+        <p>Żadnej z tych wartości nie ma w charakterystyce produktu leczniczego żadnego leku GLP-1, czy to semaglutydu (Ozempic®, Wegovy®), czy tirzepatydu (Mounjaro®, Zepbound®). Ulotki mówią, że lek stosuje się razem z dietą o obniżonej kaloryczności i zwiększoną aktywnością fizyczną, a zawartość tej diety zostawiają Tobie i Twojemu zespołowi medycznemu. Stanowisko dodaje, że samo białko bez treningu siłowego raczej nie ochroni mięśni.</p>
+        
+
+        <h2>Gdy trudno osiągnąć ten zakres</h2>
+        
+        <p>Przy mniejszym apetycie problemem rzadko jest sama liczba; problemem jest jej osiągnięcie. Stanowisko proponuje jeść najpierw białkową część posiłku, wybierać małe, ale treściwe produkty, takie jak ryby, jajka, jogurt grecki i serek wiejski, a przy słabym apetycie jeść mniejsze posiłki, za to częściej. Pełny poradnik omawia to szczegółowo, razem z wymienionymi produktami: <a href="/pl/articles/protein-on-glp1">ile białka przy GLP-1 i jak je osiągnąć</a>. Błonnik i płyny to dwie pozostałe rzeczy, o które ludzie pytają; <a href="/pl/glp1-fiber-water-calculator">kalkulator błonnika i wody</a> pokazuje opublikowane wartości referencyjne.</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>Zobacz dzienne białko obok swoich dawek</h3>
+        
+        <p>Dozify trzyma Twój dziennik posiłków, wagę i dawki GLP-1 w jednym miejscu na iPhonie i potrafi oszacować białko na podstawie zdjęcia posiłku (pierwsza analiza za darmo, potem Premium). Zapisuje to, co jesz i przyjmujesz; nigdy nie proponuje dawki.</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-protein-calculator-pl&mt=8" class="btn btn-primary">Pobierz z App Store</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>Pytania</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Czy to mój cel białkowy?</h3>
+            
+            <p>Nie. To opublikowany zakres pomnożony przez wpisaną przez Ciebie masę ciała. Twój własny cel powinien ustalić lekarz lub dietetyk, zwłaszcza jeśli masz chorobę nerek.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Dlaczego trening siłowy podnosi górną granicę zakresu?</h3>
+            
+            <p>Ponieważ stanowisko podaje 1,2–1,7 g/kg dla osób trenujących siłowo, wobec 1,2–1,6 g/kg w trakcie redukcji masy ciała. Kalkulator jedynie przełącza się między tymi dwoma opublikowanymi zakresami.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Czy kalkulator zapisuje moją masę ciała?</h3>
+            
+            <p>Nie. Obliczenia odbywają się w Twojej przeglądarce; nic, co wpiszesz, nie jest nigdzie wysyłane ani zapisywane.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Czy semaglutyd lub tirzepatyd zmieniają tę liczbę?</h3>
+            
+            <p>Zakres jest taki sam dla obu; pochodzi z zaleceń żywieniowych, a nie z ulotki któregokolwiek z nich. To, co zmienia się przy tych lekach, to apetyt, dlatego osiągnięcie zakresu może wymagać planowania.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>Informacje edukacyjne, a nie porada medyczna. Dozify to aplikacja do osobistego zapisywania danych, a nie wyrób medyczny. Ta strona mnoży opublikowany zakres żywieniowy przez wpisaną liczbę; nie ustala nikomu celu białkowego, diety, dawki ani sposobu postępowania. Zawsze stosuj się do instrukcji dołączonych do leku i do zaleceń lekarza, który go przepisał, lub dietetyka. Ozempic®, Wegovy®, Mounjaro® i Zepbound® są znakami towarowymi ich właścicieli; Dozify nie jest powiązane z tymi firmami.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>Źródła</h2>
+        <ol>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/" rel="nofollow noopener" target="_blank">Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory from the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association, and The Obesity Society. Obesity Pillars. 2025;15:100181</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b" rel="nofollow noopener" target="_blank">DailyMed (NLM). Wegovy (semaglutide): US prescribing information</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b" rel="nofollow noopener" target="_blank">DailyMed (NLM). Zepbound (tirzepatide): US prescribing information</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/pl" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Informacje prawne</h3>
+          
+          <a href="/pl/privacy">Polityka prywatności</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/pl/terms">Regulamin</a>
+          
+          <a href="/pl/editorial-policy">Polityka redakcyjna</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Śledzenie</h3>
+          
+          <a href="/pl/glp1-shot-tracker">Tracker zastrzyków GLP-1</a>
+          
+          <a href="/pl/mounjaro-tracker-app">Aplikacja do Mounjaro</a>
+          
+          <a href="/pl/ozempic-tracker-app">Aplikacja do Ozempic</a>
+          
+          <a href="/pl/injection-site-tracker">Tracker miejsc wkłucia</a>
+          
+          <a href="/pl/glp1-weight-tracker">Tracker wagi GLP-1</a>
+          
+          <a href="/pl/glp1-side-effect-journal">Dziennik skutków ubocznych</a>
+          
+          <a href="/pl/glp1-vial-tracker">Tracker fiolek</a>
+          
+          <a href="/pl/private-glp1-tracker">Prywatny tracker GLP-1</a>
+          
+          <a href="/pl/glp1-appointment-report">Raport dla lekarza</a>
+          
+          <a href="/pl/switch-glp1-tracker-app">Przejdź z innej aplikacji</a>
+          
+          <a href="/pl/best-glp1-tracker-apps">Porównaj trackery GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Kalkulatory</h3>
+          
+          <a href="/pl/glp1-protein-calculator">Kalkulator białka</a>
+          
+          <a href="/pl/glp1-fiber-water-calculator">Kalkulator błonnika i wody</a>
+          
+          <a href="/pl/glp1-injection-calendar">Kalendarz zastrzyków (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Pomoc</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-protein-calculator" hreflang="en" lang="en">English</a><a href="/tr/glp1-protein-hesaplama" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-protein-calculator" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-protein-calculator" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-protein-calculator" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-protein-calculator" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-protein-calculator" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-protein-calculator" hreflang="es" lang="es">Español</a><a href="/fi/glp1-protein-calculator" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-protein-calculator" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-protein-calculator" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-protein-calculator" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-protein-calculator" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-protein-calculator" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-protein-calculator" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-protein-calculator" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-protein-calculator" hreflang="pl" lang="pl" aria-current="page">Polski</a><a href="/pt/glp1-protein-calculator" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-protein-calculator" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-protein-calculator" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-protein-calculator" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-protein-calculator" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

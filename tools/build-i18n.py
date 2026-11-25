@@ -34,7 +34,7 @@ spec.loader.exec_module(bl)
 SRC = I18N / "_source"
 
 BLOCK = {"h1", "h2", "h3", "h4", "h5", "p", "li", "td", "th", "figcaption", "summary",
-         "dt", "dd", "blockquote", "caption", "label", "button"}
+         "dt", "dd", "blockquote", "caption", "label", "button", "legend"}
 INLINE = {"a", "span", "strong", "em", "small", "b", "i", "div", "time", "cite"}
 SKIP = {"script", "style", "svg", "head", "noscript", "code"}
 VOID = {"img", "br", "hr", "meta", "link", "input", "source", "wbr", "area", "base", "col", "embed", "track"}

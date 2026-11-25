@@ -67,6 +67,16 @@
   "Four weekly doses, no counter, and medicine left at the end that is not a fifth dose. How to keep count and what ends the pen.": "每周一次共四剂，没有计数器，最后剩下的药液也不是第五剂。如何记录次数，以及什么情况下这支笔就算用完。",
   "Apps": "应用",
   "GLP-1 tracker apps compared": "GLP-1记录应用对比",
-  "The most-rated GLP-1 trackers on the App Store side by side, every fact taken from each app's own listing and dated, including where Dozify is behind.": "App Store中评分数最多的GLP-1记录应用并排对比。每项信息都取自应用自己的页面并注明日期，也列出Dozify不如别人的地方。"
+  "The most-rated GLP-1 trackers on the App Store side by side, every fact taken from each app's own listing and dated, including where Dozify is behind.": "App Store中评分数最多的GLP-1记录应用并排对比。每项信息都取自应用自己的页面并注明日期，也列出Dozify不如别人的地方。",
+  "Calculators": "计算器",
+  "Guides": "指南",
+  "Calculator": "计算器",
+  "Tool": "工具",
+  "Protein calculator for GLP-1 users": "GLP-1 使用者的蛋白质计算器",
+  "Your weight times the 1.2–1.6 g/kg range from the 2025 joint advisory, with the formula shown and the caveat about which weight to use.": "用你的体重乘以 2025 年联合建议中的 1.2–1.6 克/公斤范围，附公式，并提醒应代入哪个体重。",
+  "Fiber and water: the reference values": "膳食纤维与饮水：参考值",
+  "US and European daily values for your age and sex, side by side, and what the GLP-1 nutrition advisory adds about both.": "按年龄和性别并排列出美国和欧洲的每日参考值，以及 GLP-1 营养建议对两者的补充说明。",
+  "Weekly injection calendar (.ics)": "每周注射日历（.ics）",
+  "Your next eight weekly injection dates from the day you choose, as a file your calendar app can import. Dates only.": "从你选择的那天起，接下来八次每周注射的日期，做成日历应用可以导入的文件。仅含日期。"
  }
 }

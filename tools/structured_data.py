@@ -67,6 +67,17 @@ COMPARE = {
     "pep-alternative",
 }
 
+# Browser calculators. Each is described as a WebApplication that runs in the
+# page — free, no install — with the same byline, dates and citation list as
+# an article, because the numbers it prints come from those sources. The
+# Dozify app node is still in the graph: the page is about a tool, not the app,
+# so the app is "mentioned" rather than the page's main entity.
+TOOLS = {
+    "glp1-protein-calculator",
+    "glp1-fiber-water-calculator",
+    "glp1-injection-calendar",
+}
+
 # Pages whose first table lists the compared apps; that order becomes ItemList.
 ITEM_LIST = {"best-glp1-tracker-apps"}
 
@@ -225,6 +236,25 @@ def _application(lang: str, description: str) -> dict:
     }
 
 
+def _web_application(url: str, lang: str, name: str, description: str) -> dict:
+    # Only what the page itself shows: it runs in any browser, needs
+    # JavaScript, costs nothing and sends nothing anywhere.
+    return {
+        "@type": "WebApplication",
+        "@id": f"{url}#tool",
+        "name": name,
+        "url": url,
+        "description": description,
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": True,
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "publisher": {"@id": ORG_ID},
+        "inLanguage": LOCALE[lang],
+    }
+
+
 def _breadcrumb(url: str, lang: str, trail: list[tuple[str, str]]) -> dict:
     return {
         "@type": "BreadcrumbList",
@@ -283,6 +313,7 @@ def build_graph(
     is_article_index = en_slug == "articles"
     is_landing = en_slug in LANDING
     is_compare = en_slug in COMPARE
+    is_tool = en_slug in TOOLS
 
     home_url = f"{SITE}/{lang}"
     name = heading(page) or title
@@ -326,8 +357,20 @@ def build_graph(
             }
             for q, a in faqs
         ]
+    elif is_tool:
+        node["mainEntity"] = {"@id": f"{url}#tool"}
     elif is_home or is_landing:
         node["mainEntity"] = {"@id": APP_ID}
+    if is_tool:
+        if faqs:
+            node["hasPart"] = {"@id": f"{url}#tool"}
+        node["mentions"] = {"@id": APP_ID}
+        facts = source_facts(source_html)
+        node["author"] = {"@id": AUTHOR_ID}
+        node["publisher"] = {"@id": ORG_ID}
+        for key in ("datePublished", "dateModified", "lastReviewed", "citation"):
+            if key in facts:
+                node[key] = facts[key]
 
     if is_compare:
         facts = source_facts(source_html)
@@ -362,10 +405,12 @@ def build_graph(
             node["citation"] = facts["citation"]
 
     graph: list[dict] = [_organization(), _website(lang)]
-    if is_article or is_compare:
+    if is_article or is_compare or is_tool:
         graph.append(_author(lang))
-    if is_home or is_landing:
+    if is_home or is_landing or is_tool:
         graph.append(_application(lang, home_description))
+    if is_tool:
+        graph.append(_web_application(url, lang, name or title, description))
     graph.append(node)
     if is_compare and en_slug in ITEM_LIST:
         apps = visible_app_list(page)

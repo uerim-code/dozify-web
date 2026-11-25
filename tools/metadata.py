@@ -59,6 +59,12 @@ INTENT: dict[str, dict[str, tuple[str, str]]] = {
                                      "tr": ("uygulama arayışı", "glp1 kalori takibi")},
     "glp1-pill-tracker":            {"en": ("app search", "wegovy pill tracker"),
                                      "tr": ("uygulama arayışı", "wegovy hap takibi")},
+    "glp1-protein-calculator":      {"en": ("calculator", "glp-1 protein calculator"),
+                                     "tr": ("hesaplayıcı", "glp1 protein hesaplama")},
+    "glp1-fiber-water-calculator":  {"en": ("calculator", "how much fiber and water on glp-1"),
+                                     "tr": ("hesaplayıcı", "glp1 lif ve su ihtiyacı")},
+    "glp1-injection-calendar":      {"en": ("tool", "glp-1 injection calendar"),
+                                     "tr": ("araç", "haftalık iğne takvimi")},
     "glp1-medication-level":        {"en": ("information", "glp-1 medication level chart"),
                                      "tr": ("bilgi", "ilaç seviyesi eğrisi")},
     "why":                          {"en": ("evaluation", "why dozify"),
@@ -410,6 +416,24 @@ META: dict[str, dict[str, tuple[str, str]]] = {
     "zepbound-tracker-app": {
         "en": ("Zepbound Tracker App: Weekly Dose, Sites, Vials",
                "Track Zepbound on iPhone: days to your next weekly dose, a reminder on the day, site rotation, vial and KwikPen counts, weight and side effects."),
+    },
+    "glp1-protein-calculator": {
+        "en": ("GLP-1 Protein Calculator: Grams a Day From Body Weight",
+               "Work out a daily protein range on semaglutide or tirzepatide from your weight: 1.2–1.6 g/kg from the 2025 GLP-1 nutrition advisory, formula and sources shown."),
+        "tr": ("GLP-1 Protein Hesaplama: Kilona Göre Günlük Gram",
+               "Semaglutid ya da tirzepatid kullanırken günlük protein aralığını kilondan hesapla: 2025 GLP-1 beslenme bildirisindeki 1,2–1,6 g/kg, formül ve kaynaklarıyla."),
+    },
+    "glp1-fiber-water-calculator": {
+        "en": ("Fiber and Water Calculator on a GLP-1 — Reference Values",
+               "Daily fiber and water reference values for your age and sex from the US National Academies and EFSA, side by side, and what changes on a GLP-1."),
+        "tr": ("GLP-1 Kullanırken Lif ve Su Hesaplama — Referans Değerler",
+               "Yaşına ve cinsiyetine göre ABD Ulusal Akademileri ve EFSA'nın günlük lif ve su referans değerleri yan yana; GLP-1 kullanırken neyin değiştiği."),
+    },
+    "glp1-injection-calendar": {
+        "en": ("Weekly GLP-1 Injection Calendar — Free .ics Download",
+               "Pick your weekly injection day and get the next eight dates as an .ics file for Apple, Google or Outlook Calendar. Dates only: no dose, made in your browser."),
+        "tr": ("Haftalık GLP-1 İğne Takvimi — Ücretsiz .ics İndir",
+               "Haftalık iğne gününü seç, sonraki sekiz tarihi Apple, Google ya da Outlook takvimi için .ics dosyası olarak al. Yalnızca tarihler: doz yok, tarayıcında oluşur."),
     },
     "glp1-medication-level": {
         "en": ("GLP-1 Medication Level Chart — Estimated From Your Doses",

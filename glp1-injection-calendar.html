@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly GLP-1 Injection Calendar — Dozify</title>
+  <meta property="og:url" content="https://dozify.app/glp1-injection-calendar">
+  <link rel="canonical" href="https://dozify.app/glp1-injection-calendar">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Weekly GLP-1 Injection Calendar",
+  "description": "Next eight weekly injection dates from the day you choose, as a downloadable .ics calendar file.",
+  "datePublished": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "citation": [
+    {
+      "@type": "WebPage",
+      "name": "DailyMed (NIH) — OZEMPIC prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+    },
+    {
+      "@type": "WebPage",
+      "name": "DailyMed (NLM) — Mounjaro (tirzepatide) US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0"
+    },
+    {
+      "@type": "WebPage",
+      "name": "IETF — RFC 5545 iCalendar",
+      "url": "https://www.rfc-editor.org/rfc/rfc5545"
+    }
+  ]
+}
+  </script>
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488"/>
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z"/><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/#features" data-lang="en">Features</a>
+        <a href="/#features" data-lang="tr">Özellikler</a>
+        <a href="/#privacy" data-lang="en">Privacy</a>
+        <a href="/#privacy" data-lang="tr">Gizlilik</a>
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/" data-lang="en">Home</a>
+        <a href="/" data-lang="tr">Ana sayfa</a>
+        <span aria-hidden="true">/</span>
+        <a href="/articles" data-lang="en">Articles</a>
+        <a href="/articles" data-lang="tr">Makaleler</a>
+        <span aria-hidden="true">/</span>
+        <span data-lang="en">Injection calendar</span>
+        <span data-lang="tr">İğne takvimi</span>
+      </div>
+
+      <div class="article-hero">
+        <h1 data-lang="en">Weekly GLP-1 injection calendar: your next eight dates, as a calendar file</h1>
+        <h1 data-lang="tr">Haftalık GLP-1 iğne takvimi: sonraki sekiz tarih, takvim dosyası olarak</h1>
+        <p class="article-meta" data-lang="en">By Ümit Can Erim · Published 25 November 2026 · <a href="/editorial-policy">How these guides are written</a></p>
+        <p class="article-meta" data-lang="tr">Yazan: Ümit Can Erim · Yayın: 25 Kasım 2026 · <a href="/editorial-policy">Bu rehberler nasıl yazılıyor</a></p>
+        <p class="article-lede" data-lang="en">Pick the weekday your prescriber set for your weekly injection and the date to count from. The page lists the next eight dates and gives you an .ics file that Apple Calendar, Google Calendar and Outlook can import. It holds dates only: no dose, no amount, nothing about changing either.</p>
+        <p class="article-lede" data-lang="tr">Hekiminin haftalık iğnen için belirlediği günü ve saymaya başlanacak tarihi seç. Sayfa sonraki sekiz tarihi listeler ve Apple Takvim, Google Takvim ve Outlook'un içe aktarabileceği bir .ics dosyası verir. Dosyada yalnızca tarihler var: doz yok, miktar yok, ikisini değiştirmeye dair hiçbir şey yok.</p>
+      </div>
+
+      <section class="calc" aria-labelledby="dc-heading">
+        <h2 id="dc-heading" data-lang="en">Make the calendar</h2>
+        <h2 id="dc-heading" data-lang="tr">Takvimi oluştur</h2>
+        <p class="calc-noscript" data-lang="en">The calendar needs JavaScript to list the dates and build the file.</p>
+        <p class="calc-noscript" data-lang="tr">Takvimin tarihleri listelemesi ve dosyayı oluşturması için JavaScript gerekir.</p>
+        <form class="calc-form" id="dose-calendar" novalidate>
+          <fieldset class="calc-field">
+            <legend data-lang="en">Injection day</legend>
+            <legend data-lang="tr">İğne günü</legend>
+            <div class="calc-choices">
+              <input type="radio" id="dc-day-1" name="dc-day" value="1" checked>
+              <label for="dc-day-1" data-lang="en">Monday</label>
+              <label for="dc-day-1" data-lang="tr">Pazartesi</label>
+              <input type="radio" id="dc-day-2" name="dc-day" value="2">
+              <label for="dc-day-2" data-lang="en">Tuesday</label>
+              <label for="dc-day-2" data-lang="tr">Salı</label>
+              <input type="radio" id="dc-day-3" name="dc-day" value="3">
+              <label for="dc-day-3" data-lang="en">Wednesday</label>
+              <label for="dc-day-3" data-lang="tr">Çarşamba</label>
+              <input type="radio" id="dc-day-4" name="dc-day" value="4">
+              <label for="dc-day-4" data-lang="en">Thursday</label>
+              <label for="dc-day-4" data-lang="tr">Perşembe</label>
+              <input type="radio" id="dc-day-5" name="dc-day" value="5">
+              <label for="dc-day-5" data-lang="en">Friday</label>
+              <label for="dc-day-5" data-lang="tr">Cuma</label>
+              <input type="radio" id="dc-day-6" name="dc-day" value="6">
+              <label for="dc-day-6" data-lang="en">Saturday</label>
+              <label for="dc-day-6" data-lang="tr">Cumartesi</label>
+              <input type="radio" id="dc-day-0" name="dc-day" value="0">
+              <label for="dc-day-0" data-lang="en">Sunday</label>
+              <label for="dc-day-0" data-lang="tr">Pazar</label>
+            </div>
+          </fieldset>
+          <div class="calc-field">
+            <label for="dc-start" data-lang="en">Count from</label>
+            <label for="dc-start" data-lang="tr">Şu tarihten itibaren say</label>
+            <input id="dc-start" name="dc-start" type="date" required aria-describedby="dc-start-hint dc-error">
+            <p class="calc-hint" id="dc-start-hint" data-lang="en">The first date listed is the chosen weekday on or after this date.</p>
+            <p class="calc-hint" id="dc-start-hint" data-lang="tr">Listelenen ilk tarih, seçtiğin günün bu tarihe denk gelen ya da ondan sonraki ilk tekrarıdır.</p>
+            <p class="calc-hint" id="dc-error" hidden data-lang="en">Choose a date to count from.</p>
+            <p class="calc-hint" id="dc-error" hidden data-lang="tr">Saymaya başlanacak bir tarih seç.</p>
+          </div>
+          <div class="calc-field">
+            <label for="dc-time" data-lang="en">Reminder time (optional)</label>
+            <label for="dc-time" data-lang="tr">Hatırlatma saati (isteğe bağlı)</label>
+            <input id="dc-time" name="dc-time" type="time" aria-describedby="dc-time-hint">
+            <p class="calc-hint" id="dc-time-hint" data-lang="en">With a time, each date becomes a 15-minute event with an alert. Without one, they are all-day events.</p>
+            <p class="calc-hint" id="dc-time-hint" data-lang="tr">Saat girersen her tarih uyarılı 15 dakikalık bir etkinlik olur. Girmezsen tüm gün süren etkinlikler olur.</p>
+          </div>
+          <div class="calc-field">
+            <label for="dc-title" data-lang="en">Event name (optional)</label>
+            <label for="dc-title" data-lang="tr">Etkinlik adı (isteğe bağlı)</label>
+            <input id="dc-title" name="dc-title" type="text" maxlength="60" autocomplete="off" aria-describedby="dc-title-hint">
+            <p class="calc-hint" id="dc-title-hint" data-lang="en">Left empty, the events are called <span id="dc-default-title">Weekly injection</span>. A neutral name keeps the reason private on a shared calendar.</p>
+            <p class="calc-hint" id="dc-title-hint" data-lang="tr">Boş bırakırsan etkinliklerin adı <span id="dc-default-title">Haftalık iğne</span> olur. Ortak bir takvimde nötr bir ad, sebebi gizli tutar.</p>
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <div id="dc-output">
+            <p data-lang="en"><strong>Your next eight dates</strong></p>
+            <p data-lang="tr"><strong>Sonraki sekiz tarihin</strong></p>
+            <ol class="calc-dates" id="dc-list"></ol>
+            <p><button type="button" class="btn btn-primary" id="dc-download" data-lang="en">Download the .ics file</button><button type="button" class="btn btn-primary" id="dc-download" data-lang="tr">.ics dosyasını indir</button></p>
+            <p id="dc-done" hidden data-lang="en">The file is in your downloads. Open it, and your calendar app will offer to add the eight events.</p>
+            <p id="dc-done" hidden data-lang="tr">Dosya indirilenler klasöründe. Açtığında takvim uygulaman sekiz etkinliği eklemeyi teklif eder.</p>
+          </div>
+          <p id="dc-note" hidden data-lang="en">Made on dozify.app from the day you chose. This calendar holds dates only; it does not set or change a dose. Follow the leaflet in your pack and your prescriber.</p>
+          <p id="dc-note" hidden data-lang="tr">dozify.app'te seçtiğin günden oluşturuldu. Bu takvimde yalnızca tarihler var; doz belirlemez ya da değiştirmez. Kutudaki prospektüse ve hekimine uy.</p>
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2 data-lang="en">What the calendar does</h2>
+        <h2 data-lang="tr">Takvim ne yapıyor</h2>
+        <p data-lang="en">It takes the weekday you choose and the date you count from, finds the first matching day, and adds seven days seven more times. The file is built in your browser and saved straight to your device; nothing is sent to Dozify or anyone else. Import it once and the eight events sit in your calendar like any other.</p>
+        <p data-lang="tr">Seçtiğin günü ve saymaya başladığın tarihi alır, ilk uyan günü bulur ve yedi kez daha yedi gün ekler. Dosya tarayıcında oluşturulur ve doğrudan cihazına kaydedilir; Dozify'a ya da başka birine hiçbir şey gönderilmez. Bir kez içe aktardığında sekiz etkinlik takviminde diğerleri gibi durur.</p>
+        <p data-lang="en">Weekly medicines such as semaglutide (Ozempic®, Wegovy®) and tirzepatide (Mounjaro®, Zepbound®) are labelled for use once a week, and the day itself is one you and your prescriber settle. The calendar starts from that decision; it does not make it.</p>
+        <p data-lang="tr">Semaglutid (Ozempic®, Wegovy®) ve tirzepatid (Mounjaro®, Zepbound®) gibi haftalık ilaçların prospektüsü haftada bir kullanımı tarif ediyor; günün kendisi ise senin ve hekiminin kararlaştırdığı bir şey. Takvim bu karardan yola çıkar, o kararı vermez.</p>
+
+        <h2 data-lang="en">What it leaves to the leaflet</h2>
+        <h2 data-lang="tr">Prospektüse bıraktıkları</h2>
+        <p data-lang="en">The labels also say what to do after a missed dose and when the day of the week can be changed, and the wording differs from one medicine to the next. A calendar file cannot know which applies to you, so it does not try. Two guides quote the leaflets side by side: <a href="/articles/missed-glp1-dose">what each leaflet says about a missed dose</a> and <a href="/articles/glp1-reminders-that-work">changing your injection day without losing the reminder</a>. For dose amounts as they appear on each label, see <a href="/articles/glp1-dose-schedule">the GLP-1 dose schedule by label</a>.</p>
+        <p data-lang="tr">Prospektüsler kaçan bir dozdan sonra ne yapılacağını ve haftanın gününün ne zaman değiştirilebileceğini de yazıyor; ifade ilaçtan ilaca değişiyor. Bir takvim dosyası hangisinin senin için geçerli olduğunu bilemez, bu yüzden denemez. İki rehber prospektüsleri yan yana aktarıyor: <a href="/articles/missed-glp1-dose">her prospektüsün kaçan doz için söyledikleri</a> ve <a href="/articles/glp1-reminders-that-work">hatırlatıcıyı kaybetmeden iğne gününü değiştirmek</a>. Her prospektüste geçen haliyle doz miktarları için <a href="/articles/glp1-dose-schedule">prospektüse göre GLP-1 doz takvimi</a> rehberine bak.</p>
+
+        <h2 data-lang="en">When eight weeks is not enough</h2>
+        <h2 data-lang="tr">Sekiz hafta yetmediğinde</h2>
+        <p data-lang="en">A calendar file is fixed the moment it is made. If the day moves, it has to be deleted and made again, and it cannot tell you whether last week's injection actually happened. That is what the <a href="/glp1-shot-tracker">Dozify shot tracker</a> is for: it reminds you on the dose day, records each injection with the site and the time, and keeps the schedule you enter, whether weekly, daily or every few days. Reminders and dose logging are free, with no time limit.</p>
+        <p data-lang="tr">Bir takvim dosyası oluşturulduğu anda sabitlenir. Gün değişirse silinip yeniden oluşturulması gerekir ve geçen haftaki iğnenin gerçekten yapılıp yapılmadığını söyleyemez. <a href="/glp1-shot-tracker">Dozify iğne takibi</a> bunun için var: doz gününde hatırlatır, her enjeksiyonu bölgesi ve saatiyle kaydeder ve girdiğin programı, haftalık, günlük ya da birkaç günde bir olsun, tutar. Hatırlatıcılar ve doz kaydı süre sınırı olmadan ücretsiz.</p>
+      </div>
+
+      <div class="article-cta">
+        <h3 data-lang="en">A reminder that knows whether you took it</h3>
+        <h3 data-lang="tr">Aldığını bilen bir hatırlatıcı</h3>
+        <p data-lang="en">Dozify reminds you on the day, logs the injection and the site, and keeps your weight and side effects on the same timeline. No account; your records stay on your iPhone. It records the plan you and your prescriber decided; it never proposes a dose.</p>
+        <p data-lang="tr">Dozify günü gelince hatırlatır, enjeksiyonu ve bölgeyi kaydeder, kilonu ve yan etkilerini aynı zaman çizelgesinde tutar. Hesap yok; kayıtların iPhone'unda kalır. Senin ve hekiminin kararlaştırdığı planı kaydeder; asla doz önermez.</p>
+        <a href="https://apps.apple.com/app/dozify/id6764325653" class="btn btn-primary" data-lang="en">Download on the App Store</a>
+        <a href="https://apps.apple.com/app/dozify/id6764325653" class="btn btn-primary" data-lang="tr">App Store'dan indir</a>
+      </div>
+
+      <div class="article-faq">
+        <h2 data-lang="en">Questions</h2>
+        <h2 data-lang="tr">Sorular</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 data-lang="en">Does this calendar tell me which dose to take?</h3>
+            <h3 data-lang="tr">Bu takvim hangi dozu almam gerektiğini söylüyor mu?</h3>
+            <p data-lang="en">No. It contains dates only. Your dose and any change to it are set by your prescriber.</p>
+            <p data-lang="tr">Hayır. Yalnızca tarihleri içerir. Dozunu ve dozdaki her değişikliği hekimin belirler.</p>
+          </div>
+          <div class="faq-item">
+            <h3 data-lang="en">I missed an injection. Will the calendar adjust?</h3>
+            <h3 data-lang="tr">Bir iğneyi kaçırdım. Takvim kendini ayarlar mı?</h3>
+            <p data-lang="en">No. A calendar file does not change after it is made. What to do after a missed dose is in the leaflet for your medicine; if it is unclear, ask your pharmacist or prescriber.</p>
+            <p data-lang="tr">Hayır. Bir takvim dosyası oluşturulduktan sonra değişmez. Kaçan bir dozdan sonra ne yapılacağı ilacının prospektüsünde yazar; net değilse eczacına ya da hekimine sor.</p>
+          </div>
+          <div class="faq-item">
+            <h3 data-lang="en">How do I add the file to Google Calendar?</h3>
+            <h3 data-lang="tr">Dosyayı Google Takvim'e nasıl eklerim?</h3>
+            <p data-lang="en">On a computer, open Google Calendar, go to Settings, then Import and export, and choose the downloaded file. On an iPhone, opening the file offers to add the events to Apple Calendar.</p>
+            <p data-lang="tr">Bilgisayarda Google Takvim'i aç, Ayarlar'a, ardından İçe ve dışa aktar'a git ve indirilen dosyayı seç. iPhone'da dosyayı açtığında etkinlikleri Apple Takvim'e eklemeyi teklif eder.</p>
+          </div>
+          <div class="faq-item">
+            <h3 data-lang="en">Does the calendar work for daily tablets?</h3>
+            <h3 data-lang="tr">Takvim günlük tabletler için çalışır mı?</h3>
+            <p data-lang="en">No; it makes weekly dates only. For a daily tablet, a repeating reminder in your phone or the <a href="/glp1-pill-tracker">Dozify pill tracker</a> fits better.</p>
+            <p data-lang="tr">Hayır; yalnızca haftalık tarihler üretir. Günlük bir tablet için telefonundaki tekrarlayan bir hatırlatıcı ya da <a href="/glp1-pill-tracker">Dozify hap takibi</a> daha uygun.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p data-lang="en">Educational information, not medical advice. Dozify is a personal tracking app, not a medical device. This page turns the weekday you choose into calendar dates; it does not recommend a dose, a dose day or a change to either. Always follow the instructions that came with your medication and the advice of your prescriber or pharmacist. Ozempic®, Wegovy®, Mounjaro® and Zepbound® are trademarks of their respective owners; Dozify is not affiliated with these companies.</p>
+        <p data-lang="tr">Eğitim amaçlı bilgidir, tıbbi tavsiye değildir. Dozify kişisel bir takip uygulamasıdır, tıbbi cihaz değildir. Bu sayfa seçtiğin günü takvim tarihlerine dönüştürür; doz, doz günü ya da bunlarda bir değişiklik önermez. Daima ilacınla gelen talimatlara ve hekiminin ya da eczacının önerilerine uy. Ozempic®, Wegovy®, Mounjaro® ve Zepbound® ilgili sahiplerinin ticari markalarıdır; Dozify bu firmalarla bağlantılı değildir.</p>
+      </div>
+
+      <div class="references">
+        <h2>References / Kaynaklar</h2>
+        <ol>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener" target="_blank">DailyMed (NIH). OZEMPIC prescribing information</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener" target="_blank">DailyMed (NLM). Mounjaro (tirzepatide) injection: US prescribing information</a></li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc5545" rel="nofollow noopener" target="_blank">IETF. RFC 5545: Internet Calendaring and Scheduling Core Object Specification (iCalendar)</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488"/>
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z"/><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z"/>
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3 data-lang="en">Legal</h3>
+          <h3 data-lang="tr">Yasal</h3>
+          <a href="/privacy" data-lang="en">Privacy Policy</a>
+          <a href="/privacy" data-lang="tr">Gizlilik Politikası</a>
+          <a href="/kvkk">KVKK</a>
+          <a href="/terms" data-lang="en">Terms</a>
+          <a href="/terms" data-lang="tr">Kullanım Koşulları</a>
+          <a href="/editorial-policy" data-lang="en">Editorial policy</a>
+          <a href="/editorial-policy" data-lang="tr">Yayın ilkeleri</a>
+        </div>
+        <div class="footer-col">
+          <h3 data-lang="en">Tracking</h3>
+          <h3 data-lang="tr">Takip</h3>
+          <a href="/glp1-shot-tracker" data-lang="en">GLP-1 shot tracker</a>
+          <a href="/glp1-shot-tracker" data-lang="tr">GLP-1 iğne takibi</a>
+          <a href="/mounjaro-tracker-app" data-lang="en">Mounjaro tracker app</a>
+          <a href="/mounjaro-tracker-app" data-lang="tr">Mounjaro takip uygulaması</a>
+          <a href="/ozempic-tracker-app" data-lang="en">Ozempic tracker app</a>
+          <a href="/ozempic-tracker-app" data-lang="tr">Ozempic takip uygulaması</a>
+          <a href="/injection-site-tracker" data-lang="en">Injection site tracker</a>
+          <a href="/injection-site-tracker" data-lang="tr">Enjeksiyon bölgesi takibi</a>
+          <a href="/glp1-weight-tracker" data-lang="en">GLP-1 weight tracker</a>
+          <a href="/glp1-weight-tracker" data-lang="tr">GLP-1 kilo takibi</a>
+          <a href="/glp1-side-effect-journal" data-lang="en">Side-effect journal</a>
+          <a href="/glp1-side-effect-journal" data-lang="tr">Yan etki günlüğü</a>
+          <a href="/glp1-vial-tracker" data-lang="en">Vial tracker</a>
+          <a href="/glp1-vial-tracker" data-lang="tr">Flakon takibi</a>
+          <a href="/private-glp1-tracker" data-lang="en">Private GLP-1 tracker</a>
+          <a href="/private-glp1-tracker" data-lang="tr">Gizli GLP-1 takibi</a>
+          <a href="/glp1-appointment-report" data-lang="en">Doctor report</a>
+          <a href="/glp1-appointment-report" data-lang="tr">Doktor raporu</a>
+          <a href="/switch-glp1-tracker-app" data-lang="en">Switch from another app</a>
+          <a href="/switch-glp1-tracker-app" data-lang="tr">Başka uygulamadan geçiş</a>
+          <a href="/best-glp1-tracker-apps" data-lang="en">Compare GLP-1 tracker apps</a>
+          <a href="/best-glp1-tracker-apps" data-lang="tr">GLP-1 takip uygulamalarını karşılaştır</a>
+        </div>
+        <div class="footer-col">
+          <h3 data-lang="en">Calculators</h3>
+          <h3 data-lang="tr">Hesaplayıcılar</h3>
+          <a href="/glp1-protein-calculator" data-lang="en">Protein calculator</a>
+          <a href="/glp1-protein-calculator" data-lang="tr">Protein hesaplama</a>
+          <a href="/glp1-fiber-water-calculator" data-lang="en">Fiber and water calculator</a>
+          <a href="/glp1-fiber-water-calculator" data-lang="tr">Lif ve su hesaplama</a>
+          <a href="/glp1-injection-calendar" data-lang="en">Injection calendar (.ics)</a>
+          <a href="/glp1-injection-calendar" data-lang="tr">İğne takvimi (.ics)</a>
+        </div>
+        <div class="footer-col">
+          <h3 data-lang="en">Help</h3>
+          <h3 data-lang="tr">Yardım</h3>
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  </footer>
+</body>
+</html>

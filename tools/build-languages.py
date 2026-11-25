@@ -77,6 +77,11 @@ PAGES: dict[str, tuple[str, str]] = {
     "ai-calorie-tracker.html":        ("ai-calorie-tracker", "fotograftan-kalori-takibi"),
     "glp1-pill-tracker.html":         ("glp1-pill-tracker", "glp1-hap-takibi"),
     "glp1-medication-level.html":     ("glp1-medication-level", "ilac-seviyesi-egrisi"),
+    # Calculators: the arithmetic runs in the browser (assets/calculators.js);
+    # every sentence is in the markup so the i18n pipeline translates it.
+    "glp1-protein-calculator.html":   ("glp1-protein-calculator", "glp1-protein-hesaplama"),
+    "glp1-fiber-water-calculator.html": ("glp1-fiber-water-calculator", "glp1-lif-su-hesaplama"),
+    "glp1-injection-calendar.html":   ("glp1-injection-calendar", "haftalik-igne-takvimi"),
     "why.html":                       ("why", "neden-dozify"),
     "editorial-policy.html":          ("editorial-policy", "yayin-ilkeleri"),
     "support.html":                   ("support", "destek"),

@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLP-1 식이섬유·수분 계산기: 하루 기준값</title>
+  <meta property="og:url" content="https://dozify.app/ko/glp1-fiber-water-calculator">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/calculators.js" defer></script>
+  <meta name="description" content="나이와 성별에 맞는 하루 식이섬유·수분 기준값을 미국 National Academies와 EFSA 기준으로 나란히 보여 주고, GLP-1 사용 중 달라지는 점도 설명해요.">
+  <meta property="og:title" content="GLP-1 식이섬유·수분 계산기: 하루 기준값">
+  <meta property="og:description" content="나이와 성별에 맞는 하루 식이섬유·수분 기준값을 미국 National Academies와 EFSA 기준으로 나란히 보여 주고, GLP-1 사용 중 달라지는 점도 설명해요.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — iPhone용 개인 GLP-1 주사·체중 기록 앱">
+  <meta name="twitter:title" content="GLP-1 식이섬유·수분 계산기: 하루 기준값">
+  <meta name="twitter:description" content="나이와 성별에 맞는 하루 식이섬유·수분 기준값을 미국 National Academies와 EFSA 기준으로 나란히 보여 주고, GLP-1 사용 중 달라지는 점도 설명해요.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — iPhone용 개인 GLP-1 주사·체중 기록 앱">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="ko_KR">
+
+  <link rel="canonical" href="https://dozify.app/ko/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/glp1-lif-su-hesaplama">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-fiber-water-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-fiber-water-calculator">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/ko",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ko"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/ko/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/ko",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "위고비·마운자로 등 GLP-1 주사와 매일 먹는 알약을 기록하고, 주사 부위 순환, 체중·부작용·푸드 노이즈까지 관리하세요. 식사 사진으로 AI 칼로리·단백질 계산도 돼요.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "ko"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://dozify.app/ko/glp1-fiber-water-calculator#tool",
+        "name": "GLP-1 사용 중 식이섬유와 수분: 나이와 성별에 따른 하루 기준값",
+        "url": "https://dozify.app/ko/glp1-fiber-water-calculator",
+        "description": "나이와 성별에 맞는 하루 식이섬유·수분 기준값을 미국 National Academies와 EFSA 기준으로 나란히 보여 주고, GLP-1 사용 중 달라지는 점도 설명해요.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "ko"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/ko/glp1-fiber-water-calculator#webpage",
+        "url": "https://dozify.app/ko/glp1-fiber-water-calculator",
+        "name": "GLP-1 식이섬유·수분 계산기: 하루 기준값",
+        "description": "나이와 성별에 맞는 하루 식이섬유·수분 기준값을 미국 National Academies와 EFSA 기준으로 나란히 보여 주고, GLP-1 사용 중 달라지는 점도 설명해요.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "ko",
+        "breadcrumb": {
+          "@id": "https://dozify.app/ko/glp1-fiber-water-calculator#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "GLP-1 허가사항에 물을 얼마나 마셔야 하는지 나와 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 탈수 가능성을 줄이기 위해 수분을 섭취하고, 사라지지 않는 메스꺼움, 구토, 설사를 알리라고 되어 있어요. 이 페이지의 리터 수치는 허가사항이 아니라 일반 영양 기준에서 나온 거예요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "미국과 유럽의 수분 수치가 다른 이유는 뭔가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "서로 다른 인구 집단의 섭취 데이터에서 도출되었고, 서로 다른 기관이 발표했기 때문이에요. 둘 다 음료와 음식을 합친 총 수분이며, 둘 다 특정 개인의 필요량이 아니라 건강한 성인의 평균이에요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "식이섬유 보충제를 먹어야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "그건 의사나 약사에게 물어볼 질문이에요. 권고문은 음식에서 얻는 식이섬유부터 시작하며, 식이섬유 캡슐이나 가루는 설사 관리와 관련해서만 언급해요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "입력한 내용이 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 조회는 브라우저 안에서 이루어지며 아무것도 전송되거나 저장되지 않아요."
+            }
+          }
+        ],
+        "hasPart": {
+          "@id": "https://dozify.app/ko/glp1-fiber-water-calculator#tool"
+        },
+        "mentions": {
+          "@id": "https://dozify.app/#app"
+        },
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-25",
+        "lastReviewed": "2026-11-25",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10490"
+          },
+          {
+            "@type": "WebPage",
+            "name": "National Academies — Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)",
+            "url": "https://nap.nationalacademies.org/catalog/10925"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for water (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1459"
+          },
+          {
+            "@type": "WebPage",
+            "name": "EFSA — Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)",
+            "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1462"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Fiber",
+            "url": "https://medlineplus.gov/ency/article/002470.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "MedlinePlus (NLM) — Water in diet",
+            "url": "https://medlineplus.gov/ency/article/002471.htm"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — How to get more fibre into your diet",
+            "url": "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NHS — Water, drinks and hydration",
+            "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars 2025",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — OZEMPIC prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/ko/glp1-fiber-water-calculator#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://dozify.app/ko"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "아티클",
+            "item": "https://dozify.app/ko/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "식이섬유·수분 계산기",
+            "item": "https://dozify.app/ko/glp1-fiber-water-calculator"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/ko" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/ko#features">기능</a>
+        
+        <a href="/ko#privacy">개인정보</a>
+        
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/ko">홈</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/ko/articles">아티클</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>식이섬유·수분 계산기</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>GLP-1 사용 중 식이섬유와 수분: 나이와 성별에 따른 하루 기준값</h1>
+        
+        <p class="article-meta">글: Ümit Can Erim · 게시 2026년 11월 25일 · 출처 확인 2026년 11월 25일 · <a href="/ko/editorial-policy">가이드 작성 방식</a></p>
+        
+        <p class="article-lede">GLP-1 허가사항에는 식이섬유나 수분의 하루 수치가 나와 있지 않아요. 대신 미국 국립학술원(National Academies)과 유럽식품안전청(EFSA)이 발표한, 건강한 성인을 위한 일반 기준값이 있어요. 이 페이지는 내 연령대와 성별에 해당하는 값을 찾아 나란히 보여 주고, 어디부터는 적용되지 않는지도 분명히 말해요.</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>먼저 읽어 주세요.</strong> 이 값들은 건강한 성인 집단을 위한 기준값이며 나를 위해 정해진 양이 아니에요. 심장이나 신장 질환이 있거나 수분을 제한하라는 말을 들었다면, 막연한 "물을 더 마시세요"는 잘못된 지시일 수 있어요: 의사의 지시를 따르세요. 임신 중이거나 모유 수유 중이라면 값이 다르며, 이 페이지에는 나오지 않아요.</p>
+        
+      </div>
+
+      <section class="calc" aria-labelledby="fw-heading">
+        <h2 id="fw-heading">기준값 찾아보기</h2>
+        
+        <p class="calc-noscript">계산기를 사용하려면 JavaScript가 필요해요. 값 표는 그 아래 섹션에 있어요.</p>
+        
+        <form class="calc-form" id="fiber-water-calc" novalidate>
+          <fieldset class="calc-field">
+            <legend>기준값은 성별에 따라 발표돼요</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-sex-f" name="fw-sex" value="female" checked>
+              <label for="fw-sex-f">여성</label>
+              
+              <input type="radio" id="fw-sex-m" name="fw-sex" value="male">
+              <label for="fw-sex-m">남성</label>
+              
+            </div>
+          </fieldset>
+          <fieldset class="calc-field">
+            <legend>나이</legend>
+            
+            <div class="calc-choices">
+              <input type="radio" id="fw-age-young" name="fw-age" value="young" checked>
+              <label for="fw-age-young">19~50세</label>
+              
+              <input type="radio" id="fw-age-older" name="fw-age" value="older">
+              <label for="fw-age-older">51세 이상</label>
+              
+            </div>
+          </fieldset>
+          <div class="calc-field">
+            <label for="fw-kcal">하루 섭취 칼로리(선택)</label>
+            
+            <input id="fw-kcal" name="fw-kcal" type="number" inputmode="numeric" min="800" max="5000" step="10" aria-describedby="fw-kcal-hint fw-error">
+            <p class="calc-hint" id="fw-kcal-hint">대략 얼마나 먹는지 안다면, 미국 기준이 만들어진 방식대로 칼로리당 식이섬유 값도 알려 드려요.</p>
+            
+            <p class="calc-hint" id="fw-error" hidden>800~5,000 사이의 숫자를 입력하거나 비워 두세요.</p>
+            
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-big">식이섬유: 하루 <output id="fw-fiber">25</output> g</p>
+          
+          <p>내 그룹에 대한 미국의 충분섭취량(Adequate Intake)이에요. 비교하자면 EFSA는 성인에게 하루 25 g이면 충분하다고 보고, 영국 지침은 30 g을 제시해요.</p>
+          
+          <p id="fw-kcal-line" hidden>칼로리 기준: 1,000 kcal당 14 g × <output id="fw-kcal-out">1,800</output> kcal = 하루 <output id="fw-fiber-kcal">25</output> g.</p>
+          
+          <p class="calc-big">수분: 음료와 음식을 합쳐 하루 <output id="fw-water">2.7</output>리터</p>
+          
+          <p>총 수분에 대한 미국의 충분섭취량이에요. 그중 음료로 보통 약 <output id="fw-drinks">2.2</output>리터, 250 ml 컵으로 대략 <output id="fw-glasses">9</output>잔을 채우고, 나머지는 음식에서 와요. EFSA의 총 수분 기준값은 하루 <output id="fw-efsa">2.0</output>리터예요.</p>
+          
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>기준값의 근거</h2>
+        
+        <p>미국 수치는 National Academies의 식이섭취기준(Dietary Reference Intakes)에 나온 충분섭취량이에요. 식이섬유는 1,000 kcal당 14 g으로 정해져 있으며, 이를 계산하면 19~50세 남성은 하루 38 g, 여성은 25 g, 51세부터는 30 g과 21 g이에요. 총 수분은 남성 하루 3.7리터, 여성 2.7리터이고, 그중 음료는 각각 약 3.0리터와 2.2리터예요. 미국 국립의학도서관의 MedlinePlus도 같은 2.7~3.7리터 범위를 제시하며, 음식에서 오는 수분도 포함된다고 짚어요.</p>
+        
+        <p>유럽에서는 EFSA가 총 수분을 남성 하루 2.5리터, 여성 2.0리터로 정하고, 성인에게 하루 25 g의 식이섬유면 충분하다고 봐요. 영국 NHS는 식이섬유 하루 30 g, 수분은 컵이나 잔으로 6~8잔을 제시해요.</p>
+        
+        <p>이 값들은 건강한 사람의 평균이에요. 이 기관들은 모두 개인의 필요량이 체격, 활동량, 기후, 건강 상태에 따라 다르다고 말해요. 그래서 계산기는 하나를 골라 주는 대신 값들을 나란히 보여 줘요.</p>
+        
+
+        <h2>GLP-1 사용 중에는 무엇이 다를까</h2>
+        
+        <p>GLP-1 치료 중 영양에 관한 2025년 공동 권고문은 충분한 수분과 음식에서 얻는 식이섬유를 권장해야 한다고 말해요. 또한 단백질, 지방, 식이섬유가 많은 음식은 위 배출을 더 늦추고 변비를 악화시킬 수 있어 한동안 줄여야 할 수도 있으며, 치료 첫 며칠 동안 기름진 음식이나 식이섬유가 많은 음식을 피하면 메스꺼움에 도움이 될 수 있다고 적고 있어요. MedlinePlus는 식이섬유를 몇 주에 걸쳐 서서히 늘리라고 권해요. 즉 기준값은 장기적인 수치이지, 시작하는 날 곧바로 맞춰야 하는 숫자가 아니에요.</p>
+        
+        <p>수분에 대해서는 처방 정보에 숫자 대신 경고가 실려 있어요: 구토와 설사는 탈수를 일으킬 수 있고 탈수는 신장 문제로 이어질 수 있으므로, 증상이 계속되면 의료진에게 알려야 한다는 내용이에요. <a href="/ko/articles/hydration-on-a-glp1">GLP-1 사용 중 수분</a> 가이드에서 그 경고와 살펴봐야 할 탈수 징후를 인용해요.</p>
+        
+        <p>사람들이 찾아보는 세 번째 숫자는 단백질이에요. <a href="/ko/glp1-protein-calculator">단백질 계산기</a>가 공식을 보여 주며 체중으로 계산해 줘요.</p>
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>마신 잔 수를 투여 기록 옆에서 세어 보세요</h3>
+        
+        <p>Dozify는 수분을 잔 단위로, 부작용을 GLP-1 투여와 같은 타임라인에 기록해요. 그래서 낯선 사람의 숫자가 아니라 평소의 나와 한 주를 비교할 수 있어요. 수분 기록은 무료예요.</p>
+        
+        <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-fiber-water-calculator-ko&mt=8" class="btn btn-primary">App Store에서 다운로드</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>질문</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>GLP-1 허가사항에 물을 얼마나 마셔야 하는지 나와 있나요?</h3>
+            
+            <p>아니요. 탈수 가능성을 줄이기 위해 수분을 섭취하고, 사라지지 않는 메스꺼움, 구토, 설사를 알리라고 되어 있어요. 이 페이지의 리터 수치는 허가사항이 아니라 일반 영양 기준에서 나온 거예요.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>미국과 유럽의 수분 수치가 다른 이유는 뭔가요?</h3>
+            
+            <p>서로 다른 인구 집단의 섭취 데이터에서 도출되었고, 서로 다른 기관이 발표했기 때문이에요. 둘 다 음료와 음식을 합친 총 수분이며, 둘 다 특정 개인의 필요량이 아니라 건강한 성인의 평균이에요.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>식이섬유 보충제를 먹어야 하나요?</h3>
+            
+            <p>그건 의사나 약사에게 물어볼 질문이에요. 권고문은 음식에서 얻는 식이섬유부터 시작하며, 식이섬유 캡슐이나 가루는 설사 관리와 관련해서만 언급해요.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>입력한 내용이 저장되나요?</h3>
+            
+            <p>아니요. 조회는 브라우저 안에서 이루어지며 아무것도 전송되거나 저장되지 않아요.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>교육용 정보이며 의학적 조언이 아니에요. Dozify는 개인 기록 앱이며 의료기기가 아니에요. 이 페이지는 발표된 인구 집단 기준값을 보여 줄 뿐이며, 수분이나 식이섬유 섭취량을 정하거나, 탈수나 변비를 진단하거나, 누군가의 신장 기능을 평가하지 않아요. 항상 약과 함께 제공된 지침과 처방의, 약사 또는 영양사의 조언을 따르세요. 증상이 심하다면 진료를 받으세요.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>참고 문헌</h2>
+        <ol>
+          <li><a href="https://nap.nationalacademies.org/catalog/10490" rel="nofollow noopener" target="_blank">National Academies. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (2005)</a></li>
+          <li><a href="https://nap.nationalacademies.org/catalog/10925" rel="nofollow noopener" target="_blank">National Academies. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate (2005)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1459" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for water (2010)</a></li>
+          <li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1462" rel="nofollow noopener" target="_blank">EFSA. Scientific Opinion on Dietary Reference Values for carbohydrates and dietary fibre (2010)</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002470.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Fiber</a></li>
+          <li><a href="https://medlineplus.gov/ency/article/002471.htm" rel="nofollow noopener" target="_blank">MedlinePlus (NLM). Water in diet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/" rel="nofollow noopener" target="_blank">NHS. How to get more fibre into your diet</a></li>
+          <li><a href="https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/" rel="nofollow noopener" target="_blank">NHS. Water, drinks and hydration</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12264624/" rel="nofollow noopener" target="_blank">Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. Obesity Pillars. 2025;15:100181</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79" rel="nofollow noopener" target="_blank">DailyMed (NIH). OZEMPIC prescribing information</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/ko" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>법적 고지</h3>
+          
+          <a href="/ko/privacy">개인정보 처리방침</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/ko/terms">이용약관</a>
+          
+          <a href="/ko/editorial-policy">편집 정책</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>기록</h3>
+          
+          <a href="/ko/glp1-shot-tracker">GLP-1 주사 기록</a>
+          
+          <a href="/ko/mounjaro-tracker-app">마운자로 기록 앱</a>
+          
+          <a href="/ko/ozempic-tracker-app">오젬픽 기록 앱</a>
+          
+          <a href="/ko/injection-site-tracker">주사 부위 기록</a>
+          
+          <a href="/ko/glp1-weight-tracker">GLP-1 체중 기록</a>
+          
+          <a href="/ko/glp1-side-effect-journal">부작용 일지</a>
+          
+          <a href="/ko/glp1-vial-tracker">바이알 기록</a>
+          
+          <a href="/ko/private-glp1-tracker">개인 GLP-1 기록 앱</a>
+          
+          <a href="/ko/glp1-appointment-report">진료용 리포트</a>
+          
+          <a href="/ko/switch-glp1-tracker-app">다른 앱에서 옮겨 오기</a>
+          
+          <a href="/ko/best-glp1-tracker-apps">GLP-1 기록 앱 비교</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>계산기</h3>
+          
+          <a href="/ko/glp1-protein-calculator">단백질 계산기</a>
+          
+          <a href="/ko/glp1-fiber-water-calculator">식이섬유·수분 계산기</a>
+          
+          <a href="/ko/glp1-injection-calendar">주사 캘린더(.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>도움말</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-fiber-water-calculator" hreflang="en" lang="en">English</a><a href="/tr/glp1-lif-su-hesaplama" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-fiber-water-calculator" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-fiber-water-calculator" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-fiber-water-calculator" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-fiber-water-calculator" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-fiber-water-calculator" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-fiber-water-calculator" hreflang="es" lang="es">Español</a><a href="/fi/glp1-fiber-water-calculator" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-fiber-water-calculator" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-fiber-water-calculator" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-fiber-water-calculator" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-fiber-water-calculator" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-fiber-water-calculator" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/nb/glp1-fiber-water-calculator" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-fiber-water-calculator" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-fiber-water-calculator" hreflang="pl" lang="pl">Polski</a><a href="/pt/glp1-fiber-water-calculator" hreflang="pt" lang="pt">Português</a><a href="/ru/glp1-fiber-water-calculator" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-fiber-water-calculator" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-fiber-water-calculator" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-fiber-water-calculator" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>
