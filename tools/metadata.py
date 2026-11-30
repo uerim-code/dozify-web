@@ -137,8 +137,8 @@ META: dict[str, dict[str, tuple[str, str]]] = {
                "Haftalık ilaç, haftalık hatırlatma ister. Dozify sıradaki dozu ilk ekranda gösterir, her iğneyi kaydeder ve geriye dönüp bakabileceğin bir geçmiş tutar."),
     },
     "injection-site-tracker": {
-        "en": ("Injection Site Tracker — Rotate Without Notes",
-               "The body map remembers which site is next, so you do not keep notes. Log where each GLP-1 injection went and see the rotation at a glance."),
+        "en": ("GLP-1 Injection Site Tracker & Rotation Map",
+               "Log where each Ozempic, Mounjaro, Zepbound or Wegovy shot went. The body map shows which site is next, so you rotate without keeping notes."),
         "tr": ("Enjeksiyon Bölgesi Takibi — Not Tutmadan Rotasyon",
                "Sıradaki bölgeyi vücut haritası hatırlar, sen not tutmazsın. Her GLP-1 enjeksiyonunun nereye yapıldığını kaydet, rotasyonu tek bakışta gör."),
     },
