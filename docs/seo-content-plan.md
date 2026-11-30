@@ -299,3 +299,14 @@ koşulu karşılıyor: 4 doz, sayaç yokluğu, 30 gün sınırı ve kalan ilaç 
 ve kaynaklandırılabilir. Tetikleyen şey YouTube'daki B05 videosuna gelen soru oldu
 ("kalemde kalanı nasıl sayacağım"). Şimdilik yalnız EN + TR; 20 dildeki makale
 listelerinde kart çevrildi, kart İngilizce sayfaya gidiyor.
+
+**Haber kaynaklı iki yazı (30 Kas 2026):** `/en/articles/glp1-vision-warning` ·
+`/tr/makaleler/glp1-gorme-uyarisi` ve `/en/articles/glp1-smell-and-taste` ·
+`/tr/makaleler/glp1-koku-ve-tat`. Görme yazısı FDA'nın 9 Kasım 2026 İlaç Güvenliği
+Bildirimi'ne (NAION, bütün GLP-1'ler) dayanıyor; DailyMed'de Mounjaro ve Zepbound
+prospektüslerinde yeni 5.9 bölümü 30 Kasım'da vardı, Wegovy'de henüz yoktu. Koku/tat
+yazısında parfüm akımı yalnızca "haber anlatısı" olarak, kaynağında "haber" etiketiyle
+geçiyor; ölçülmüş bulgular (Zontag 2026, Khan & Doty 2025, prospektüslerdeki disgözi)
+ayrı tutuldu. Zontag tam metni ambargolu: risk oranları PubMed özetinden, yüzdeler
+Healio'dan. KwikPen gibi yalnız EN + TR; 20 dilde makale listesindeki kart çevrildi,
+kart İngilizce sayfaya gidiyor.

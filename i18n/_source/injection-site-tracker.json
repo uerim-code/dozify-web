@@ -1,8 +1,8 @@
 {
  "url": "https://dozify.app/en/injection-site-tracker",
  "meta": {
-  "title": "Injection Site Tracker — Rotate Without Notes",
-  "description": "The body map remembers which site is next, so you do not keep notes. Log where each GLP-1 injection went and see the rotation at a glance."
+  "title": "GLP-1 Injection Site Tracker & Rotation Map",
+  "description": "Log where each Ozempic, Mounjaro, Zepbound or Wegovy shot went. The body map shows which site is next, so you rotate without keeping notes."
  },
  "strings": [
   "Site rotation",
