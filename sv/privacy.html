@@ -48,7 +48,7 @@
 
   <main class="wrap">
       <h1>Integritetspolicy</h1>
-      <p class="meta">Senast uppdaterad: 5 november 2026 · Gäller från 2 november 2026</p>
+      <p class="meta">Senast uppdaterad: 30 november 2026 · Gäller från 2 november 2026</p>
       <h2>1. Inledning</h2>
       <p>Dozify («vi») är en app för att hålla koll på läkemedel, gjord för GLP-1-behandlingar med läkemedel som Ozempic, Mounjaro, Wegovy, Saxenda och liknande. Den här policyn förklarar hur vi hanterar information när du använder mobilappen Dozify («Appen»).</p>
       <p>Dozify fungerar i första hand offline. Hälsodata som du skriver in samlas inte in, överförs inte och lagras inte på våra servrar, och vi kan inte se dem; de stannar på din enhet. Det enda undantaget är ett måltidsfoto som du själv skickar för den valfria AI-analysen (avsnitt 5). Appen använder också några tjänster från tredje part för anonym användningsstatistik, mätning av installationer från annonser och prenumerationer; avsnitt 5 anger exakt vad var och en får.</p>
@@ -83,6 +83,7 @@
       <p>Appen ber inte om åtkomst till mikrofon, kontakter eller plats. Kamera, bildbibliotek och Apple Hälsa är valfria och efterfrågas först när du använder motsvarande funktion.</p>
       <h2>5. Tredjepartstjänster</h2>
       <p>Appen använder Firebase Analytics (Google Analytics for Firebase) för att samla in anonym användningsstatistik, som besökta skärmar, handlingar i appen (till exempel vilka funktioner som används) och prenumerationskonverteringar. Uppgifterna kopplas till en anonym identifierare för appinstansen, inte till ditt namn, din e-postadress eller några andra uppgifter som identifierar dig. Dina hälsouppgifter (injektionshistorik, vikt, blodsocker, biverkningar, dagbokposter) skickas aldrig till Firebase.</p>
+      <p><strong>Firebase Crashlytics</strong>: Om appen kraschar skickar Firebase Crashlytics en kraschrapport: felet, appversionen och enhetsmodellen, utan hälsouppgifter. Användningsstatistik och kraschrapporter stängs av tillsammans med ett reglage under Inställningar → Integritet.</p>
       <p>Notiser: påminnelser är lokala notiser som enhetens operativsystem schemalägger. Appen använder ingen push-tjänst och skickar ingen push-token någonstans.</p>
       <p>Appen använder Metas (Facebooks) SDK i ett enda syfte: att mäta om en installation kommer från någon av våra annonser. På iOS frågar Appen först om din tillåtelse via Apples App Tracking Transparency. Säger du nej, eller svarar inte alls, samlas ingen annonsidentifierare (IDFA) in och Meta får bara Apples aggregerade SKAdNetwork-signal, som värnar din integritet. Säger du ja delas enhetens annonsidentifierare med Meta så att installationen kan kopplas till annonsen du såg. Det som skickas begränsas till signaler om installation och appöppning; dina hälsouppgifter (läkemedel, doser, injektioner, vikt, blodsocker, biverkningar, anteckningar) skickas aldrig till Meta. Du kan ändra ditt svar när som helst under Inställningar på iPhone → Integritet och säkerhet → Spårning.</p>
       <p>Appen använder RevenueCat för att hantera prenumerationer. RevenueCat tar emot en anonym användaridentifierare och status för ditt köp; betalningarna hanteras av Apple, och vi ser aldrig dina betaluppgifter.</p>
