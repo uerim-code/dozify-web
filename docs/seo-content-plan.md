@@ -310,3 +310,18 @@ geçiyor; ölçülmüş bulgular (Zontag 2026, Khan & Doty 2025, prospektüslerd
 ayrı tutuldu. Zontag tam metni ambargolu: risk oranları PubMed özetinden, yüzdeler
 Healio'dan. KwikPen gibi yalnız EN + TR; 20 dilde makale listesindeki kart çevrildi,
 kart İngilizce sayfaya gidiyor.
+
+**İki ilaç haberi yazısı (2 Ara 2026):** `/en/articles/saxenda-discontinued` ·
+`/tr/makaleler/saxenda-piyasadan-cekiliyor` ve `/en/articles/rybelsus-now-ozempic-pill` ·
+`/tr/makaleler/rybelsus-ozempic-hap`. Saxenda yazısı Novo Nordisk'in NovoCare ve
+NovoMedLink sayfalarındaki duyuruya dayanıyor (son sevkiyat Ocak 2027 sonu, sebep ticari;
+NovoMedLink sürümü "in the US" diyor). "Saxenda alternative" sorgusu yalnızca liste olarak
+karşılandı: DailyMed'de kilo yönetimi endikasyonu olan ürünler, form/sıklık/yaş, öneri yok.
+Birleşik Krallık için emc'de SmPC'nin hâlâ yayında olduğu, Avustralya için TGA'nın 19 Ara
+2025 silinme kaydı aktarıldı. ASHP kıtlık sayfası 403 verdi, kullanılmadı. Rybelsus yazısında
+etiketin geçiş tablosu yalnızca 7→4 ve 14→9 eşliyor, ilk 30 günde geçişi yasaklıyor; "3 mg =
+1,5 mg" denklemi etikette yok, yazıda da yok. FDA ad değişikliği yazısı 30 Ocak 2026
+(NDA 213051/S-030), Novo duyurusu 4 Şubat. Not: iki yazıda da üretici duyuruları (Novo, Teva)
+kaynak; yayın ilkeleri basın bültenini dışlıyor, ama yalnızca şirketin kendi ürünü hakkındaki
+olgular (tarih, ad, hastaya söylediği) için kullanıldı, tıbbi iddia için değil. Yalnız EN + TR;
+20 dilde makale listesindeki kart çevrildi, kart İngilizce sayfaya gidiyor.

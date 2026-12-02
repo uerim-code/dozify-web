@@ -113,6 +113,8 @@ PAGES: dict[str, tuple[str, str]] = {
     "articles/kwikpen-doses-left.html": ("articles/kwikpen-doses-left", "makaleler/kwikpen-kalan-doz"),
     "articles/glp1-vision-warning.html": ("articles/glp1-vision-warning", "makaleler/glp1-gorme-uyarisi"),
     "articles/glp1-smell-and-taste.html": ("articles/glp1-smell-and-taste", "makaleler/glp1-koku-ve-tat"),
+    "articles/saxenda-discontinued.html": ("articles/saxenda-discontinued", "makaleler/saxenda-piyasadan-cekiliyor"),
+    "articles/rybelsus-now-ozempic-pill.html": ("articles/rybelsus-now-ozempic-pill", "makaleler/rybelsus-ozempic-hap"),
     "mounjaro-tracker-app.html":      ("mounjaro-tracker-app", "mounjaro-takip-uygulamasi"),
     "ozempic-tracker-app.html":       ("ozempic-tracker-app", "ozempic-takip-uygulamasi"),
     # No Turkish page: Zepbound is not sold in Turkey, where tirzepatide is

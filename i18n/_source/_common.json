@@ -1,13 +1,18 @@
 {
  "og_image_alt": "Dozify — a private GLP-1 injection and weight tracker for iPhone",
  "strings": [
+  "<a href=\"/en/articles/glp1-dose-schedule\">GLP-1 dosage chart: the titration steps each label lists</a>",
+  "<a href=\"/en/articles/missed-glp1-dose\">Missed a GLP-1 dose? What each leaflet says</a>",
   "<a href=\"/en/articles/protein-on-glp1\">How much protein on a GLP-1, and how to reach it</a>",
   "<a href=\"/en/articles/side-effect-diary-that-helps\">Keeping a side-effect diary your doctor can actually use</a>",
+  "<a href=\"/en/articles/wegovy-pill\">Wegovy pill: how the daily tablet is taken</a>",
   "<a href=\"/en/best-glp1-tracker-apps\" class=\"link-arrow\">Still choosing? The most-rated GLP-1 trackers compared →</a>",
   "<a href=\"/en/switch-glp1-tracker-app\" class=\"link-arrow\">Switching from a different app? →</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Zepbound (tirzepatide): US prescribing information</a>",
+  "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Foundayo (orforglipron) tablets: US prescribing information</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NIH). OZEMPIC prescribing information</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NIH). WEGOVY prescribing information</a>",
+  "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Wegovy (semaglutide) injection and tablets: US prescribing information</a>",
   "<a href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b\" rel=\"nofollow noopener\" target=\"_blank\">DailyMed (NLM). Wegovy (semaglutide): US prescribing information</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a614047.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Dulaglutide Injection</a>",
   "<a href=\"https://medlineplus.gov/druginfo/meds/a618008.html\" rel=\"nofollow noopener\" target=\"_blank\">MedlinePlus (NIH). Semaglutide Injection</a>",
