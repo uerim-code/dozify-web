@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mounjaro KwikPen: jak spočítat zbývající dávky</title>
+  <meta name="description" content="Mounjaro KwikPen obsahuje 4 týdenní dávky a nemá počítadlo. Jak dávky počítat, kdy pero končí a proč zbytek léku uvnitř není pátá dávka.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dozify.app/cs/articles/kwikpen-doses-left">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta property="og:title" content="Mounjaro KwikPen: jak spočítat zbývající dávky">
+  <meta property="og:description" content="Mounjaro KwikPen obsahuje 4 týdenní dávky a nemá počítadlo. Jak dávky počítat, kdy pero končí a proč zbytek léku uvnitř není pátá dávka.">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — soukromé sledování injekcí GLP-1 a hmotnosti pro iPhone">
+  <meta name="twitter:title" content="Mounjaro KwikPen: jak spočítat zbývající dávky">
+  <meta name="twitter:description" content="Mounjaro KwikPen obsahuje 4 týdenní dávky a nemá počítadlo. Jak dávky počítat, kdy pero končí a proč zbytek léku uvnitř není pátá dávka.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — soukromé sledování injekcí GLP-1 a hmotnosti pro iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="cs_CZ">
+
+  <link rel="canonical" href="https://dozify.app/cs/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/makaleler/kwikpen-kalan-doz">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/articles/kwikpen-doses-left">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/articles/kwikpen-doses-left">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/cs",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "cs"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dozify.app/#author",
+        "name": "Ümit Can Erim",
+        "url": "https://dozify.app/cs/editorial-policy",
+        "description": "Developer of Dozify. Writes these guides from primary sources; not a clinician."
+      },
+      {
+        "@type": [
+          "MedicalWebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/cs/articles/kwikpen-doses-left#webpage",
+        "url": "https://dozify.app/cs/articles/kwikpen-doses-left",
+        "name": "Mounjaro KwikPen: jak spočítat zbývající dávky",
+        "description": "Mounjaro KwikPen obsahuje 4 týdenní dávky a nemá počítadlo. Jak dávky počítat, kdy pero končí a proč zbytek léku uvnitř není pátá dávka.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "cs",
+        "breadcrumb": {
+          "@id": "https://dozify.app/cs/articles/kwikpen-doses-left#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kolik dávek je v peru Mounjaro KwikPen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Čtyři pevné dávky, jedna každý týden. To platí pro každou sílu od 2,5 mg do 15 mg: síla vytištěná na peru je velikost každé dávky, ne množství v celém peru."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Můžu ze zbytku získat dávku navíc?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Podle návodu ne. Zbylý lék si nepíchej a nenatahuj ho do injekční stříkačky, protože by mohlo jít o neúplnou dávku."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Připravuji (priming) pero každý týden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ano. Příprava je jedním z kroků v návodu u každé injekce a objem navíc v peru je určen právě pro ni. Nepočítá se jako jedna z tvých 4 dávek."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ztratil jsem přehled. Co teď?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zeptej se lékárníka nebo lékaře a řekni jim datum první dávky, pokud ho znáš. Nepíchej si znovu pro jistotu: u dávky, o které si myslíš, že byla neúplná, návod říká, že nemáš začínat znovu ani injekci opakovat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Může otevřený KwikPen zpátky do lednice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Americká informace o přípravku uvádí pro používané pero jak lednici, tak pokojovou teplotu do 30 °C (86 °F), a limity 30 dní platí dál. Řiď se pokyny přiloženými k tvému vlastnímu peru, protože znění se mezi zeměmi liší."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Platí to i pro Zepbound KwikPen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Americká informace o přípravku Zepbound® také uvádí KwikPen se čtyřmi týdenními dávkami a stejným pravidlem pro vyhození. Zkontroluj pokyny v krabičce."
+            }
+          }
+        ],
+        "headline": "Jak spočítat zbývající dávky v peru Mounjaro KwikPen",
+        "author": {
+          "@id": "https://dozify.app/#author"
+        },
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "image": "https://dozify.app/og-image.png",
+        "datePublished": "2026-11-04",
+        "dateModified": "2026-11-04",
+        "lastReviewed": "2026-11-04",
+        "citation": [
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — MOUNJARO prescribing information and KwikPen Instructions for Use",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DailyMed (NIH) — ZEPBOUND prescribing information",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+          },
+          {
+            "@type": "WebPage",
+            "name": "emc (UK) — Mounjaro KwikPen Instructions for Use",
+            "url": "https://www.medicines.org.uk/emc/files/usermanual.15483.pdf"
+          },
+          {
+            "@type": "WebPage",
+            "name": "emc (UK) — Mounjaro KwikPen package leaflet",
+            "url": "https://www.medicines.org.uk/emc/product/15481/pil"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Eli Lilly Canada — MOUNJARO KwikPen Instructions for Use",
+            "url": "https://pi.lilly.com/ca/mounjaro-ca-ifu-kp.pdf"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Eli Lilly Canada — FAQ on discarding the KwikPen after 30 days",
+            "url": "https://lilly.com/en-ca/medicines/medicine-faqs/mounjaro-kwikpen/mounjaro-kwikpen-discarded-30-days"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/cs/articles/kwikpen-doses-left#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Domů",
+            "item": "https://dozify.app/cs"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Články",
+            "item": "https://dozify.app/cs/articles"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Zbývající dávky v KwikPenu",
+            "item": "https://dozify.app/cs/articles/kwikpen-doses-left"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/cs" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/cs#features">Funkce</a>
+        
+        <a href="/cs/support">Podpora</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-wrap">
+      <div class="breadcrumb">
+        <a href="/cs">Domů</a>
+        
+        <span aria-hidden="true">/</span>
+        <a href="/cs/articles">Články</a>
+        
+        <span aria-hidden="true">/</span>
+        <span>Zbývající dávky v KwikPenu</span>
+        
+      </div>
+
+      <div class="article-hero">
+        <h1>Jak spočítat zbývající dávky v peru Mounjaro KwikPen</h1>
+        
+        <p class="article-meta">Autor: Ümit Can Erim · Publikováno 4. listopadu 2026 · Aktualizováno 4. listopadu 2026 · Zdroje ověřeny 4. listopadu 2026 · <a href="/cs/editorial-policy">Jak tyto průvodce píšeme</a></p>
+        
+        <p class="article-lede">Mounjaro® KwikPen® obsahuje 4 týdenní dávky a jeho návod nepopisuje žádné počítadlo, které by ukazovalo, kolik jich zbývá. Počítáš je tedy sám: poznamenej si den první dávky a pak odškrtávej každou injekci. Pero je spotřebované po čtvrté dávce nebo 30 dní po prvním použití, podle toho, co nastane dřív, i když v něm ještě vidíš lék.</p>
+        
+      </div>
+
+      <div class="disclaimer">
+        <p><strong>Nejdřív si přečti toto.</strong> Tato stránka uvádí, co říkají zveřejněné pokyny. Nedokáže ti říct, zda konkrétní dávka byla podána ani zda je tvoje pero ještě použitelné. Pokud si nepamatuješ, zda sis vzal dávku na tento týden, zeptej se lékárníka nebo lékaře, než si píchneš znovu.</p>
+        
+      </div>
+
+      <div class="prose">
+        <h2>Co ukončí KwikPen</h2>
+        <p>Pokyny z USA, Spojeného království a Kanady se shodují na prvních dvou limitech níže. Americká informace o přípravku navíc uvádí celkovou dobu při pokojové teplotě jako samostatný limit.</p>
+        <div class="table-scroll" tabindex="0">
+        <table class="dose-table">
+          <thead><tr><th>Limit</th><th>Co říkají pokyny</th></tr></thead>
+          <tbody>
+            <tr><td>4 týdenní dávky</td><td>Pero po čtvrté dávce vyhoď, včetně nepoužitého léku</td></tr>
+            <tr><td>30 dní po prvním použití</td><td>Vyhoď ho, i když v něm zbývá lék</td></tr>
+            <tr><td>Celkem 30 dní při pokojové teplotě</td><td>Americká informace o přípravku: pokojová teplota znamená až 30&nbsp;°C (86&nbsp;°F)</td></tr>
+            <tr><td>Zmrzlé</td><td>Vyhoď ho, ať už pro pero platí cokoli jiného</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        
+        
+        
+
+        <h2>Proč počet nevyčteš z pera</h2>
+        <p>Okénko dávky podle pokynů ukazuje dvě věci: polohu pro přípravu (priming) a symbol plné dávky. Ani jedno není počet zbývajících dávek. Britský návod jde ještě dál a označuje čárky na peru slovy „Nepoužívej tyto značky jako ukazatel dávky“.</p>
+        <p>Nepomůže ani tekutina, kterou vidíš. Americká informace o přípravku uvádí, že každý KwikPen obsahuje navíc objem na přípravu, a kanadský návod uvádí, že lék, který zůstane po čtvrté dávce, je normální a pomáhá peru správně fungovat. Pero, které vypadá jako zčásti plné, už může být spotřebované.</p>
+
+        
+        
+        
+
+        <h2>Jak dávky počítat</h2>
+        <ol>
+          <li><strong>Zapiš si den první dávky.</strong> Přičti k němu 30 dní a zapiš si i toto datum. To je poslední den tohoto pera.</li>
+          <li><strong>Použij kalendář v návodu.</strong> Návody z USA, Spojeného království a Kanady končí kalendářem léčby s místem pro data injekcí.</li>
+          <li><strong>Odškrtni ji hned po injekci.</strong> Značka zapsaná ten den je záznam. Značka zapsaná o týden později je odhad.</li>
+          <li><strong>Po čtvrté značce je pero hotové.</strong> Vyhoď ho tak, jak popisuje lékárník nebo návod, a s dalším perem začni počítat znovu.</li>
+        </ol>
+        <p>Tady je výpočet pro pero poprvé použité 1. března. Tvůj vlastní den je ten, který určil tvůj lékař.</p>
+        <div class="table-scroll" tabindex="0">
+        <table class="dose-table">
+          <thead><tr><th>Dávka</th><th>Datum</th><th>Zbývající dávky potom</th></tr></thead>
+          <tbody>
+            <tr><td>1.</td><td>1. března</td><td>3</td></tr>
+            <tr><td>2.</td><td>8. března</td><td>2</td></tr>
+            <tr><td>3.</td><td>15. března</td><td>1</td></tr>
+            <tr><td>4.</td><td>22. března</td><td>0: pero vyhoď</td></tr>
+            <tr><td>Limit 30 dní</td><td>31. března</td><td>V tomto příkladu nedosažen</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        
+        
+        
+        
+
+        <h2>Když přijde dřív 30 dní</h2>
+        <p>Při nepřerušeném týdenním rozpisu připadne čtvrtá dávka 21 dní po první, takže limit 30 dní nepřekáží. Mezera to mění. Vynech jeden týden a čtvrtá dávka připadne na 28. den po první. Vynech dva a připadla by na 35. den, po limitu, takže pero skončí s dávkou uvnitř.</p>
+        <p>Tady výpočet končí. Zda vzít opožděnou dávku a co dělat s mezerou v léčbě, jsou otázky pro tvého lékaře. <a href="/cs/articles/missed-glp1-dose">Co říkají příbalové informace o vynechané dávce</a> je samostatná stránka. Kanadské FAQ společnosti Lilly je k samotnému limitu přímé: její testy během používání podporují 30 dní a delší používání se nedoporučuje.</p>
+
+        
+        
+        
+
+        <h2>Lék, který zbude na konci</h2>
+        <p>Není to pátá dávka. Americký návod uvádí, že po 4 týdenních dávkách ti pero nedovolí nastavit plnou dávku, a varuje, že „pokus vpíchnout zbylý lék by mohl vést k neúplné dávce“. Uvádí také, že lék se nemá přenášet do injekční stříkačky.</p>
+        <p>Pokud nejde knoflík dávky otočit až k symbolu plné dávky, návod říká, že pero se má vyhodit i s lékem, protože v něm nemusí být dost na plnou dávku. Stane-li se to dřív, než napočítáš do čtyř, řekni to lékárníkovi: chybí ti jedna dávka a on ti poradí, co dál.</p>
+
+        
+        
+        
+
+        <h2>Zkontroluj, že máš KwikPen</h2>
+        <p>Vše výše se týká vícedávkového KwikPenu. Jednodávkové pero Mounjaro obsahuje jednu dávku a po ní se vyhazuje, a americká informace o přípravku mu dává jiný limit: celkem 21 dní při pokojové teplotě. To je údaj pro tirzepatid v našem <a href="/cs/articles/storing-glp1-pens">průvodci uchováváním</a>. Název pomůcky je na tvé krabičce.</p>
+
+        
+        
+      </div>
+
+      <div class="article-cta">
+        <h3>Dozify počítá za tebe</h3>
+        
+        <p>Přidej své pero jako KwikPen a Moje zásoba ukáže zbývající dávky a datum expirace. Každá zapsaná injekce odečte z pera jednu dávku a domovská obrazovka tě upozorní, než ti lék dojde. Je to součást Premium; zápis dávek a připomínky zůstávají zdarma.</p>
+        
+        <a href="/cs#download" class="btn btn-primary">Stáhnout aplikaci</a>
+        
+        <a href="/cs/glp1-vial-tracker" class="link-arrow">Podívej se, jak funguje sledování zásob →</a>
+        
+      </div>
+
+      <div class="article-faq">
+        <h2>Otázky</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Kolik dávek je v peru Mounjaro KwikPen?</h3>
+            
+            <p>Čtyři pevné dávky, jedna každý týden. To platí pro každou sílu od 2,5&nbsp;mg do 15&nbsp;mg: síla vytištěná na peru je velikost každé dávky, ne množství v celém peru.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Můžu ze zbytku získat dávku navíc?</h3>
+            
+            <p>Podle návodu ne. Zbylý lék si nepíchej a nenatahuj ho do injekční stříkačky, protože by mohlo jít o neúplnou dávku.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Připravuji (priming) pero každý týden?</h3>
+            
+            <p>Ano. Příprava je jedním z kroků v návodu u každé injekce a objem navíc v peru je určen právě pro ni. Nepočítá se jako jedna z tvých 4 dávek.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Ztratil jsem přehled. Co teď?</h3>
+            
+            <p>Zeptej se lékárníka nebo lékaře a řekni jim datum první dávky, pokud ho znáš. Nepíchej si znovu pro jistotu: u dávky, o které si myslíš, že byla neúplná, návod říká, že nemáš začínat znovu ani injekci opakovat.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Může otevřený KwikPen zpátky do lednice?</h3>
+            
+            <p>Americká informace o přípravku uvádí pro používané pero jak lednici, tak pokojovou teplotu do 30&nbsp;°C (86&nbsp;°F), a limity 30 dní platí dál. Řiď se pokyny přiloženými k tvému vlastnímu peru, protože znění se mezi zeměmi liší.</p>
+            
+          </div>
+          <div class="faq-item">
+            <h3>Platí to i pro Zepbound KwikPen?</h3>
+            
+            <p>Americká informace o přípravku Zepbound® také uvádí KwikPen se čtyřmi týdenními dávkami a stejným pravidlem pro vyhození. Zkontroluj pokyny v krabičce.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <p>Vzdělávací informace, nikoli lékařská rada. Dozify je osobní aplikace pro sledování, nikoli zdravotnický prostředek. Tato stránka uvádí veřejně dostupné informace o léčivech a nedoporučuje žádný lék, dávku ani rozpis. Mounjaro®, Zepbound® a KwikPen® jsou ochranné známky společnosti Eli Lilly and Company; Dozify se společností Lilly není spojeno. Vždy se řiď pokyny přiloženými k tvému léku a když si nejsi jistý, zeptej se lékárníka nebo lékaře.</p>
+        
+      </div>
+
+      <div class="references">
+        <h2>Zdroje</h2>
+        <ol>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0" rel="nofollow noopener" target="_blank">DailyMed (NIH). MOUNJARO prescribing information and KwikPen Instructions for Use (label revised August 2026; KwikPen instructions revised January 2026)</a></li>
+          <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b" rel="nofollow noopener" target="_blank">DailyMed (NIH). ZEPBOUND prescribing information</a></li>
+          <li><a href="https://www.medicines.org.uk/emc/files/usermanual.15483.pdf" rel="nofollow noopener" target="_blank">emc (UK). Mounjaro KwikPen Instructions for Use (last revised July 2025)</a></li>
+          <li><a href="https://www.medicines.org.uk/emc/product/15481/pil" rel="nofollow noopener" target="_blank">emc (UK). Mounjaro KwikPen package leaflet</a></li>
+          <li><a href="https://pi.lilly.com/ca/mounjaro-ca-ifu-kp.pdf" rel="nofollow noopener" target="_blank">Eli Lilly Canada. MOUNJARO KwikPen Instructions for Use</a></li>
+          <li><a href="https://lilly.com/en-ca/medicines/medicine-faqs/mounjaro-kwikpen/mounjaro-kwikpen-discarded-30-days" rel="nofollow noopener" target="_blank">Eli Lilly Canada. FAQ on discarding the KwikPen after 30 days</a></li>
+        </ol>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/cs" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Právní informace</h3>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/cs/terms">Podmínky</a>
+          
+          <a href="/cs/editorial-policy">Redakční zásady</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Kalkulačky</h3>
+          
+          <a href="/cs/glp1-protein-calculator">Kalkulačka bílkovin</a>
+          
+          <a href="/cs/glp1-fiber-water-calculator">Kalkulačka vlákniny a vody</a>
+          
+          <a href="/cs/glp1-injection-calendar">Kalendář injekcí (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Nápověda</h3>
+          
+          <a href="/cs/support">Podpora</a>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/articles/kwikpen-doses-left" hreflang="en" lang="en">English</a><a href="/tr/makaleler/kwikpen-kalan-doz" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/articles/kwikpen-doses-left" hreflang="ar" lang="ar">العربية</a><a href="/cs/articles/kwikpen-doses-left" hreflang="cs" lang="cs" aria-current="page">Čeština</a><a href="/da/articles/kwikpen-doses-left" hreflang="da" lang="da">Dansk</a><a href="/de/articles/kwikpen-doses-left" hreflang="de" lang="de">Deutsch</a><a href="/el/articles/kwikpen-doses-left" hreflang="el" lang="el">Ελληνικά</a><a href="/es/articles/kwikpen-doses-left" hreflang="es" lang="es">Español</a><a href="/fi/articles/kwikpen-doses-left" hreflang="fi" lang="fi">Suomi</a><a href="/fr/articles/kwikpen-doses-left" hreflang="fr" lang="fr">Français</a><a href="/hi/articles/kwikpen-doses-left" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/articles/kwikpen-doses-left" hreflang="it" lang="it">Italiano</a><a href="/ja/articles/kwikpen-doses-left" hreflang="ja" lang="ja">日本語</a><a href="/ko/articles/kwikpen-doses-left" hreflang="ko" lang="ko">한국어</a><a href="/nb/articles/kwikpen-doses-left" hreflang="nb" lang="nb">Norsk</a><a href="/nl/articles/kwikpen-doses-left" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/articles/kwikpen-doses-left" hreflang="pl" lang="pl">Polski</a><a href="/pt/articles/kwikpen-doses-left" hreflang="pt" lang="pt">Português</a><a href="/ru/articles/kwikpen-doses-left" hreflang="ru" lang="ru">Русский</a><a href="/sv/articles/kwikpen-doses-left" hreflang="sv" lang="sv">Svenska</a><a href="/uk/articles/kwikpen-doses-left" hreflang="uk" lang="uk">Українська</a><a href="/zh/articles/kwikpen-doses-left" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

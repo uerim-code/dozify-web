@@ -392,9 +392,9 @@ META: dict[str, dict[str, tuple[str, str]]] = {
     },
     "articles/rybelsus-now-ozempic-pill": {
         "en": ("Ozempic Pill: Rybelsus Is Now Ozempic Tablets in the US",
-               "Rybelsus 3, 7 and 14 mg became Ozempic tablets 1.5, 4 and 9 mg in the US in May 2026. What the label says about switching, and how it differs from Wegovy pill."),
+               "In the US, Rybelsus (3, 7, 14 mg) is now Ozempic tablets (1.5, 4, 9 mg), and the numbers don't match one to one. What the label says about switching."),
         "tr": ("Ozempic Hap: Rybelsus ABD'de Artık Ozempic Tablet Oldu",
-               "ABD'de Rybelsus 3, 7 ve 14 mg, Mayıs 2026'da Ozempic tablet 1,5, 4 ve 9 mg oldu. Prospektüs geçiş hakkında ne diyor, Wegovy haptan farkı ne?"),
+               "ABD'de Rybelsus (3, 7, 14 mg) artık Ozempic tablet (1,5, 4, 9 mg) ve sayılar bire bir eşleşmiyor. Prospektüs geçiş hakkında ne diyor?"),
     },
     "articles/kwikpen-doses-left": {
         "en": ("Mounjaro KwikPen: How to Count the Doses Left",
