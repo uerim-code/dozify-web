@@ -25,7 +25,7 @@ import sys
 from html.parser import HTMLParser
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from i18n_common import I18N, LANGS, NOT_TRANSLATED, RTL, ROOT, has, langs_for, name_of, url_for, with_lang_list  # noqa: E402
+from i18n_common import FALLBACK, I18N, LANGS, NOT_TRANSLATED, RTL, ROOT, has, langs_for, name_of, url_for, with_lang_list  # noqa: E402
 import structured_data as sd  # noqa: E402
 
 spec = importlib.util.spec_from_file_location("bl", ROOT / "tools" / "build-languages.py")
@@ -221,8 +221,11 @@ def render(lang: str, en_slug: str, html: str, page_t: dict, common_t: dict) -> 
     # Screenshots captured in this language replace the English ones file by
     # file (src and srcset alike); a screen not captured yet stays English.
     def shot(m: re.Match) -> str:
-        local = f"screenshots/{lang}/{m.group(1)}"
-        return "/" + local if (ROOT / local).exists() else m.group(0)
+        for code in (lang, FALLBACK.get(lang)):
+            local = f"screenshots/{code}/{m.group(1)}"
+            if code and (ROOT / local).exists():
+                return "/" + local
+        return m.group(0)
     html = bl.version_shots(re.sub(r"/screenshots/en/([\w.-]+\.webp)(\?v=\w+)?", shot, html))
 
     # In right-to-left text a trademark sign is neutral, so "Ozempic®" shows it on
@@ -259,7 +262,7 @@ def render(lang: str, en_slug: str, html: str, page_t: dict, common_t: dict) -> 
         path = m.group(1)
         slug = path[len("/en"):].lstrip("/")
         if slug in ("privacy", "terms"):
-            return f'href="/{lang}/{slug}"'
+            return f'href="/{FALLBACK.get(lang, lang)}/{slug}"'
         if has(lang, slug):
             return f'href="/{lang}' + (f"/{slug}" if slug else "") + '"'
         return m.group(0)

@@ -153,7 +153,6 @@
   "Export a PDF report with up to the last 180 days of treatment history, weight progress, and side-effect log: perfect for your next visit.": "导出一份 PDF 报告，包含最近最多 180 天的治疗历史、体重变化和副作用记录：下次就诊时正好用得上。",
   "Dozify never uploads your records": "Dozify 从不上传你的记录",
   "No account, no in-app ads, no profile. Your injections, weight and measurements are stored on your device. Delete the app and the records on this phone go with it. Files you exported, anything you wrote to Apple Health and your own iPhone backups are separate.": "无需账户，应用内无广告，没有用户画像。你的注射、体重和身体围度保存在你的设备上。删除应用，这部手机上的记录也随之删除。你导出的文件、写入 Apple Health 的任何内容以及你自己的 iPhone 备份都是独立的。",
-  "On a GLP-1 you eat less, so what you do eat matters more. Take a photo and Dozify lists each item on the plate with an estimate of its calories and protein, in your language. It is always an editable draft: fix a portion, add what the camera missed, then save it next to your doses and weight. Your first photo is free; after that it is Premium, with a 14-day free trial on the yearly plan (7 days on monthly).": "使用 GLP-1 时你吃得更少，所以吃下的每一口都更重要。拍一张照片，Dozify 就会用你的语言列出盘中每样食物，并估算它的卡路里和蛋白质。结果始终是可修改的草稿：调整份量，补上镜头漏掉的，然后保存到你的剂量和体重旁边。第一张照片免费，之后为 Premium 功能，年度方案可享 14 天免费试用（月度方案 7 天）。",
   "<b>Your estimated medication level</b> <span>An estimated curve of how your dose builds up and fades between shots, to set beside how your week felt.</span>": "<b>你的估算药物水平</b> <span>一条估算曲线，展示你的剂量在两次注射之间如何累积和消退，可以和你这一周的感受放在一起看。</span>",
   "<b>Not on a medication yet?</b> <span>Start with your weight; your first meal photo is free. Add a medication whenever you begin one.</span>": "<b>还没有用药？</b> <span>从体重开始；第一张餐食照片免费。开始用药后再添加药物。</span>",
   "<b>Six themes</b> <span>Pick a color. Classic has no companion; the other five each bring a drawn one that greets you on the home screen and cheers every dose.</span>": "<b>六种主题</b> <span>选一种颜色。经典主题没有伙伴；其他五种各有一个插画伙伴，会在主屏幕迎接你，每次剂量都为你庆祝。</span>",
@@ -181,6 +180,7 @@
   "The Dozify home screen in the Dolphin theme: ocean-blue accent and the AI meal card": "海豚主题下的 Dozify 主屏幕：海洋蓝强调色和 AI 餐食卡片",
   "Appearance screen: light, dark or system mode and six themes": "外观界面：浅色、深色或跟随系统模式，以及六种主题",
   "Weekly or daily reminders that match your medication's schedule. Each injection reminder names your next site, and you can log the dose right from the notification.": "与你的用药时间表相匹配的每周或每日提醒。 每条注射提醒都会写明下一部位，你也可以直接在通知里记录这一剂。",
-  "A body diagram tracks each site and suggests where to inject next. Your next site also shows on the home screen.": "人体示意图记录每个部位，并建议下一次在哪里注射。 下一部位也会显示在主屏幕上。"
+  "A body diagram tracks each site and suggests where to inject next. Your next site also shows on the home screen.": "人体示意图记录每个部位，并建议下一次在哪里注射。 下一部位也会显示在主屏幕上。",
+  "On a GLP-1 you eat less, so what you do eat matters more. Take a photo and Dozify lists each item on the plate with an estimate of its calories and protein, in your language. It is always an editable draft: fix a portion, add what the camera missed, then save it next to your doses and weight. Your first photo is free; after that it is Premium.": "使用 GLP-1 时你吃得更少，所以吃下的每一口都更重要。拍一张照片，Dozify 就会用你的语言列出盘中每样食物，并估算它的卡路里和蛋白质。结果始终是可修改的草稿：调整份量，补上镜头漏掉的，然后保存到你的剂量和体重旁边。第一张照片免费，之后为 Premium 功能。"
  }
 }

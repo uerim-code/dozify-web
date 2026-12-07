@@ -19,10 +19,14 @@ LANGS: dict[str, tuple[str, str]] = {
     "fi": ("fi", "fi_FI"), "fr": ("fr", "fr_FR"), "hi": ("hi", "hi_IN"),
     "it": ("it", "it_IT"), "ja": ("ja", "ja_JP"), "ko": ("ko", "ko_KR"),
     "nb": ("nb", "nb_NO"), "nl": ("nl", "nl_NL"), "pl": ("pl", "pl_PL"),
-    "pt": ("pt", "pt_PT"), "ru": ("ru", "ru_RU"), "sv": ("sv", "sv_SE"),
+    "pt-br": ("pt-BR", "pt_BR"), "pt": ("pt", "pt_PT"), "ru": ("ru", "ru_RU"), "sv": ("sv", "sv_SE"),
     "uk": ("uk", "uk_UA"), "zh": ("zh-Hans", "zh_CN"),
 }
 RTL = {"ar"}
+
+# A language whose screenshots and legal pages are borrowed from a close relative
+# until it has its own (Brazilian Portuguese uses the Portuguese ones).
+FALLBACK = {"pt-br": "pt"}
 
 # Pages with no Turkish copy (None as the Turkish slug in build-languages.PAGES).
 # Kept here too because the checks do not import the builder.
@@ -69,7 +73,7 @@ NATIVE = {
     "en": "English", "tr": "Türkçe", "ar": "العربية", "cs": "Čeština", "da": "Dansk",
     "de": "Deutsch", "el": "Ελληνικά", "es": "Español", "fi": "Suomi", "fr": "Français",
     "hi": "हिन्दी", "it": "Italiano", "ja": "日本語", "ko": "한국어", "nb": "Norsk",
-    "nl": "Nederlands", "pl": "Polski", "pt": "Português", "ru": "Русский", "sv": "Svenska",
+    "nl": "Nederlands", "pl": "Polski", "pt-br": "Português (Brasil)", "pt": "Português (Portugal)", "ru": "Русский", "sv": "Svenska",
     "uk": "Українська", "zh": "简体中文",
 }
 LANG_LIST_START, LANG_LIST_END = "<!--langs-->", "<!--/langs-->"

@@ -86,7 +86,7 @@ LABEL = {
     "articles": {"en": "Articles", "tr": "Makaleler"},
 }
 
-LOCALE = {"en": "en", "tr": "tr", "zh": "zh-Hans"}  # other languages: their folder code
+LOCALE = {"en": "en", "tr": "tr", "zh": "zh-Hans", "pt-br": "pt-BR"}  # other languages: their folder code
 
 
 class _Locale(dict):
