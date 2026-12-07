@@ -1,0 +1,26 @@
+{
+ "meta": {
+  "title": "Alternativa ao GlucoPal: traga seu histórico de GLP-1",
+  "description": "Vai deixar o GlucoPal? O Dozify foi feito para ler a exportação, mostra as contagens antes de gravar e lista as colunas que ignorou. Grátis, no seu aparelho."
+ },
+ "t": {
+  "GlucoPal alternative": "Alternativa ao GlucoPal",
+  "Coming from GlucoPal? Bring the history with you": "Vem do GlucoPal? Traga o histórico com você",
+  "The columns Dozify looks for in a GlucoPal export": "As colunas que o Dozify procura em uma exportação do GlucoPal",
+  "<code>date · log date</code>": "<code>date · log date</code>",
+  "<code>time · log time</code>": "<code>time · log time</code>",
+  "<code>weight · weight (kg) · weight (lb)</code>": "<code>weight · weight (kg) · weight (lb)</code>",
+  "<strong>Side effect</strong>": "<strong>Efeito colateral</strong>",
+  "<code>symptom · note type</code>": "<code>symptom · note type</code>",
+  "<strong>Severity</strong>": "<strong>Intensidade</strong>",
+  "<code>severity</code>": "<code>severity</code>",
+  "<code>notes · comment</code>": "<code>notes · comment</code>",
+  "If your dose column is headed “units”": "Se a coluna de dose tiver o cabeçalho “units”",
+  "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glucopal-alternative-en&mt=8\" class=\"btn btn-primary\">Download on the App Store</a>": "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glucopal-alternative-en&mt=8\" class=\"btn btn-primary\">Baixar na App Store</a>",
+  "Export from GlucoPal, open it in Dozify, and see how many records it found, and which columns it read, before anything is written. Free, and Dozify does not upload the file.": "Exporte do GlucoPal, abra no Dozify e veja quantos registros ele encontrou e quais colunas leu antes de qualquer coisa ser gravada. Grátis, e o Dozify não envia o arquivo para a internet.",
+  "Dozify is built to read GlucoPal exports from their published format. Not every format has been tested with a real export; the preview shows what was read before anything is written. Open your exported file and compare the header row. Dozify matches a column by any of these names, and it does not mind capitalisation or a unit written in brackets. Anything it cannot place is listed on the preview screen by name, so you can see what was left out rather than wondering.": "O Dozify foi feito para ler exportações do GlucoPal a partir do formato publicado por eles. Nem todos os formatos foram testados com uma exportação real; a pré-visualização mostra o que foi lido antes de qualquer coisa ser gravada. Abra o arquivo exportado e compare a linha de cabeçalho. O Dozify reconhece uma coluna por qualquer um destes nomes e não se importa com maiúsculas nem com uma unidade escrita entre parênteses. Tudo o que ele não consegue encaixar aparece listado pelo nome na tela de pré-visualização, para você ver o que ficou de fora em vez de ficar na dúvida.",
+  "<code>dose · units</code>": "<code>dose · units</code>",
+  "Those rows are listed for you instead of being converted. A unit is a volume on a syringe, and how many milligrams sit in it depends on the concentration of your vial — a number the file does not carry. Writing them into a milligram field would record the wrong dose without anything downstream questioning it, so Dozify lists them as skipped; you can log those doses by hand in the amount your prescriber uses. <a href=\"/en/articles/units-vs-milligrams\">Why there is no one conversion →</a>": "Essas linhas são listadas para você em vez de serem convertidas. Uma unidade é um volume na seringa, e quantos miligramas ela contém depende da concentração do seu frasco — um número que o arquivo não traz. Gravá-las em um campo de miligramas registraria a dose errada sem que nada depois questionasse isso, por isso o Dozify as lista como ignoradas; você pode registrar essas doses manualmente na quantidade que seu médico usa. <a href=\"/en/articles/units-vs-milligrams\">Por que não existe uma conversão única →</a>",
+  "Dozify is a tracking tool, not a medical device. It does not recommend doses and does not provide medical advice. GlucoPal is a trademark of its owner and is named here only to describe a file format Dozify is built to read; Dozify is not affiliated with GlucoPal and this page is not endorsed by them. Ozempic®, Wegovy®, Mounjaro®, Saxenda®, Zepbound®, Trulicity®, Victoza® and Rybelsus® are trademarks of their respective owners; Dozify is not affiliated with these companies.": "O Dozify é uma ferramenta de registro, não um dispositivo médico. Ele não recomenda doses nem oferece orientação médica. GlucoPal é marca registrada do respectivo proprietário e é mencionada aqui apenas para descrever um formato de arquivo que o Dozify foi feito para ler; o Dozify não tem vínculo com o GlucoPal e esta página não é endossada por ele. Ozempic®, Wegovy®, Mounjaro®, Saxenda®, Zepbound®, Trulicity®, Victoza® e Rybelsus® são marcas registradas dos respectivos proprietários; o Dozify não tem vínculo com essas empresas."
+ }
+}

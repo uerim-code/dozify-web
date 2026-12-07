@@ -1,0 +1,30 @@
+{
+ "meta": {
+  "title": "Alternativa ao Glapp: traga seu histórico de GLP-1",
+  "description": "Vai sair do Glapp? Se você conseguir um CSV dos seus dados, o Dozify lê o arquivo, mostra as contagens antes de salvar e aponta as colunas não reconhecidas. Grátis."
+ },
+ "t": {
+  "Glapp alternative": "Alternativa ao Glapp",
+  "Coming from Glapp? Bring the history with you": "Vem do Glapp? Traga seu histórico junto",
+  "If you can get a CSV of your Glapp data, Dozify can read it. You see how many records it found, and which columns it read, before anything is written. Free, and Dozify does not upload the file.": "Se você conseguir um CSV dos seus dados do Glapp, o Dozify consegue ler. Você vê quantos registros ele encontrou e quais colunas leu antes de qualquer coisa ser salva. É gratuito, e o Dozify não envia o arquivo para a internet.",
+  "The columns Dozify looks for in a Glapp CSV": "As colunas que o Dozify procura em um CSV do Glapp",
+  "Not every format has been tested with a real export; the preview shows what was read before anything is written. Open your CSV and compare the header row. Dozify matches a column by any of these names, and it does not mind capitalisation or a unit written in brackets. Anything it cannot place is listed on the preview screen by name, so you can see what was left out rather than wondering.": "Nem todos os formatos foram testados com uma exportação real; a pré-visualização mostra o que foi lido antes de qualquer coisa ser salva. Abra o seu CSV e compare a linha de cabeçalho. O Dozify reconhece uma coluna por qualquer um destes nomes e não se importa com maiúsculas nem com uma unidade escrita entre parênteses. Tudo o que ele não consegue associar aparece listado pelo nome na tela de pré-visualização, para você ver o que ficou de fora em vez de ficar na dúvida.",
+  "<code>date · datum · entry date</code>": "<code>date · datum · entry date</code>",
+  "<code>time</code>": "<code>time</code>",
+  "<code>dose · dose mg · units</code>": "<code>dose · dose mg · units</code>",
+  "<strong>Site</strong>": "<strong>Local</strong>",
+  "<code>site · body site</code>": "<code>site · body site</code>",
+  "<strong>Medication</strong>": "<strong>Medicamento</strong>",
+  "<code>medication · product</code>": "<code>medication · product</code>",
+  "<code>weight · weight kg · body weight</code>": "<code>weight · weight kg · body weight</code>",
+  "<strong>Side effect</strong>": "<strong>Efeito colateral</strong>",
+  "<code>symptom · side effect · side-effect</code>": "<code>symptom · side effect · side-effect</code>",
+  "<strong>Severity</strong>": "<strong>Intensidade</strong>",
+  "<code>severity · intensity</code>": "<code>severity · intensity</code>",
+  "<code>notes · note</code>": "<code>notes · note</code>",
+  "If your dose column is headed “units”": "Se a sua coluna de dose tiver o cabeçalho “units”",
+  "Those rows are listed for you instead of being converted. A unit is a volume on a syringe, and how many milligrams sit in it depends on the concentration of your vial — a number the file does not carry. Writing them into a milligram field would record the wrong dose without anything downstream questioning it, so Dozify lists them as skipped; you can log those doses by hand in the amount your prescriber uses. <a href=\"/en/articles/units-vs-milligrams\">Why there is no one conversion →</a>": "Essas linhas são mostradas a você em uma lista em vez de serem convertidas. Uma unidade é um volume na seringa, e quantos miligramas ela contém depende da concentração do seu frasco — um número que o arquivo não traz. Salvar essas linhas em um campo de miligramas registraria a dose errada sem que nada depois a questionasse, por isso o Dozify as lista como ignoradas; você pode registrar essas doses manualmente na quantidade que o seu médico usa. <a href=\"/en/articles/units-vs-milligrams\">Por que não existe uma conversão única →</a>",
+  "Dozify is a tracking tool, not a medical device. It does not recommend doses and does not provide medical advice. Glapp is a trademark of its owner and is named here only to identify the app your data may come from; Dozify is not affiliated with Glapp and this page is not endorsed by them. Ozempic®, Wegovy®, Mounjaro®, Saxenda®, Zepbound®, Trulicity®, Victoza® and Rybelsus® are trademarks of their respective owners; Dozify is not affiliated with these companies.": "O Dozify é uma ferramenta de registro, não um dispositivo médico. Ele não recomenda doses nem oferece orientação médica. Glapp é marca registrada do respectivo proprietário e é mencionada aqui apenas para identificar o app de onde seus dados podem vir; o Dozify não tem vínculo com o Glapp e esta página não é endossada por ele. Ozempic®, Wegovy®, Mounjaro®, Saxenda®, Zepbound®, Trulicity®, Victoza® e Rybelsus® são marcas registradas dos respectivos proprietários; o Dozify não tem vínculo com essas empresas.",
+  "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glapp-alternative-en&mt=8\" class=\"btn btn-primary\">Download on the App Store</a>": "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glapp-alternative-en&mt=8\" class=\"btn btn-primary\">Baixar na App Store</a>"
+ }
+}

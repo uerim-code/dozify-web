@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "title": "Relatório de GLP-1 para o médico: chegue com um resumo",
+  "description": "Dez minutos para explicar três meses. Escolha o período e o que incluir, e o Dozify gera um PDF limpo com doses, peso e efeitos colaterais."
+ },
+ "t": {
+  "Walk in with a summary, not a memory": "Chegue com um resumo, não com lembranças",
+  "An appointment is short and the ground to cover is long: what you took and when, how the weight moved, which side effects and at what point, and the two questions you meant to ask.": "Uma consulta é curta e há muito a cobrir: o que você tomou e quando, como o peso variou, quais efeitos colaterais teve e em que momento, e as duas perguntas que queria fazer.",
+  "A clinical summary, generated on the device": "Um resumo clínico, gerado no aparelho",
+  "Doses and intervals, weight trend, side effects, site rotation, open vials: over 30, 90 or 180 days.": "Doses e intervalos, tendência do peso, efeitos colaterais, rotação dos locais, frascos abertos: em 30, 90 ou 180 dias.",
+  "Your questions, printed at the end": "Suas perguntas, impressas no final",
+  "Yours to share, or not": "Seu para compartilhar, ou não",
+  "The PDF is made on your phone. Nothing is uploaded; you decide whether it goes anywhere.": "O PDF é gerado no seu celular. Nada é enviado para a internet; é você quem decide se ele vai para algum lugar.",
+  "People with a short follow-up and a long stretch to describe, and people moving to a new clinician who has never seen their history. It is also for the appointment where a dose change is on the table, where what happened in the last eight weeks is exactly what the decision rests on.": "Pessoas com uma consulta de retorno curta e um longo período para descrever, e pessoas que estão mudando para um médico novo que nunca viu seu histórico. Também serve para a consulta em que uma mudança de dose está em discussão, quando o que aconteceu nas últimas oito semanas é exatamente a base da decisão.",
+  "The report is your record laid out clearly. It is not a clinical assessment, it contains no interpretation, and nothing in it should be read as a recommendation, the reading is your doctor's. It also only contains what you logged: a week you did not record is a gap in the report, not a week without doses.": "O relatório é o seu registro apresentado de forma clara. Não é uma avaliação clínica, não contém nenhuma interpretação e nada nele deve ser lido como recomendação: a leitura cabe ao seu médico. Ele também contém apenas o que você registrou: uma semana que você não registrou é uma lacuna no relatório, não uma semana sem doses.",
+  "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-appointment-report-en&mt=8\" class=\"btn btn-primary\">Download on the App Store</a>": "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-appointment-report-en&mt=8\" class=\"btn btn-primary\">Baixar na App Store</a>",
+  "What is in the report?": "O que o relatório inclui?",
+  "Doses and the intervals between them, the weight trend, side effects with their severity, injection sites, open vials, and the questions you wrote down: over the range you pick.": "As doses e os intervalos entre elas, a tendência do peso, os efeitos colaterais com a respectiva intensidade, os locais de injeção, os frascos abertos e as perguntas que você anotou: no período que escolher.",
+  "Which date ranges can I choose?": "Quais períodos posso escolher?",
+  "30, 90 or 180 days. Ninety usually matches the gap between appointments; the longer one is for a first visit with a new clinician.": "30, 90 ou 180 dias. Noventa costuma corresponder ao intervalo entre consultas; o mais longo é para uma primeira consulta com um médico novo.",
+  "Can I leave sections out?": "Posso deixar seções de fora?",
+  "Yes. Each section is a switch, so a report can be doses and weight only if that is what the visit is about.": "Sim. Cada seção tem uma chave liga/desliga, então um relatório pode ter só doses e peso, se a consulta for sobre isso.",
+  "Can I send it before the appointment?": "Posso enviá-lo antes da consulta?",
+  "The PDF is a file on your phone. Print it, email it, put it in a portal: that is your decision, made after you have seen it.": "O PDF é um arquivo no seu celular. Imprima, envie por e-mail, faça upload em um portal: a decisão é sua, tomada depois de vê-lo.",
+  "Is anything uploaded to make it?": "Alguma coisa é enviada para gerá-lo?",
+  "No. It is generated on the device from records that are already there. Nothing is sent anywhere to produce it.": "Não. Ele é gerado no aparelho a partir de registros que já estão lá. Nada é enviado para lugar nenhum para produzi-lo.",
+  "Guides, with their sources named: <a href=\"/en/articles/glp1-side-effects\">managing common side effects</a>, <a href=\"/en/articles/what-is-glp1\">what GLP-1 actually is</a> and <a href=\"/en/articles/glp1-injection-sites\">where to inject and how to rotate</a> and <a href=\"/en/articles/glp1-appointment-checklist\">what to have ready for the appointment itself</a>.": "Guias, com as fontes indicadas: <a href=\"/en/articles/glp1-side-effects\">como lidar com os efeitos colaterais comuns</a>, <a href=\"/en/articles/what-is-glp1\">o que o GLP-1 realmente é</a> e <a href=\"/en/articles/glp1-injection-sites\">onde aplicar e como fazer o rodízio</a> e <a href=\"/en/articles/glp1-appointment-checklist\">o que ter em mãos para a consulta em si</a>.",
+  "Elsewhere in Dozify: <a href=\"/en/glp1-side-effect-journal\">the side-effect journal</a> and <a href=\"/en/glp1-weight-tracker\">the weight trend</a>.": "Em outras partes do Dozify: <a href=\"/en/glp1-side-effect-journal\">o diário de efeitos colaterais</a> e <a href=\"/en/glp1-weight-tracker\">a tendência do peso</a>.",
+  "A few taps turn three months of your own records into a page your doctor can read in the ten minutes you have.": "Alguns toques transformam três meses dos seus próprios registros em uma página que seu médico consegue ler nos dez minutos que tem.",
+  "The summary PDF is free twice a month; the doctor-visit report is Premium.": "O PDF de resumo é grátis duas vezes por mês; o relatório para a consulta médica é Premium.",
+  "Add your questions when you build the report. They are printed at the end.": "Adicione suas perguntas ao gerar o relatório. Elas são impressas no final."
+ }
+}

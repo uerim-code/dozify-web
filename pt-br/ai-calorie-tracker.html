@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contador de calorias com IA no GLP-1: foto, calorias e proteína</title>
+  <meta property="og:url" content="https://dozify.app/pt-br/ai-calorie-tracker">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Fotografe uma refeição e o Dozify estima calorias e proteína por alimento, no seu idioma. Edite e salve ao lado das doses de GLP-1 e do peso. Premium.">
+  <meta property="og:title" content="Contador de calorias com IA no GLP-1: foto, calorias e proteína">
+  <meta property="og:description" content="Fotografe uma refeição e o Dozify estima calorias e proteína por alimento, no seu idioma. Edite e salve ao lado das doses de GLP-1 e do peso. Premium.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — registro privado de injeções GLP-1 e de peso para iPhone">
+  <meta name="twitter:title" content="Contador de calorias com IA no GLP-1: foto, calorias e proteína">
+  <meta name="twitter:description" content="Fotografe uma refeição e o Dozify estima calorias e proteína por alimento, no seu idioma. Edite e salve ao lado das doses de GLP-1 e do peso. Premium.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — registro privado de injeções GLP-1 e de peso para iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="canonical" href="https://dozify.app/pt-br/ai-calorie-tracker">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/ai-calorie-tracker">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/fotograftan-kalori-takibi">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/ai-calorie-tracker">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/ai-calorie-tracker">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/ai-calorie-tracker">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/ai-calorie-tracker">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/ai-calorie-tracker">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/ai-calorie-tracker">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/ai-calorie-tracker">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/ai-calorie-tracker">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/ai-calorie-tracker">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/ai-calorie-tracker">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/ai-calorie-tracker">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/ai-calorie-tracker">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/ai-calorie-tracker">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/ai-calorie-tracker">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/ai-calorie-tracker">
+  <link rel="alternate" hreflang="pt-BR" href="https://dozify.app/pt-br/ai-calorie-tracker">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/ai-calorie-tracker">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/ai-calorie-tracker">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/ai-calorie-tracker">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/ai-calorie-tracker">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/ai-calorie-tracker">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/ai-calorie-tracker">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/pt-br",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/pt-br",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/pt-br/ai-calorie-tracker#webpage",
+        "url": "https://dozify.app/pt-br/ai-calorie-tracker",
+        "name": "Contador de calorias com IA no GLP-1: foto, calorias e proteína",
+        "description": "Fotografe uma refeição e o Dozify estima calorias e proteína por alimento, no seu idioma. Edite e salve ao lado das doses de GLP-1 e do peso. Premium.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "pt-BR",
+        "breadcrumb": {
+          "@id": "https://dozify.app/pt-br/ai-calorie-tracker#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Qual é a precisão da contagem de calorias a partir de uma foto?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É uma estimativa, e o app a identifica como tal. O tamanho das porções, a gordura usada no preparo e os ingredientes escondidos são difíceis de ler em uma imagem. Por isso o resultado é um rascunho que você edita antes de salvar, e não um número gravado direto no seu registro."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A foto da refeição com IA é grátis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sua primeira análise de foto é grátis. Depois, ela faz parte do Premium, junto com a curva estimada do nível do medicamento e o relatório para o médico. O registro de doses e os lembretes são grátis, sem limite de tempo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Dozify guarda as fotos das minhas refeições?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. A foto é enviada pelo servidor do Dozify ao Google Gemini para a análise e não é guardada pelo app. Seu consentimento é pedido antes do primeiro uso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Em que idioma ele responde?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No idioma definido no app. O Dozify está disponível em 22 idiomas, e os alimentos vêm com o nome nesse idioma, para que o prato tenha o nome que você daria a ele."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Funciona offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A análise da foto precisa de conexão com a internet. O resto do Dozify, incluindo o registro de doses e os lembretes, funciona offline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ele vai me dizer quanto devo comer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Ele registra o que você comeu. As metas de calorias e proteína são para combinar entre você e seu médico; o guia no app explica de onde vêm as faixas de proteína habituais e quando elas não se aplicam."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/pt-br/ai-calorie-tracker#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://dozify.app/pt-br"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Foto da refeição com IA",
+            "item": "https://dozify.app/pt-br/ai-calorie-tracker"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/pt-br" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/pt-br#features">Recursos</a>
+        
+        <a href="/pt-br#privacy">Privacidade</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/pt-br">Início</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>Foto da refeição com IA</span>
+      
+    </div>
+    <h1>Um contador de calorias e proteína com IA para quem usa GLP-1</h1>
+    
+    <p class="meta">Fotografe uma refeição e o Dozify prepara uma estimativa de calorias e proteína para cada alimento, no seu idioma. Você confere, corrige e salva, bem ao lado das suas doses e do seu peso.</p>
+    
+
+    <h2>Pratos menores, outra pergunta</h2>
+    <p>Com um medicamento GLP-1, muitas pessoas percebem que simplesmente comem menos. Quando as porções diminuem, a pergunta deixa de ser quanto há no prato e passa a ser o que há no prato, e a proteína é o número que aparece o tempo todo nas conversas sobre o tratamento. Pesar e anotar cada refeição é o tipo de hábito que dura mais ou menos uma semana. Tirar uma foto leva alguns segundos, e é exatamente por isso que este recurso existe.</p>
+
+    
+    
+
+    <h2>Como funciona</h2>
+    <h3>Tire ou escolha uma foto</h3>
+    <p>Fotografe o prato ou escolha uma imagem da sua galeria. Na primeira vez, o Dozify explica para onde a foto vai e pede seu consentimento antes de enviar qualquer coisa.</p>
+    <h3>Calorias e proteína, alimento por alimento</h3>
+    <p>A IA lista o que vê no prato, cada alimento com um valor estimado de calorias e proteína, escrito no idioma definido no app. O Dozify está disponível em 22 idiomas.</p>
+    <h3>Um rascunho, nunca um veredito</h3>
+    <p>Cada resultado chega como rascunho editável, sempre com a mesma frase: “Isto é uma estimativa — confira antes de salvar.” Mude uma porção, acrescente o molho que faltou, tire o que nunca esteve lá. Nada entra no seu registro até você tocar em “Salvar”.</p>
+    <h3>Ao lado do tratamento, não em outro app</h3>
+    <p>As refeições salvas vão para o mesmo registro de alimentação e água do resto do dia, com um total de proteína acumulado, dentro do app que já guarda suas doses e seu peso. Um só lugar para olhar, em vez de três.</p>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/pt/ai-scan.webp?v=5b293444" srcset="/screenshots/pt/ai-scan-400w.webp?v=127891a4 400w, /screenshots/pt/ai-scan.webp?v=5b293444 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1631" loading="lazy" alt="O Dozify lendo uma foto de refeição: a análise com IA em andamento sobre uma salada"></div></figure>
+      
+      <figure class="shot"><div class="device"><img src="/screenshots/pt/ai-result.webp?v=944fc9aa" srcset="/screenshots/pt/ai-result-400w.webp?v=9a4d6cb9 400w, /screenshots/pt/ai-result.webp?v=944fc9aa 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1631" loading="lazy" alt="Resultado da IA com cada alimento encontrado no prato, com as respectivas calorias e proteína, pronto para editar"></div></figure>
+      
+      <figure class="shot"><div class="device"><img src="/screenshots/pt/ai-food.webp?v=944fc9aa" srcset="/screenshots/pt/ai-food-400w.webp?v=9a4d6cb9 400w, /screenshots/pt/ai-food.webp?v=944fc9aa 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Estimativa por foto com IA preenchida no formulário de nutrição como rascunho editável, com calorias, proteína e uma nota de incerteza"></div></figure>
+      
+    </div>
+
+    <h2>O que o app diz sobre a proteína</h2>
+    <p>O guia de nutrição do Dozify, dentro do app, cita uma faixa de 1,2 a 1,6 g de proteína por kg de peso corporal, e é claro sobre a origem dessa faixa: recomendações nutricionais para perda de peso, não a bula do medicamento. Se você tem doença renal, sua meta de proteína deve ser definida pelo seu médico e pode ser menor. O guia também sugere distribuir a proteína em três ou quatro refeições em vez de concentrá-la em uma só, e aponta o treino de força duas ou três vezes por semana como o hábito que protege de forma consistente a massa magra. O Dozify não prescreve dietas; os números que valem para você vêm do seu médico ou nutricionista.</p>
+
+    
+    
+
+    <h2>Os limites</h2>
+    <p>É uma estimativa feita a partir de uma imagem. Uma foto não vê o óleo da frigideira, o açúcar do molho nem o que está escondido embaixo do arroz, e o tamanho da porção é o mais difícil de avaliar visto de cima. Trate os valores como um ponto de partida que você corrige, não como uma medição. A análise precisa de conexão com a internet, há um limite diário por usuário e o recurso faz parte do Premium. Com o Premium você também pode adicionar uma refeição manualmente.</p>
+
+    
+    
+
+    <h2>Para onde a foto vai</h2>
+    <p>Ao contrário dos outros registros, este recurso envia algo para fora do celular, então vale a pena ser preciso. A foto que você escolhe segue por uma conexão criptografada, pelo servidor do próprio Dozify, até o Google Gemini, e a estimativa volta para o seu celular. O Dozify não guarda a foto. Suas doses, peso, sintomas e outros registros de saúde ficam no aparelho como sempre, e se você nunca usar o recurso, nenhuma foto sai do celular. Todos os detalhes estão na seção 5 da <a href="/pt/privacy">política de privacidade</a>, e o panorama geral está na <a href="/pt-br/private-glp1-tracker">página do registro privado</a>.</p>
+
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-ai-calorie-tracker-pt-br&mt=8" class="btn btn-primary">Baixar na App Store</a></p>
+
+
+    <h2>Perguntas</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Qual é a precisão da contagem de calorias a partir de uma foto?</h3>
+        
+        <p>É uma estimativa, e o app a identifica como tal. O tamanho das porções, a gordura usada no preparo e os ingredientes escondidos são difíceis de ler em uma imagem. Por isso o resultado é um rascunho que você edita antes de salvar, e não um número gravado direto no seu registro.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>A foto da refeição com IA é grátis?</h3>
+        
+        <p>Sua primeira análise de foto é grátis. Depois, ela faz parte do Premium, junto com a <a href="/pt-br/glp1-medication-level">curva estimada do nível do medicamento</a> e o relatório para o médico. O registro de doses e os lembretes são grátis, sem limite de tempo.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>O Dozify guarda as fotos das minhas refeições?</h3>
+        
+        <p>Não. A foto é enviada pelo servidor do Dozify ao Google Gemini para a análise e não é guardada pelo app. Seu consentimento é pedido antes do primeiro uso.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Em que idioma ele responde?</h3>
+        
+        <p>No idioma definido no app. O Dozify está disponível em 22 idiomas, e os alimentos vêm com o nome nesse idioma, para que o prato tenha o nome que você daria a ele.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Funciona offline?</h3>
+        
+        <p>A análise da foto precisa de conexão com a internet. O resto do Dozify, incluindo o registro de doses e os lembretes, funciona offline.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Ele vai me dizer quanto devo comer?</h3>
+        
+        <p>Não. Ele registra o que você comeu. As metas de calorias e proteína são para combinar entre você e seu médico; o guia no app explica de onde vêm as faixas de proteína habituais e quando elas não se aplicam.</p>
+        
+      </div>
+    </div>
+
+    <h2>A seguir</h2>
+    <p>Guias, com as fontes indicadas: <a href="/pt-br/articles/what-is-glp1">o que o GLP-1 realmente é</a>, <a href="/pt-br/articles/hydration-on-a-glp1">água durante o tratamento com GLP-1</a> e <a href="/pt-br/articles/measurements-vs-scale">quando a fita métrica muda e a balança não</a>.</p>
+    <p>Em outras partes do Dozify: <a href="/pt-br/glp1-weight-tracker">o registro de peso</a>, <a href="/pt-br/glp1-medication-level">a curva estimada do nível do medicamento</a>, <a href="/pt-br/glp1-pill-tracker">o registro de comprimidos de GLP-1</a> e <a href="/pt-br/glp1-side-effect-journal">o diário de efeitos colaterais</a>.</p>
+
+    
+    
+    
+
+    <p class="meta">O Dozify é uma ferramenta de registro, não um dispositivo médico. Ele não recomenda doses nem oferece orientação médica. Os valores de calorias e proteína obtidos a partir de uma foto são estimativas. Ozempic®, Wegovy®, Mounjaro®, Saxenda®, Zepbound®, Trulicity®, Victoza® e Rybelsus® são marcas registradas dos respectivos proprietários; Google Gemini é marca registrada da Google LLC; o Dozify não tem vínculo com essas empresas.</p>
+
+    
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/pt-br" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Informação legal</h3>
+          
+          <a href="/pt/privacy">Política de Privacidade</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/pt/terms">Termos</a>
+          
+          <a href="/pt-br/editorial-policy">Política editorial</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Registro</h3>
+          
+          <a href="/pt-br/glp1-shot-tracker">Registro de injeções GLP-1</a>
+          
+          <a href="/pt-br/mounjaro-tracker-app">Aplicativo Mounjaro</a>
+          
+          <a href="/pt-br/ozempic-tracker-app">Aplicativo Ozempic</a>
+          
+          <a href="/pt-br/injection-site-tracker">Registro de locais de injeção</a>
+          
+          <a href="/pt-br/glp1-weight-tracker">Controle de peso com GLP-1</a>
+          
+          <a href="/pt-br/glp1-side-effect-journal">Diário de efeitos colaterais</a>
+          
+          <a href="/pt-br/glp1-vial-tracker">Controle de frascos</a>
+          
+          <a href="/pt-br/private-glp1-tracker">Registro GLP-1 privado</a>
+          
+          <a href="/pt-br/glp1-appointment-report">Relatório para o médico</a>
+          
+          <a href="/pt-br/switch-glp1-tracker-app">Trocar de app</a>
+          
+          <a href="/pt-br/best-glp1-tracker-apps">Comparar apps de GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Calculadoras</h3>
+          
+          <a href="/pt-br/glp1-protein-calculator">Calculadora de proteína</a>
+          
+          <a href="/pt-br/glp1-fiber-water-calculator">Calculadora de fibra e água</a>
+          
+          <a href="/pt-br/glp1-injection-calendar">Calendário de injeções (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Ajuda</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/ai-calorie-tracker" hreflang="en" lang="en">English</a><a href="/tr/fotograftan-kalori-takibi" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/ai-calorie-tracker" hreflang="ar" lang="ar">العربية</a><a href="/cs/ai-calorie-tracker" hreflang="cs" lang="cs">Čeština</a><a href="/da/ai-calorie-tracker" hreflang="da" lang="da">Dansk</a><a href="/de/ai-calorie-tracker" hreflang="de" lang="de">Deutsch</a><a href="/el/ai-calorie-tracker" hreflang="el" lang="el">Ελληνικά</a><a href="/es/ai-calorie-tracker" hreflang="es" lang="es">Español</a><a href="/fi/ai-calorie-tracker" hreflang="fi" lang="fi">Suomi</a><a href="/fr/ai-calorie-tracker" hreflang="fr" lang="fr">Français</a><a href="/hi/ai-calorie-tracker" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/ai-calorie-tracker" hreflang="it" lang="it">Italiano</a><a href="/ja/ai-calorie-tracker" hreflang="ja" lang="ja">日本語</a><a href="/ko/ai-calorie-tracker" hreflang="ko" lang="ko">한국어</a><a href="/nb/ai-calorie-tracker" hreflang="nb" lang="nb">Norsk</a><a href="/nl/ai-calorie-tracker" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/ai-calorie-tracker" hreflang="pl" lang="pl">Polski</a><a href="/pt-br/ai-calorie-tracker" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a><a href="/pt/ai-calorie-tracker" hreflang="pt" lang="pt">Português (Portugal)</a><a href="/ru/ai-calorie-tracker" hreflang="ru" lang="ru">Русский</a><a href="/sv/ai-calorie-tracker" hreflang="sv" lang="sv">Svenska</a><a href="/uk/ai-calorie-tracker" hreflang="uk" lang="uk">Українська</a><a href="/zh/ai-calorie-tracker" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

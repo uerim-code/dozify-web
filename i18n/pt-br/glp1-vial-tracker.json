@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "title": "Controle de frascos GLP-1: saiba antes de acabar",
+  "description": "Doses restantes, dias desde a abertura e data de validade em um só cartão. Um frasco acaba de duas formas previsíveis; o Dozify conta as duas para você."
+ },
+ "t": {
+  "Vial tracking": "Controle de frascos",
+  "Know when the vial runs out before it does": "Saiba quando o frasco vai acabar antes que ele acabe",
+  "Remaining volume, doses left, and the expiry date: on one card, before the weekend the pharmacy is closed.": "Volume restante, doses restantes e data de validade: em um só cartão, antes do fim de semana em que a farmácia está fechada.",
+  "A vial ends in two ways: it empties, or it expires. Both are predictable weeks ahead and both are usually noticed the evening a dose is due.": "Um frasco acaba de duas formas: esvazia ou vence. As duas são previsíveis com semanas de antecedência, e as duas costumam ser percebidas na noite em que a dose está marcada.",
+  "What is left, in doses": "O que resta, em doses",
+  "Remaining millilitres and what that means in injections at your prescribed amount.": "Mililitros restantes e o que isso significa em injeções na quantidade prescrita.",
+  "Two clocks, not one": "Dois prazos, não um",
+  "Days since opening and the manufacturer's expiry, whichever comes first: with the storage rules for that medication.": "Dias desde a abertura e a validade do fabricante, o que vier primeiro: com as regras de conservação daquele medicamento.",
+  "Time out of the fridge": "Tempo fora da geladeira",
+  "Log a storage event when a vial spends the afternoon in a bag. Travel mode is for the days that are not ordinary.": "Registre um evento de conservação quando um frasco passar a tarde dentro de uma bolsa. O modo viagem é para os dias que fogem do normal.",
+  "People on multi-dose pens and vials, where one container covers several weeks and the end of it arrives quietly. It matters most to anyone who travels with their medication, or who has stood in front of an open fridge on a Sunday wondering whether what is in there is still good.": "Pessoas com canetas e frascos multidose, em que um recipiente dura várias semanas e o fim chega sem avisar. Importa principalmente para quem viaja com a medicação, ou para quem já ficou diante da geladeira aberta num domingo se perguntando se o que está lá ainda está bom.",
+  "Dozify counts what you tell it: doses drawn, the day you opened the vial and the expiry printed on it. It cannot see the liquid, so it cannot tell you whether a particular vial is still fit to use: that judgement belongs to the storage instructions for your medication and, when there is any doubt, to your pharmacist. The in-use limits it shows come from those instructions, not from us.": "O Dozify conta o que você informa: as doses retiradas, o dia em que você abriu o frasco e a validade impressa nele. Ele não consegue ver o líquido, então não pode dizer se um determinado frasco ainda pode ser usado: essa avaliação cabe às instruções de conservação do seu medicamento e, em caso de dúvida, ao seu farmacêutico. Os limites de uso que ele mostra vêm dessas instruções, não de nós.",
+  "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-vial-tracker-en&mt=8\" class=\"btn btn-primary\">Download on the App Store</a>": "<a href=\"https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-vial-tracker-en&mt=8\" class=\"btn btn-primary\">Baixar na App Store</a>",
+  "Does it count doses automatically?": "Ele conta as doses automaticamente?",
+  "It subtracts each injection you log from the vial you logged it against, so the remaining amount follows your own entries without a separate step.": "Ele subtrai cada injeção que você registra do frasco ao qual ela foi associada, então a quantidade restante acompanha seus próprios registros sem nenhum passo extra.",
+  "Where does the in-use limit come from?": "De onde vem o limite de uso?",
+  "From the storage instructions for that medication: how long it may be kept once opened, and at what temperature. Dozify shows the one that applies and counts the days; it does not invent a number.": "Das instruções de conservação daquele medicamento: por quanto tempo ele pode ser guardado depois de aberto, e a que temperatura. O Dozify mostra o que se aplica e conta os dias; ele não inventa um número.",
+  "What if the pen spends a day out of the fridge?": "E se a caneta passar um dia fora da geladeira?",
+  "Will it warn me before a vial runs out?": "Ele me avisa antes de um frasco acabar?",
+  "It shows doses remaining and days remaining on the card, so the end is visible weeks ahead rather than the evening a dose is due.": "Ele mostra no cartão as doses restantes e os dias restantes, para que o fim fique visível com semanas de antecedência, e não na noite em que a dose está marcada.",
+  "Does this work for pens as well as vials?": "Funciona com canetas além de frascos?",
+  "Yes. A pen with several doses in it is tracked the same way: what is left, how long it has been open, and when it expires.": "Sim. Uma caneta com várias doses é registrada da mesma forma: o que resta, há quanto tempo está aberta e quando vence.",
+  "Guides, with their sources named: <a href=\"/en/articles/how-to-inject-glp1\">how to inject a pen, step by step</a>, <a href=\"/en/articles/glp1-injection-sites\">where to inject and how to rotate</a> and <a href=\"/en/articles/what-is-glp1\">what GLP-1 actually is</a>, <a href=\"/en/articles/storing-glp1-pens\">what each label says about storing a pen</a> and <a href=\"/en/articles/travelling-with-a-glp1-pen\">what the rules say about flying with one</a>.": "Guias, com as fontes indicadas: <a href=\"/en/articles/how-to-inject-glp1\">como aplicar com uma caneta, passo a passo</a>, <a href=\"/en/articles/glp1-injection-sites\">onde aplicar e como fazer o rodízio</a> e <a href=\"/en/articles/what-is-glp1\">o que o GLP-1 realmente é</a>, <a href=\"/en/articles/storing-glp1-pens\">o que cada bula diz sobre guardar uma caneta</a> e <a href=\"/en/articles/travelling-with-a-glp1-pen\">o que dizem as regras sobre viajar de avião com uma</a>.",
+  "Elsewhere in Dozify: <a href=\"/en/glp1-shot-tracker\">the shot tracker</a> and <a href=\"/en/glp1-appointment-report\">the doctor report</a>.": "Em outras partes do Dozify: <a href=\"/en/glp1-shot-tracker\">o registro de injeções</a> e <a href=\"/en/glp1-appointment-report\">o relatório para o médico</a>.",
+  "This is part of Premium; dose logging and reminders stay free.": "Isso faz parte do Premium; o registro de doses e os lembretes continuam gratuitos.",
+  "Log it as a storage event, with roughly how long. It stays on the vial's record so it is there when you decide, or when you ask a pharmacist.": "Registre como um evento de conservação, com a duração aproximada. Ele fica no histórico do frasco para estar lá quando você decidir, ou quando perguntar a um farmacêutico."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "title": "Suporte Dozify: ajuda, contato e assinaturas",
+  "description": "Respostas sobre lembretes, importações, backups, Premium e cancelamento da assinatura — e como falar com uma pessoa se a resposta não estiver aqui."
+ },
+ "t": {
+  "← Back to home": "← Voltar ao início",
+  "Email Support": "Suporte por e-mail",
+  "For general questions, bug reports, or feature requests, contact us at <a href=\"mailto:support@dozify.app\">support@dozify.app</a>.": "Para dúvidas gerais, relatos de erros ou pedidos de recursos, fale com a gente em <a href=\"mailto:support@dozify.app\">support@dozify.app</a>.",
+  "Privacy & KVKK": "Privacidade e KVKK",
+  "For data requests, deletion, or KVKK applications, write to <a href=\"mailto:privacy@dozify.app\">privacy@dozify.app</a>.": "Para solicitações sobre dados, exclusão ou pedidos com base na KVKK, escreva para <a href=\"mailto:privacy@dozify.app\">privacy@dozify.app</a>.",
+  "Frequently Asked Questions": "Perguntas frequentes",
+  "Where is my data stored?": "Onde meus dados ficam salvos?",
+  "If I switch phones, will I lose my data?": "Se eu trocar de celular, perco meus dados?",
+  "Not if you back up first. Go to Settings → Backup to create a password-protected, encrypted backup file, then restore it on your new device from the same screen. There's still no cloud sync: the backup file itself is yours to keep (Files, email, AirDrop, etc.).": "Não, se você fizer um backup antes. Vá em Ajustes → Backup e restauração para criar um arquivo de backup criptografado e protegido por senha e, depois, restaure-o no novo aparelho pela mesma tela. Continua não havendo sincronização na nuvem: o arquivo de backup é seu para guardar (Arquivos, e-mail, AirDrop etc.).",
+  "How do I cancel Premium?": "Como cancelo o Premium?",
+  "Will my Premium work on another device?": "Meu Premium funciona em outro aparelho?",
+  "How do I add the Ozempic® / Wegovy® pen form?": "Como adiciono a forma de caneta do Ozempic® / Wegovy®?",
+  "Why can I pick Mounjaro® as both a pen and a vial?": "Por que posso escolher o Mounjaro® como caneta e como frasco?",
+  "My reminders are not working: what should I do?": "Meus lembretes não estão funcionando: o que devo fazer?",
+  "How do I delete all my data?": "Como apago todos os meus dados?",
+  "How do I create a PDF report?": "Como crio um relatório em PDF?",
+  "Go to Reports → New Report → choose summary, detailed, or doctor-visit format → select date range → Generate. The PDF can be shared by email, AirDrop, or any other app.": "Vá em Relatórios em PDF → Novo relatório → escolha Relatório resumido, Relatório detalhado ou Relatório para a consulta → selecione o período → Gerar relatório. O PDF pode ser compartilhado por e-mail, AirDrop ou qualquer outro app.",
+  "Does the app give medical advice?": "O app dá orientação médica?",
+  "No. Dozify is a tracking tool only. It does not recommend doses or interpret medical results. Always consult your doctor or pharmacist for clinical decisions.": "Não. O Dozify é apenas uma ferramenta de registro. Ele não recomenda doses nem interpreta resultados médicos. Consulte sempre seu médico ou farmacêutico para decisões clínicas.",
+  "Manage or cancel your subscription in the App Store (Settings → Apple ID → Subscriptions). Cancelling stops future renewals: you keep Premium until the end of the period you already paid for.": "Gerencie ou cancele sua assinatura na App Store (Ajustes → Apple ID → Assinaturas). Cancelar impede as renovações futuras: você mantém o Premium até o fim do período que já pagou.",
+  "Open your phone Settings → Notifications → Dozify → enable notifications. Also check that \"Do Not Disturb\" or a Focus mode is not silencing Dozify.": "Abra os Ajustes do celular → Notificações → Dozify → ative as notificações. Confira também se o “Não Perturbe” ou um modo de Foco não está silenciando o Dozify.",
+  "Yes. On your new device, open the Premium screen and tap \"Restore purchases\" while signed into the same Apple ID you subscribed with.": "Sim. No novo aparelho, abra a tela do Premium e toque em “Restaurar compras” estando conectado com o mesmo Apple ID com que você fez a assinatura.",
+  "We read every message and reply as soon as we can.": "Lemos todas as mensagens e respondemos assim que possível.",
+  "Your records are stored in the app's own database in iOS's sandbox on your phone. Dozify has no cloud; the only upload of health data is a meal photo you choose to analyse.": "Seus registros ficam salvos no banco de dados do próprio app, na sandbox do iOS, no seu celular. O Dozify não tem nuvem; o único envio de dados de saúde é a foto de uma refeição que você decidir analisar.",
+  "Go to Medications → Add → select Ozempic or Wegovy → choose \"Pre-filled pen\" → set your prescribed dose.": "Vá em Meus medicamentos → Adicionar medicamento → selecione Ozempic ou Wegovy → escolha “Caneta preenchida” → defina a dose prescrita.",
+  "Mounjaro comes as a pre-filled KwikPen in some markets and as a vial in others. Dozify offers both forms so you can pick the one that matches the product you were prescribed.": "O Mounjaro existe como KwikPen preenchida em alguns mercados e como frasco em outros. O Dozify oferece as duas formas para você escolher a que corresponde ao produto que foi receitado para você.",
+  "Settings → Delete My Data → choose to delete selected categories or everything. Uninstalling the app deletes the records on this phone. Files you exported, anything you wrote to Apple Health and your own iPhone backups are separate.": "Ajustes → Excluir dados → escolha apagar categorias selecionadas ou tudo. Desinstalar o app apaga os registros neste celular. Os arquivos que você exportou, o que foi gravado no Apple Health e seus próprios backups do iPhone são separados."
+ }
+}

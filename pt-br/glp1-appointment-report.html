@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório de GLP-1 para o médico: chegue com um resumo</title>
+  <meta property="og:url" content="https://dozify.app/pt-br/glp1-appointment-report">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <meta name="description" content="Dez minutos para explicar três meses. Escolha o período e o que incluir, e o Dozify gera um PDF limpo com doses, peso e efeitos colaterais.">
+  <meta property="og:title" content="Relatório de GLP-1 para o médico: chegue com um resumo">
+  <meta property="og:description" content="Dez minutos para explicar três meses. Escolha o período e o que incluir, e o Dozify gera um PDF limpo com doses, peso e efeitos colaterais.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozify — registro privado de injeções GLP-1 e de peso para iPhone">
+  <meta name="twitter:title" content="Relatório de GLP-1 para o médico: chegue com um resumo">
+  <meta name="twitter:description" content="Dez minutos para explicar três meses. Escolha o período e o que incluir, e o Dozify gera um PDF limpo com doses, peso e efeitos colaterais.">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+  <meta name="twitter:image:alt" content="Dozify — registro privado de injeções GLP-1 e de peso para iPhone">
+  <meta name="theme-color" content="#0D9488">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="canonical" href="https://dozify.app/pt-br/glp1-appointment-report">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en/glp1-appointment-report">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr/doktor-raporu">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar/glp1-appointment-report">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs/glp1-appointment-report">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da/glp1-appointment-report">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de/glp1-appointment-report">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el/glp1-appointment-report">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es/glp1-appointment-report">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi/glp1-appointment-report">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr/glp1-appointment-report">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi/glp1-appointment-report">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it/glp1-appointment-report">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja/glp1-appointment-report">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko/glp1-appointment-report">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb/glp1-appointment-report">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl/glp1-appointment-report">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl/glp1-appointment-report">
+  <link rel="alternate" hreflang="pt-BR" href="https://dozify.app/pt-br/glp1-appointment-report">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt/glp1-appointment-report">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru/glp1-appointment-report">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv/glp1-appointment-report">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk/glp1-appointment-report">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh/glp1-appointment-report">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en/glp1-appointment-report">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/pt-br",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/pt-br",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/pt-br/glp1-appointment-report#webpage",
+        "url": "https://dozify.app/pt-br/glp1-appointment-report",
+        "name": "Relatório de GLP-1 para o médico: chegue com um resumo",
+        "description": "Dez minutos para explicar três meses. Escolha o período e o que incluir, e o Dozify gera um PDF limpo com doses, peso e efeitos colaterais.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "pt-BR",
+        "breadcrumb": {
+          "@id": "https://dozify.app/pt-br/glp1-appointment-report#breadcrumb"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que o relatório inclui?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As doses e os intervalos entre elas, a tendência do peso, os efeitos colaterais com a respectiva intensidade, os locais de injeção, os frascos abertos e as perguntas que você anotou: no período que escolher."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais períodos posso escolher?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "30, 90 ou 180 dias. Noventa costuma corresponder ao intervalo entre consultas; o mais longo é para uma primeira consulta com um médico novo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso deixar seções de fora?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Cada seção tem uma chave liga/desliga, então um relatório pode ter só doses e peso, se a consulta for sobre isso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso enviá-lo antes da consulta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O PDF é um arquivo no seu celular. Imprima, envie por e-mail, faça upload em um portal: a decisão é sua, tomada depois de vê-lo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Alguma coisa é enviada para gerá-lo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Ele é gerado no aparelho a partir de registros que já estão lá. Nada é enviado para lugar nenhum para produzi-lo."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dozify.app/pt-br/glp1-appointment-report#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://dozify.app/pt-br"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Relatório para o médico",
+            "item": "https://dozify.app/pt-br/glp1-appointment-report"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/pt-br" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/pt-br#features">Recursos</a>
+        
+        <a href="/pt-br#privacy">Privacidade</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="breadcrumb">
+      <a href="/pt-br">Início</a>
+      
+      <span aria-hidden="true">/</span>
+      <span>Relatório para o médico</span>
+      
+    </div>
+    <h1>Chegue com um resumo, não com lembranças</h1>
+    
+    <p class="meta">Alguns toques transformam três meses dos seus próprios registros em uma página que seu médico consegue ler nos dez minutos que tem.</p>
+    <p class="meta">O PDF de resumo é grátis duas vezes por mês; o relatório para a consulta médica é Premium.</p>
+    
+    
+
+    <h2>O problema</h2>
+    <p>Uma consulta é curta e há muito a cobrir: o que você tomou e quando, como o peso variou, quais efeitos colaterais teve e em que momento, e as duas perguntas que queria fazer.</p>
+
+    
+    
+
+    <h2>O que o Dozify faz</h2>
+    <h3>Um resumo clínico, gerado no aparelho</h3>
+    <p>Doses e intervalos, tendência do peso, efeitos colaterais, rotação dos locais, frascos abertos: em 30, 90 ou 180 dias.</p>
+    <h3>Suas perguntas, impressas no final</h3>
+    <p>Adicione suas perguntas ao gerar o relatório. Elas são impressas no final.</p>
+    <h3>Seu para compartilhar, ou não</h3>
+    <p>O PDF é gerado no seu celular. Nada é enviado para a internet; é você quem decide se ele vai para algum lugar.</p>
+
+    
+    
+    
+    
+    
+    
+    
+
+    <div class="screenshot-strip">
+      <figure class="shot"><div class="device"><img src="/screenshots/pt/doctor-report.webp?v=cc9d623c" srcset="/screenshots/pt/doctor-report-400w.webp?v=de6e05e9 400w, /screenshots/pt/doctor-report.webp?v=cc9d623c 750w" sizes="(min-width: 900px) 300px, 72vw" width="750" height="1630" loading="lazy" alt="Chegue com um resumo, não com lembranças"></div></figure>
+      
+    </div>
+
+
+    <h2>A quem ajuda</h2>
+    <p>Pessoas com uma consulta de retorno curta e um longo período para descrever, e pessoas que estão mudando para um médico novo que nunca viu seu histórico. Também serve para a consulta em que uma mudança de dose está em discussão, quando o que aconteceu nas últimas oito semanas é exatamente a base da decisão.</p>
+
+    
+    
+
+    <h2>Os limites</h2>
+    <p>O relatório é o seu registro apresentado de forma clara. Não é uma avaliação clínica, não contém nenhuma interpretação e nada nele deve ser lido como recomendação: a leitura cabe ao seu médico. Ele também contém apenas o que você registrou: uma semana que você não registrou é uma lacuna no relatório, não uma semana sem doses.</p>
+
+    
+    
+
+    <h2>Privado por padrão</h2>
+    <p>Seus registros de saúde ficam no seu aparelho e nunca são enviados; a única exceção é uma foto de refeição que você decida analisar com as calorias por IA, enviada só depois que você concorda e não guardada pelo app. Não há cadastro nem sincronização na nuvem. As estatísticas de uso nunca incluem o nome de um medicamento nem um sintoma; mais detalhes na <a href="/pt/privacy">política de privacidade</a>.</p>
+
+    
+    
+
+    <p style="text-align:center;margin:32px 0"><a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-glp1-appointment-report-pt-br&mt=8" class="btn btn-primary">Baixar na App Store</a></p>
+
+
+    <h2>Perguntas</h2>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>O que o relatório inclui?</h3>
+        
+        <p>As doses e os intervalos entre elas, a tendência do peso, os efeitos colaterais com a respectiva intensidade, os locais de injeção, os frascos abertos e as perguntas que você anotou: no período que escolher.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Quais períodos posso escolher?</h3>
+        
+        <p>30, 90 ou 180 dias. Noventa costuma corresponder ao intervalo entre consultas; o mais longo é para uma primeira consulta com um médico novo.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Posso deixar seções de fora?</h3>
+        
+        <p>Sim. Cada seção tem uma chave liga/desliga, então um relatório pode ter só doses e peso, se a consulta for sobre isso.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Posso enviá-lo antes da consulta?</h3>
+        
+        <p>O PDF é um arquivo no seu celular. Imprima, envie por e-mail, faça upload em um portal: a decisão é sua, tomada depois de vê-lo.</p>
+        
+      </div>
+      <div class="faq-item">
+        <h3>Alguma coisa é enviada para gerá-lo?</h3>
+        
+        <p>Não. Ele é gerado no aparelho a partir de registros que já estão lá. Nada é enviado para lugar nenhum para produzi-lo.</p>
+        
+      </div>
+    </div>
+
+    <h2>A seguir</h2>
+    <p>Guias, com as fontes indicadas: <a href="/pt-br/articles/glp1-side-effects">como lidar com os efeitos colaterais comuns</a>, <a href="/pt-br/articles/what-is-glp1">o que o GLP-1 realmente é</a> e <a href="/pt-br/articles/glp1-injection-sites">onde aplicar e como fazer o rodízio</a> e <a href="/pt-br/articles/glp1-appointment-checklist">o que ter em mãos para a consulta em si</a>.</p>
+    <p>Em outras partes do Dozify: <a href="/pt-br/glp1-side-effect-journal">o diário de efeitos colaterais</a> e <a href="/pt-br/glp1-weight-tracker">a tendência do peso</a>.</p>
+    <p>Novidade no Dozify: fotografe uma refeição e o app prepara uma estimativa de calorias e proteína por alimento, que você pode editar — <a href="/pt-br/ai-calorie-tracker">contagem de calorias com IA</a> (Premium) — e os comprimidos GLP-1 diários ganharam seu próprio <a href="/pt-br/glp1-pill-tracker">registro de comprimidos</a>.</p>
+
+    
+    
+    
+    
+
+    <p class="meta">O Dozify é uma ferramenta de registro, não um dispositivo médico. Ele não recomenda doses nem oferece orientação médica. Ozempic®, Wegovy®, Mounjaro®, Saxenda®, Zepbound®, Trulicity®, Victoza® e Rybelsus® são marcas registradas dos respectivos proprietários; o Dozify não tem nenhum vínculo com essas empresas.</p>
+
+    
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/pt-br" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Informação legal</h3>
+          
+          <a href="/pt/privacy">Política de Privacidade</a>
+          
+          <a href="/en/kvkk">KVKK</a>
+          <a href="/pt/terms">Termos</a>
+          
+          <a href="/pt-br/editorial-policy">Política editorial</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Registro</h3>
+          
+          <a href="/pt-br/glp1-shot-tracker">Registro de injeções GLP-1</a>
+          
+          <a href="/pt-br/mounjaro-tracker-app">Aplicativo Mounjaro</a>
+          
+          <a href="/pt-br/ozempic-tracker-app">Aplicativo Ozempic</a>
+          
+          <a href="/pt-br/injection-site-tracker">Registro de locais de injeção</a>
+          
+          <a href="/pt-br/glp1-weight-tracker">Controle de peso com GLP-1</a>
+          
+          <a href="/pt-br/glp1-side-effect-journal">Diário de efeitos colaterais</a>
+          
+          <a href="/pt-br/glp1-vial-tracker">Controle de frascos</a>
+          
+          <a href="/pt-br/private-glp1-tracker">Registro GLP-1 privado</a>
+          
+          <a href="/pt-br/glp1-appointment-report">Relatório para o médico</a>
+          
+          <a href="/pt-br/switch-glp1-tracker-app">Trocar de app</a>
+          
+          <a href="/pt-br/best-glp1-tracker-apps">Comparar apps de GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Calculadoras</h3>
+          
+          <a href="/pt-br/glp1-protein-calculator">Calculadora de proteína</a>
+          
+          <a href="/pt-br/glp1-fiber-water-calculator">Calculadora de fibra e água</a>
+          
+          <a href="/pt-br/glp1-injection-calendar">Calendário de injeções (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Ajuda</h3>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en/glp1-appointment-report" hreflang="en" lang="en">English</a><a href="/tr/doktor-raporu" hreflang="tr" lang="tr">Türkçe</a><a href="/ar/glp1-appointment-report" hreflang="ar" lang="ar">العربية</a><a href="/cs/glp1-appointment-report" hreflang="cs" lang="cs">Čeština</a><a href="/da/glp1-appointment-report" hreflang="da" lang="da">Dansk</a><a href="/de/glp1-appointment-report" hreflang="de" lang="de">Deutsch</a><a href="/el/glp1-appointment-report" hreflang="el" lang="el">Ελληνικά</a><a href="/es/glp1-appointment-report" hreflang="es" lang="es">Español</a><a href="/fi/glp1-appointment-report" hreflang="fi" lang="fi">Suomi</a><a href="/fr/glp1-appointment-report" hreflang="fr" lang="fr">Français</a><a href="/hi/glp1-appointment-report" hreflang="hi" lang="hi">हिन्दी</a><a href="/it/glp1-appointment-report" hreflang="it" lang="it">Italiano</a><a href="/ja/glp1-appointment-report" hreflang="ja" lang="ja">日本語</a><a href="/ko/glp1-appointment-report" hreflang="ko" lang="ko">한국어</a><a href="/nb/glp1-appointment-report" hreflang="nb" lang="nb">Norsk</a><a href="/nl/glp1-appointment-report" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/glp1-appointment-report" hreflang="pl" lang="pl">Polski</a><a href="/pt-br/glp1-appointment-report" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a><a href="/pt/glp1-appointment-report" hreflang="pt" lang="pt">Português (Portugal)</a><a href="/ru/glp1-appointment-report" hreflang="ru" lang="ru">Русский</a><a href="/sv/glp1-appointment-report" hreflang="sv" lang="sv">Svenska</a><a href="/uk/glp1-appointment-report" hreflang="uk" lang="uk">Українська</a><a href="/zh/glp1-appointment-report" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>

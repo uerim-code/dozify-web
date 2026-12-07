@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de GLP-1: injeções, comprimidos, peso e calorias IA</title>
+  <meta name="description" content="Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.">
+  <meta name="theme-color" content="#0D9488">
+
+  <meta property="og:title" content="Controle de GLP-1: injeções, comprimidos, peso e calorias IA">
+  <meta property="og:description" content="Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dozify.app/pt-br">
+  <meta property="og:image" content="https://dozify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dozify.app/og-image.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=5bb7771d">
+  <!-- Google Ads dönüşüm etiketi — YALNIZ ölçüm.
+       Sağlık konulu bir sitede kişiselleştirilmiş reklam kitlesi oluşturulmasın diye
+       ad_personalization ve google_signals KAPALI: etiket yalnızca "mağaza düğmesine
+       tıklandı" sinyalini taşır, ziyaretçi ilgi alanı profiline eklenmez.
+       Gizlilik metninde açıkça yazılıdır (bkz. /privacy, bölüm 5). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18301393109"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'ad_personalization': 'denied', 'ad_user_data': 'denied' });
+    gtag('config', 'AW-18301393109', { 'allow_ad_personalization_signals': false, 'allow_google_signals': false });
+  </script>
+  <script src="/assets/store-click.js" defer></script>
+  <script src="/assets/home.js" defer></script>
+  <meta property="og:site_name" content="Dozify">
+  <meta property="og:image:alt" content="Dozify — registro privado de injeções GLP-1 e de peso para iPhone">
+  <meta name="twitter:title" content="Controle de GLP-1: injeções, comprimidos, peso e calorias IA">
+  <meta name="twitter:description" content="Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.">
+  <meta name="twitter:image:alt" content="Dozify — registro privado de injeções GLP-1 e de peso para iPhone">
+  <meta name="apple-itunes-app" content="app-id=6764325653">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="canonical" href="https://dozify.app/pt-br">
+  <link rel="alternate" hreflang="en" href="https://dozify.app/en">
+  <link rel="alternate" hreflang="tr" href="https://dozify.app/tr">
+  <link rel="alternate" hreflang="ar" href="https://dozify.app/ar">
+  <link rel="alternate" hreflang="cs" href="https://dozify.app/cs">
+  <link rel="alternate" hreflang="da" href="https://dozify.app/da">
+  <link rel="alternate" hreflang="de" href="https://dozify.app/de">
+  <link rel="alternate" hreflang="el" href="https://dozify.app/el">
+  <link rel="alternate" hreflang="es" href="https://dozify.app/es">
+  <link rel="alternate" hreflang="fi" href="https://dozify.app/fi">
+  <link rel="alternate" hreflang="fr" href="https://dozify.app/fr">
+  <link rel="alternate" hreflang="hi" href="https://dozify.app/hi">
+  <link rel="alternate" hreflang="it" href="https://dozify.app/it">
+  <link rel="alternate" hreflang="ja" href="https://dozify.app/ja">
+  <link rel="alternate" hreflang="ko" href="https://dozify.app/ko">
+  <link rel="alternate" hreflang="nb" href="https://dozify.app/nb">
+  <link rel="alternate" hreflang="nl" href="https://dozify.app/nl">
+  <link rel="alternate" hreflang="pl" href="https://dozify.app/pl">
+  <link rel="alternate" hreflang="pt-BR" href="https://dozify.app/pt-br">
+  <link rel="alternate" hreflang="pt" href="https://dozify.app/pt">
+  <link rel="alternate" hreflang="ru" href="https://dozify.app/ru">
+  <link rel="alternate" hreflang="sv" href="https://dozify.app/sv">
+  <link rel="alternate" hreflang="uk" href="https://dozify.app/uk">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dozify.app/zh">
+  <link rel="alternate" hreflang="x-default" href="https://dozify.app/en">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dozify.app/#organization",
+        "name": "Dozify",
+        "url": "https://dozify.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dozify.app/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dozify.app/#website",
+        "name": "Dozify",
+        "url": "https://dozify.app/pt-br",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://dozify.app/#app",
+        "name": "Dozify",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://dozify.app/pt-br",
+        "downloadUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "installUrl": "https://apps.apple.com/app/dozify/id6764325653",
+        "sameAs": [
+          "https://apps.apple.com/app/id6764325653"
+        ],
+        "description": "Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.",
+        "publisher": {
+          "@id": "https://dozify.app/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": [
+          "WebPage",
+          "FAQPage"
+        ],
+        "@id": "https://dozify.app/pt-br#webpage",
+        "url": "https://dozify.app/pt-br",
+        "name": "Controle de GLP-1: injeções, comprimidos, peso e calorias IA",
+        "description": "Registre injeções e comprimidos GLP-1, faça o rodízio de locais, acompanhe peso, efeitos colaterais e “food noise”, e estime calorias por foto com IA. iPhone.",
+        "isPartOf": {
+          "@id": "https://dozify.app/#website"
+        },
+        "inLanguage": "pt-BR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O Dozify é gratuito?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O registro de doses e os lembretes de doses são gratuitos, sem limite de tempo. Também são gratuitos: um medicamento ativo, o rodízio dos locais de injeção, o registro de peso, água e efeitos colaterais, os resultados de exames, as Vitórias, os check-ins, todo o seu histórico, o PDF de resumo (2 por mês), os temas Clássico e Golfinho, os 26 guias (em inglês) e sua primeira análise de foto de refeição com IA. Premium: as análises de fotos de refeições com IA depois da primeira, um segundo medicamento ativo (e outros), a curva estimada do nível do medicamento, todos os gráficos de tendência e a visão da linha do tempo dos efeitos colaterais, a tendência do peso e a projeção do tempo até a meta, as medidas e a composição corporal, o registro nutricional, o plano de doses do seu médico, Marcos e sequências, Resumo da semana, Modo consulta, notas de mudança de dose, mais quatro temas, o lembrete inteligente de água, lembretes avançados (reposição, validade do frasco, dia de aumento da dose), relatórios em PDF detalhados e para o médico, o controle de frascos e a adição de novas fotos de progresso. Os detalhes da assinatura e do cancelamento estão na página de suporte ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Meus dados são privados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seus registros de saúde (doses, peso, efeitos colaterais, fotos de progresso) ficam guardados no seu aparelho e nunca são enviados. A única exceção é uma foto de refeição que você decida analisar com as calorias por IA: ela é enviada, depois que você concorda, pelo nosso servidor para o Google Gemini e não é guardada pelo app. Não há cadastro nem sincronização na nuvem, e o app não mostra publicidade. Estatísticas de uso ligadas a um ID aleatório do app, não ao seu nome. Elas registram que um recurso foi usado, nunca um medicamento, uma dose, um peso ou um sintoma. O Dozify também mede se uma instalação veio de uma das suas próprias campanhas na App Store ou na Meta; essa medição depende da permissão de rastreamento da Apple e nunca inclui seus registros de saúde. Apague o app e os registros neste celular vão junto. Os arquivos que você exportou, o que você gravou no Apple Saúde e seus próprios backups do iPhone são separados."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais medicamentos o Dozify aceita?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Dozify ajuda a registrar medicamentos GLP-1 populares, incluindo Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Saxenda®, Trulicity® e Victoza®, além de comprimidos diários: Wegovy® comprimido, Ozempic® comprimido, Rybelsus® e Foundayo™. Essas marcas são marcas registradas dos respectivos proprietários, e o Dozify não tem vínculo com essas empresas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Dozify funciona sem internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim para o registro e os lembretes. As fotos de refeições com IA e a compra do Premium precisam de conexão. Você nunca precisa fazer login nem sincronizar para usar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Dozify pode me lembrar da injeção?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Você pode definir um lembrete semanal ou diário de acordo com o horário do seu medicamento, para facilitar manter a rotina."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Dozify substitui meu médico?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O Dozify é uma ferramenta educativa de registro, não um dispositivo médico, e não oferece orientação médica. Siga sempre seu médico e sua receita — o que o app se recusa a fazer está descrito por extenso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso registrar o peso e os efeitos colaterais?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Você pode registrar gratuitamente o peso e um diário de efeitos colaterais. As medidas corporais, os gráficos de tendência, uma projeção do peso e uma estimativa do tempo até a meta baseada nos seus próprios dados fazem parte do Premium."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso trazer meus dados de outro app de GLP-1?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, e é gratuito. Se o app que você está deixando oferecer uma exportação, exporte por ele, abra Ajustes → Importar seu histórico no Dozify e escolha o arquivo. Ele foi feito para ler exportações do Shotsy, GLPzy e GlucoPal a partir dos formatos publicados por eles e qualquer CSV com uma coluna de data e uma coluna de peso, dose ou sintoma; se você conseguir um CSV dos seus dados do Glapp, o Dozify consegue ler. Nem todos os formatos foram testados com uma exportação real. Ele mostra o que encontrou (quantas injeções, pesos e efeitos colaterais) antes de gravar qualquer coisa, ignora registros que você já tem e faz antes um backup dos dados existentes. Mais na página sobre a troca ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Dozify está disponível para Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ainda não. Por enquanto, o Dozify é só para iPhone, na App Store."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/pt-br" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewbox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0D9488" />
+            <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dozify</span>
+      </a>
+      <nav class="nav-links">
+        <a class="nav-anchor" href="#how">Como funciona</a>
+        
+        <a class="nav-anchor" href="#features">Recursos</a>
+        
+        <a class="nav-anchor" href="/pt-br#faq">FAQ</a>
+        
+        <a href="/pt-br/articles">Artigos</a>
+        
+        <a href="/pt-br/support">Suporte</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <h1>Sua rotina de GLP-1, <span class="accent">em uma só tela.</span></h1>
+        
+
+        <div class="hero-copy">
+        <p class="lede">Registre cada injeção ou comprimido diário, fotografe uma refeição e receba calorias e proteína a partir da foto, e veja seu peso ao lado de uma curva estimada do nível do medicamento. Deixe o app com a sua cara com um mascote e um tema de cor. O registro de doses e os lembretes são gratuitos, sem limite de tempo. Já registra em outro lugar? <a href="/pt-br/switch-glp1-tracker-app">Traga seu histórico com você.</a></p>
+        
+
+        <div class="cta-row">
+          <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-home-pt-br&mt=8" target="_blank" rel="noopener" class="btn btn-primary">Baixar na App Store</a>
+          
+        </div>
+
+        <p class="pill">Para Ozempic® · Wegovy® caneta e comprimido · Mounjaro® · Zepbound®</p>
+        
+
+        <!-- The three things a visitor deciding on a health app wants settled
+             before they tap Download, said before they have to look for them. -->
+        <ul class="trust-row">
+          <li><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M12 2 4 6v6c0 5 3.5 9.4 8 10 4.5-.6 8-5 8-10V6l-8-4z" /> <path d="m9 12 2 2 4-4" /> </svg> <span>Sem cadastro, o registro funciona offline: seus registros de saúde ficam no aparelho</span></li>
+          <li><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="9" /><path d="M5.6 5.6l12.8 12.8" /> </svg> <span>Sem anúncios dentro do app, e seus registros de saúde nunca são usados para publicidade direcionada</span></li>
+          <li><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="9" /><path d="M12 8h.01M11 12h1v4h1" /> </svg> <span>Uma ferramenta de registro, não um dispositivo médico: ele registra o seu plano, nunca sugere um</span></li>
+        </ul>
+
+        <ul class="new-chips" aria-label="Novidades no Dozify">
+          <li><a href="/pt-br/ai-calorie-tracker">Calorias por foto com IA</a></li>
+          
+          <li><a href="#themes">Mascotes e temas</a></li>
+          
+          <li><a href="/pt-br/glp1-pill-tracker">Registro de comprimidos</a></li>
+          
+          <li><a href="/pt-br/glp1-medication-level">Curva do nível do medicamento</a></li>
+          
+        </ul>
+        </div>
+
+        <!-- The product itself, above the fold. The page used to open on an app
+             icon and four paragraphs, which asks a visitor to take the app's
+             word for what it looks like. -->
+        <div class="hero-phones">
+          <div class="device phone-b">
+            <img sizes="(min-width: 960px) 220px, (min-width: 600px) 210px, 44vw" loading="lazy" src="/screenshots/pt/ai-result.webp?v=944fc9aa" srcset="/screenshots/pt/ai-result-400w.webp?v=9a4d6cb9 400w, /screenshots/pt/ai-result.webp?v=944fc9aa 750w" width="750" height="1631" decoding="async" alt="Resultado da IA: cada alimento encontrado no prato com as calorias e a proteína, pronto para editar">
+            
+          </div>
+          <div class="device phone-c">
+            <img sizes="170px" src="/screenshots/pt/themes.webp?v=cf22d906" srcset="/screenshots/pt/themes-400w.webp?v=5ef9adcb 400w, /screenshots/pt/themes.webp?v=cf22d906 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Seletor com seis temas: Clássico, Golfinho, Panda, Coruja, Flamingo e Abelha">
+            
+          </div>
+          <div class="device phone-a">
+            <img sizes="(min-width: 600px) 300px, 68vw" src="/screenshots/pt/dolphin-home.webp?v=82b218f4" srcset="/screenshots/pt/dolphin-home-400w.webp?v=c738fb50 400w, /screenshots/pt/dolphin-home.webp?v=82b218f4 750w" width="750" height="1630" decoding="async" alt="A tela inicial do Dozify no tema Golfinho: próxima dose, “Fotografe sua refeição”, nível do medicamento, proteína, água e peso">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="container">
+        <h2 class="section-title">Como funciona</h2>
+        
+        <p class="section-lede">Três passos. Sem complicação.</p>
+        
+
+        <ol class="steps">
+          <li class="step">
+            <h3>Adicione seu medicamento</h3>
+            
+            <p>Escolha uma injeção semanal ou diária — Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Trulicity®, Saxenda®, Victoza® — ou um comprimido diário: Wegovy® comprimido, Ozempic® comprimido, Rybelsus® ou Foundayo™. Defina a dose e o horário.</p>
+            
+          </li>
+          <li class="step">
+            <h3>Registre cada injeção</h3>
+            
+            <p>Toque para registrar a dose, o horário e o local da injeção num diagrama do corpo. O rodízio inteligente sugere o próximo local.</p>
+            
+          </li>
+          <li class="step">
+            <h3>Compartilhe com seu médico</h3>
+            
+            <p>Exporte um relatório em PDF com até os últimos 180 dias de histórico do tratamento, a evolução do peso e o diário de efeitos colaterais: ideal para a próxima consulta.</p>
+            
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="privacy" class="section privacy-section">
+      <div class="container">
+        <div class="privacy-card">
+          <h2>O Dozify nunca envia seus registros para a internet</h2>
+          
+          <p>Sem cadastro, sem anúncios dentro do app, sem perfil. Suas injeções, seu peso e suas medidas ficam guardados no seu aparelho. Apague o app e os registros neste celular vão junto. Os arquivos que você exportou, o que você gravou no Apple Saúde e seus próprios backups do iPhone são separados.</p>
+          
+          <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-home-pt-br&mt=8" target="_blank" rel="noopener" class="btn btn-light">Baixar na App Store</a>
+          
+          <a href="/pt/privacy" class="link-arrow">Ler a Política de Privacidade →</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-calories" class="section">
+      <div class="container split">
+        <div class="split-copy">
+          <h2 class="section-title">Fotografe sua refeição. Veja as calorias.</h2>
+          
+          <span class="badge-new">Novo</span>
+          
+          <p>Com um GLP-1 você come menos, então o que você come conta mais. Tire uma foto e o Dozify lista cada alimento do prato com uma estimativa das calorias e da proteína, no seu idioma. É sempre um rascunho editável: corrija uma porção, acrescente o que a câmera não pegou e depois salve junto das suas doses e do seu peso. Sua primeira foto é gratuita; depois disso, é Premium.</p>
+          
+          <p><a href="/pt-br/ai-calorie-tracker" class="link-arrow">Como funcionam as calorias com IA</a></p>
+          
+        </div>
+        <div class="screenshot-strip">
+          <figure class="shot"><div class="device"><img sizes="(min-width: 960px) 280px, 58vw" src="/screenshots/pt/ai-scan.webp?v=5b293444" srcset="/screenshots/pt/ai-scan-400w.webp?v=127891a4 400w, /screenshots/pt/ai-scan.webp?v=5b293444 750w" width="750" height="1631" loading="lazy" alt="O Dozify lendo a foto de uma refeição"></div></figure>
+          
+          <figure class="shot"><div class="device"><img sizes="(min-width: 960px) 280px, 58vw" src="/screenshots/pt/ai-result.webp?v=944fc9aa" srcset="/screenshots/pt/ai-result-400w.webp?v=9a4d6cb9 400w, /screenshots/pt/ai-result.webp?v=944fc9aa 750w" width="750" height="1631" loading="lazy" alt="Cada alimento do prato com calorias e proteína"></div></figure>
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
+      <div class="container">
+        <h2 class="section-title">Veja o Dozify em ação</h2>
+        
+        <p class="section-lede">Uma olhada rápida no que você vai ver no celular.</p>
+        
+
+        <div class="screenshot-strip" role="group" tabindex="0" aria-label="Capturas de tela do Dozify, deslize para o lado">
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/home-next-dose.webp?v=3f5d2a8d" srcset="/screenshots/pt/home-next-dose-400w.webp?v=d40135b2 400w, /screenshots/pt/home-next-dose.webp?v=3f5d2a8d 750w" width="750" height="1630" loading="lazy" decoding="async" alt="A tela inicial do Dozify: contagem regressiva para a próxima dose, injeções desta semana, proteína e água do dia e peso atual">
+            </div>
+            <figcaption><b>Seu dia, num relance</b> <span>Próxima dose, injeções da semana, proteína, água e peso: em uma só tela.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/ai-food.webp?v=944fc9aa" srcset="/screenshots/pt/ai-food-400w.webp?v=9a4d6cb9 400w, /screenshots/pt/ai-food.webp?v=944fc9aa 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Estimativa de calorias por foto com IA preenchida no formulário de nutrição: salada César de frango, 625 kcal, 55 g de proteína, com uma nota de incerteza">
+            </div>
+            <figcaption><b>Fotografe sua refeição</b> <span>A IA preenche calorias e proteína a partir de uma foto — sempre como rascunho editável.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/level-curve.webp?v=b0870028" srcset="/screenshots/pt/level-curve-400w.webp?v=369892c2 400w, /screenshots/pt/level-curve.webp?v=b0870028 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Tendência do peso e curva estimada do nível do medicamento com as porcentagens atual e de pico">
+            </div>
+            <figcaption><b>Seu nível estimado do medicamento</b> <span>Uma curva estimada de como a dose se acumula e diminui entre as injeções, para colocar ao lado de como foi a sua semana.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/log-injection-site-map.webp?v=7992a16e" srcset="/screenshots/pt/log-injection-site-map-400w.webp?v=77328a98 400w, /screenshots/pt/log-injection-site-map.webp?v=7992a16e 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Registro de uma injeção com um mapa dos locais do corpo que sugere o próximo local do rodízio">
+            </div>
+            <figcaption><b>Registre uma injeção em segundos</b> <span>O mapa do corpo lembra o próximo local, para você não precisar lembrar.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/weight-and-dose-chart.webp?v=b4adb0e8" srcset="/screenshots/pt/weight-and-dose-chart-400w.webp?v=832fcb8e 400w, /screenshots/pt/weight-and-dose-chart.webp?v=b4adb0e8 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Tendência do peso e curva estimada do nível do medicamento na mesma linha do tempo">
+            </div>
+            <figcaption><b>Peso e dose na mesma linha</b> <span>A tendência do seu peso ao lado do nível estimado do medicamento.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/nomed-home.webp?v=00418c98" srcset="/screenshots/pt/nomed-home-400w.webp?v=acab51f7 400w, /screenshots/pt/nomed-home.webp?v=00418c98 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Tela inicial do Dozify sem medicamento: botões para registrar o peso e fotografar uma refeição">
+            </div>
+            <figcaption><b>Ainda não usa nenhum medicamento?</b> <span>Comece pelo seu peso; sua primeira foto de refeição é gratuita. Adicione um medicamento quando começar a usar um.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/dolphin-home.webp?v=82b218f4" srcset="/screenshots/pt/dolphin-home-400w.webp?v=c738fb50 400w, /screenshots/pt/dolphin-home.webp?v=82b218f4 750w" width="750" height="1630" loading="lazy" decoding="async" alt="A tela inicial do Dozify com o tema Golfinho: destaque azul-oceano e o cartão de refeição com IA">
+            </div>
+            <figcaption><b>Deixe do seu jeito</b> <span>Cor, mascote e até o ícone do app mudam juntos — o Golfinho é gratuito.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/themes.webp?v=cf22d906" srcset="/screenshots/pt/themes-400w.webp?v=5ef9adcb 400w, /screenshots/pt/themes.webp?v=cf22d906 750w" width="750" height="1630" loading="lazy" decoding="async" alt="O seletor de temas: pacotes Clássico, Golfinho, Panda, Coruja, Flamingo e Abelha">
+            </div>
+            <figcaption><b>Seis temas</b> <span>Escolha uma cor. O Clássico não tem companheiro; os outros cinco trazem cada um seu companheiro desenhado, que recebe você na tela inicial e comemora cada dose.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/victories.webp?v=26166fe0" srcset="/screenshots/pt/victories-400w.webp?v=9b912d74 400w, /screenshots/pt/victories.webp?v=26166fe0 750w" width="750" height="1630" loading="lazy" decoding="async" alt="O diário de vitórias com entradas como roupas que servem melhor e escadas mais fáceis">
+            </div>
+            <figcaption><b>Vitórias que a balança não vê</b> <span>Para as semanas de platô: roupas, energia, humor — registrados numa linha.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/lab-results.webp?v=d99a9f9d" srcset="/screenshots/pt/lab-results-400w.webp?v=b8f4882c 400w, /screenshots/pt/lab-results.webp?v=d99a9f9d 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Tela de resultados de exames com registros de HbA1c e LDL guardados exatamente como foram digitados">
+            </div>
+            <figcaption><b>Exames ao lado das doses</b> <span>HbA1c, lipídios, enzimas do fígado — guardados do jeito que você digitou, incluídos no PDF para o médico.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/vial-stock.webp?v=8c7eefd3" srcset="/screenshots/pt/vial-stock-400w.webp?v=02a0b190 400w, /screenshots/pt/vial-stock.webp?v=8c7eefd3 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Estoque do frasco, doses restantes, dias desde a abertura e data de validade">
+            </div>
+            <figcaption><b>Saiba antes que o frasco acabe</b> <span>Doses restantes, dias desde a abertura, validade: contados para você.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/doctor-report.webp?v=cc9d623c" srcset="/screenshots/pt/doctor-report-400w.webp?v=de6e05e9 400w, /screenshots/pt/doctor-report.webp?v=cc9d623c 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Criar um relatório para a consulta: período, seções a incluir e as perguntas que você quer fazer">
+            </div>
+            <figcaption><b>Um PDF limpo para o seu médico</b> <span>Escolha o período, escolha o que incluir e chegue com um resumo.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="device">
+              <img sizes="(min-width: 960px) 360px, min(66vw, 280px)" src="/screenshots/pt/water-tracking.webp?v=11691c24" srcset="/screenshots/pt/water-tracking-400w.webp?v=3929a147 400w, /screenshots/pt/water-tracking.webp?v=11691c24 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Registro de água com calculadora de copos e quantidades rápidas">
+            </div>
+            <figcaption><b>Água, contada em copos</b> <span>Não em mililitros que obrigam você a fazer conta.</span></figcaption>
+          </figure>
+
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        </div>
+        <div class="cta-row section-action">
+          <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-home-pt-br&mt=8" target="_blank" rel="noopener" class="btn btn-primary">Baixar na App Store</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="themes" class="section">
+      <div class="container split">
+        <div class="split-copy">
+          <h2 class="section-title">Escolha um mascote. O app inteiro acompanha.</h2>
+          
+          <span class="badge-new">Novo</span>
+          
+          <p>Seis temas: o Clássico não tem companheiro, os outros cinco trazem cada um seu companheiro desenhado (Golfinho, Panda, Coruja, Flamingo e Abelha). A cor percorre todas as telas, o mascote recebe você na tela inicial, comemora cada dose registrada e aparece no gráfico de peso, e o ícone do app na tela de início muda junto. O Clássico mantém tudo sóbrio.</p>
+          
+          <p>O Golfinho é gratuito. Panda, Coruja, Flamingo e Abelha vêm com o Premium. Claro, Escuro ou de acordo com o Sistema — você escolhe.</p>
+          
+        </div>
+        <div class="screenshot-strip">
+          <figure class="shot"><div class="device"><img sizes="(min-width: 960px) 280px, 44vw" src="/screenshots/pt/themes.webp?v=cf22d906" srcset="/screenshots/pt/themes-400w.webp?v=5ef9adcb 400w, /screenshots/pt/themes.webp?v=cf22d906 750w" width="750" height="1630" loading="lazy" alt="Tela Aparência: modo Claro, Escuro ou Sistema e seis temas"></div></figure>
+          
+          <figure class="shot"><div class="device"><img sizes="(min-width: 960px) 280px, 44vw" src="/screenshots/pt/dolphin-home.webp?v=82b218f4" srcset="/screenshots/pt/dolphin-home-400w.webp?v=c738fb50 400w, /screenshots/pt/dolphin-home.webp?v=82b218f4 750w" width="750" height="1630" loading="lazy" alt="Tela inicial no tema azul Golfinho"></div></figure>
+          
+          <figure class="shot"><div class="device"><img sizes="(min-width: 960px) 280px, 44vw" src="/screenshots/pt/bee-home.webp?v=24383c4d" srcset="/screenshots/pt/bee-home-400w.webp?v=9f4fe860 400w, /screenshots/pt/bee-home.webp?v=24383c4d 750w" width="750" height="1630" loading="lazy" alt="Tela inicial no tema laranja Abelha"></div></figure>
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-light">
+      <div class="container">
+        <h2 class="section-title">O que inclui</h2>
+        
+        <p class="section-lede">Pensado para quem usa medicamentos GLP-1 semanais.</p>
+        
+        <p class="section-lede">Fazem parte do Premium: a curva do nível do medicamento, o PDF para o médico, o alinhamento com o ciclo, a projeção do peso, o estoque de frascos, os gráficos de progresso e as medidas corporais. O registro de doses e os lembretes continuam gratuitos.</p>
+        
+
+        <div class="feature-grid feature-grid-4">
+          <article class="feature">
+            <h3>Calorias por foto com IA <span class="badge-new">Novo</span></h3>
+            
+            <p>Fotografe a refeição e receba estimativas de calorias e proteína a partir da foto, no seu idioma. Sempre apresentadas como rascunho editável — a decisão é sua. Primeira foto grátis, depois Premium. <a href="/pt-br/ai-calorie-tracker">Como funcionam as calorias com IA</a></p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Ainda não usa nenhum medicamento? <span class="badge-new">Novo</span></h3>
+            
+            <p>Comece pelo seu peso; sua primeira foto de refeição é gratuita. Adicione um medicamento quando começar a usar um.</p>
+            
+          </article>
+          <article class="feature">
+            <h3>Prévias do Premium com seus próprios dados <span class="badge-new">Novo</span></h3>
+            
+            <p>Antes de decidir, as telas bloqueadas mostram o que o Premium acrescenta com seus próprios registros, como o nível estimado do seu medicamento. Desenhado no seu aparelho; nada é enviado.</p>
+            
+          </article>
+          <article class="feature">
+            <h3>Curva do nível do medicamento <span class="badge-new">Novo</span></h3>
+            
+            <p>Uma curva estimada de como a dose se acumula e diminui entre as injeções, para colocar ao lado de como foi a sua semana. <a href="/pt-br/glp1-medication-level">Sobre a curva</a></p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Temas e mascotes <span class="badge-new">Novo</span></h3>
+            
+            <p>Cor, mascote e até o ícone do app mudam juntos. O Golfinho é gratuito; panda, coruja, flamingo e abelha vêm com o Premium.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Diário de vitórias <span class="badge-new">Novo</span></h3>
+            
+            <p>Progressos que a balança não vê: roupas que voltaram a servir, escadas que ficaram mais fáceis. Gratuito, de propósito — para as semanas de platô.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Resultados de exames <span class="badge-new">Novo</span></h3>
+            
+            <p>HbA1c, lipídios, enzimas do fígado — guardados exatamente como você digita e incluídos no PDF para o médico. Sem veredictos, sem classificação por cores.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Alinhamento com o ciclo <span class="badge-new">Novo</span></h3>
+            
+            <p>Veja os sintomas alinhados com o ciclo menstrual — só se você ativar a opção, e os dados são usados apenas no seu aparelho.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Tendência e projeção do peso</h3>
+            
+            <p>Veja seu peso em gráficos claros, com uma projeção do tempo até a meta baseada nos seus próprios dados.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Lembretes inteligentes</h3>
+            
+            <p>Lembretes semanais ou diários de acordo com o horário do seu medicamento. Cada lembrete de injeção indica o próximo local, e você pode registrar a dose direto na notificação.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Estoque de frascos</h3>
+            
+            <p>Datas de abertura, contagem regressiva da validade e doses restantes de cada frasco.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Gráficos de progresso</h3>
+            
+            <p>Tendência do peso, aumento da dose e padrões de efeitos colaterais num relance.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Relatórios em PDF</h3>
+            
+            <p>Alguns toques criam um resumo pronto para o médico que cobre até os últimos 180 dias. O PDF de resumo é gratuito duas vezes por mês; o relatório para a consulta médica é Premium.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Sincronização com o Apple Saúde</h3>
+            
+            <p>Ative o Apple Saúde nos Ajustes e o Dozify lê seu peso mais recente sempre que você abre o app (a gravação no Saúde vem desativada por padrão e pede uma permissão própria).</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Calculadoras incluídas</h3>
+            
+            <p>Conversão de unidades (mg ↔ mL ↔ U-100) e estimativa de duração do frasco, grátis.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Traga seu histórico</h3>
+            
+            <p>Vem de outro app de registro? O Dozify lê o arquivo exportado, mostra o que encontrou e só grava depois que você aprova: com uma cópia de segurança feita antes.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Uma tela inicial do seu jeito</h3>
+            
+            <p>Reorganize os cartões, esconda os que você não usa e mostre de novo quando quiser. Se você não registra efeitos colaterais, o cartão de check-in não aparece na sua tela inicial.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Qualquer horário, e o plano do seu médico</h3>
+            
+            <p>Semanal, diário ou a cada poucos dias. Salve o esquema de doses que seu médico passou e deixe o app lembrar você. O Dozify nunca escolhe uma dose por conta própria.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Biblioteca educativa</h3>
+            
+            <p>Guias sobre doses, efeitos colaterais e técnica de aplicação, com as fontes indicadas.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Rotação dos locais de injeção</h3>
+            
+            <p>Um diagrama do corpo registra cada local e sugere onde aplicar em seguida. O próximo local também aparece na tela inicial.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Medidas corporais</h3>
+            
+            <p>Registre cintura, quadril, gordura corporal e mais: o progresso que a balança sozinha não mostra.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Marcos e sequências</h3>
+            
+            <p>Marcos (Premium): seu progresso e a sequência de dias ativos.</p>
+            
+          </article>
+
+          <article class="feature">
+            <h3>Registro de alimentação e água</h3>
+            
+            <p>Registre a água lado a lado com o tratamento; as refeições e a proteína fazem parte do Premium.</p>
+            
+          </article>
+        </div>
+        <div class="cta-row section-action">
+          <a href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-home-pt-br&mt=8" target="_blank" rel="noopener" class="btn btn-primary">Baixar na App Store</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- The differentiator a visitor who already tracks somewhere else is
+         looking for, and the one thing no competitor page tells them. -->
+    <section id="import" class="section">
+      <div class="container split">
+        <div class="split-copy">
+          <h2 class="section-title">Já registra em outro lugar? Traga tudo com você.</h2>
+          
+          <p class="section-lede">Feito para ler exportações do Shotsy, GLPzy e GlucoPal, a partir dos formatos publicados por eles, e qualquer CSV com uma coluna de data e uma coluna de peso, dose ou sintoma. Se você conseguir um CSV dos seus dados do Glapp, o Dozify consegue ler. Nem todos os formatos foram testados com uma exportação real; a pré-visualização mostra o que foi lido antes de qualquer coisa ser gravada: quantas injeções, pesos e efeitos colaterais. Antes é feito um backup dos dados existentes, e importar não custa nada.</p>
+          
+          <a href="/pt-br/switch-glp1-tracker-app" class="link-arrow">Como funciona a troca →</a>
+          
+        </div>
+        <div class="split-shot">
+          <div class="device">
+            <img sizes="(min-width: 960px) 340px, min(72vw, 320px)" src="/screenshots/pt/log-injection-site-map.webp?v=7992a16e" srcset="/screenshots/pt/log-injection-site-map-400w.webp?v=77328a98 400w, /screenshots/pt/log-injection-site-map.webp?v=7992a16e 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Uma injeção importada no registro do Dozify, com a data, a dose e o local">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="medications" class="section section-light">
+      <div class="container">
+        <h2 class="section-title">Medicamentos que você pode registrar</h2>
+        
+        <p class="section-lede">Escolha o que foi receitado para você e o Dozify configura o horário habitual e lista as dosagens. O que não estiver na lista você pode adicionar manualmente.</p>
+        
+
+        <div class="feature-grid feature-grid-4">
+          <article class="feature">
+            <h3>Injeções semanais</h3>
+            
+            <p>Ozempic®, Wegovy®, Mounjaro®, Zepbound® e Trulicity®: uma injeção por semana, e um lembrete por semana combinando.</p>
+            
+          </article>
+          <article class="feature">
+            <h3>Injeções diárias</h3>
+            
+            <p>Saxenda® e Victoza® — um horário diário, na hora em que você realmente aplica, e não num horário predefinido.</p>
+            
+          </article>
+          <article class="feature">
+            <h3>Oral</h3>
+            
+            <p>Wegovy® comprimido, Ozempic® comprimido, Rybelsus® e Foundayo™ — comprimidos diários, registrados com o mesmo histórico e o mesmo relatório. <a href="/pt-br/glp1-pill-tracker">Como funciona o registro de comprimidos</a></p>
+            
+          </article>
+          <article class="feature">
+            <h3>Outro</h3>
+            
+            <p>Adicione um medicamento pelo nome, com a dose e o intervalo. O Dozify registra o plano que você combinou com seu médico; nunca sugere um.</p>
+            
+          </article>
+        </div>
+
+        <p class="meta trademarks">Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Trulicity®, Saxenda®, Victoza®, Rybelsus® e Foundayo™ são marcas registradas dos respectivos proprietários. O Dozify não tem vínculo com essas empresas nem é endossado ou patrocinado por elas.</p>
+        
+      </div>
+    </section>
+
+    <section id="report" class="section">
+      <div class="container split split-reverse">
+        <div class="split-shot">
+          <div class="device">
+            <img sizes="(min-width: 960px) 340px, min(72vw, 320px)" src="/screenshots/pt/doctor-report.webp?v=cc9d623c" srcset="/screenshots/pt/doctor-report-400w.webp?v=de6e05e9 400w, /screenshots/pt/doctor-report.webp?v=cc9d623c 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Criar um relatório para a consulta: período, seções a incluir e as perguntas que você quer fazer">
+            
+          </div>
+        </div>
+        <div class="split-copy">
+          <h2 class="section-title">Chegue à consulta com um resumo</h2>
+          
+          <p class="section-lede">Uma consulta são dez minutos e três meses. Escolha o período e o que incluir (doses, peso, efeitos colaterais, suas notas e as perguntas que você queria fazer) e o Dozify cria um PDF que você pode imprimir ou enviar antes. O conteúdo é o seu registro; o que ele significa cabe ao seu médico decidir. O PDF de resumo é gratuito duas vezes por mês; o relatório para a consulta médica é Premium.</p>
+          
+          <a href="/pt-br/glp1-appointment-report" class="link-arrow">O que o relatório contém →</a>
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-light">
+      <div class="container">
+        <h2 class="section-title">Guias que indicam as fontes</h2>
+        
+        <p class="section-lede">Escritos para quem já usa um GLP-1, cada um cita a origem da informação: as instruções do fabricante, a FDA, a MedlinePlus. Nada disso substitui o que o seu próprio médico diz.</p>
+        
+
+        <div class="article-list">
+          <a class="article-card" href="/pt-br/articles/what-is-glp1">
+            <h3>O que é o GLP-1?</h3>
+            
+            <p>O hormônio que o intestino libera depois que você come, o que os medicamentos imitam e por que o apetite muda.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles/how-to-inject-glp1">
+            <h3>Como aplicar com uma caneta GLP-1</h3>
+            
+            <p>Preparar a caneta, escolher o local, a aplicação em si e o que fazer com a agulha depois.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles/glp1-injection-sites">
+            <h3>Onde aplicar e como fazer o rodízio</h3>
+            
+            <p>Abdômen, coxa e parte superior do braço são os locais aprovados. Qual escolher e por que o ponto precisa mudar.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles/glp1-side-effects">
+            <h3>Efeitos colaterais comuns</h3>
+            
+            <p>Náusea, prisão de ventre e cansaço: o que costuma ajudar e os sinais que exigem um médico imediatamente.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles/glp1-patches">
+            <h3>Existem adesivos de GLP-1?</h3>
+            
+            <p>Nenhum adesivo é aprovado pela FDA ou pela EMA. O que é vendido com esse nome e o que dizem as evidências.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles/missed-glp1-dose">
+            <h3>Esqueceu uma dose?</h3>
+            
+            <p>Cinco dias para um produto, dois para outro com o mesmo medicamento. O que cada bula diz, citado.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles/storing-glp1-pens">
+            <h3>Como guardar a caneta</h3>
+            
+            <p>Geladeira, temperatura ambiente e a contagem de dias, que depende do dispositivo e não só do medicamento.</p>
+            
+          </a>
+          <a class="article-card" href="/pt-br/articles">
+            <h3>Todos os guias</h3>
+            
+            <p>A biblioteca completa, com a lista de referências no fim de cada página.</p>
+            
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="section-title">Perguntas frequentes</h2>
+        
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary><h3>O Dozify é gratuito?</h3>
+            </summary>
+            <p>Sim. O registro de doses e os lembretes de doses são gratuitos, sem limite de tempo. Também são gratuitos: um medicamento ativo, o rodízio dos locais de injeção, o registro de peso, água e efeitos colaterais, os resultados de exames, as Vitórias, os check-ins, todo o seu histórico, o PDF de resumo (2 por mês), os temas Clássico e Golfinho, os 26 guias (em inglês) e sua primeira análise de foto de refeição com IA. Premium: as análises de fotos de refeições com IA depois da primeira, um segundo medicamento ativo (e outros), a curva estimada do nível do medicamento, todos os gráficos de tendência e a visão da linha do tempo dos efeitos colaterais, a tendência do peso e a projeção do tempo até a meta, as medidas e a composição corporal, o registro nutricional, o plano de doses do seu médico, Marcos e sequências, Resumo da semana, Modo consulta, notas de mudança de dose, mais quatro temas, o lembrete inteligente de água, lembretes avançados (reposição, validade do frasco, dia de aumento da dose), relatórios em PDF detalhados e para o médico, o controle de frascos e a adição de novas fotos de progresso. Os detalhes da assinatura e do cancelamento estão na <a href="/pt-br/support">página de suporte</a>.</p>
+            
+          </details>
+
+          <details class="faq-item" open>
+            <summary><h3>Meus dados são privados?</h3>
+            </summary>
+            <p>Seus registros de saúde (doses, peso, efeitos colaterais, fotos de progresso) ficam guardados no seu aparelho e nunca são enviados. A única exceção é uma foto de refeição que você decida analisar com as calorias por IA: ela é enviada, depois que você concorda, pelo nosso servidor para o Google Gemini e não é guardada pelo app. Não há cadastro nem sincronização na nuvem, e o app não mostra publicidade. Estatísticas de uso ligadas a um ID aleatório do app, não ao seu nome. Elas registram que um recurso foi usado, nunca um medicamento, uma dose, um peso ou um sintoma. O Dozify também mede se uma instalação veio de uma das suas próprias campanhas na App Store ou na Meta; essa medição depende da permissão de rastreamento da Apple e nunca inclui seus registros de saúde. Apague o app e os registros neste celular vão junto. Os arquivos que você exportou, o que você gravou no Apple Saúde e seus próprios backups do iPhone são separados.</p>
+            
+          </details>
+
+
+          <details class="faq-item">
+            <summary><h3>Quais medicamentos o Dozify aceita?</h3>
+            </summary>
+            <p>O Dozify ajuda a registrar medicamentos GLP-1 populares, incluindo Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Saxenda®, Trulicity® e Victoza®, além de comprimidos diários: Wegovy® comprimido, Ozempic® comprimido, Rybelsus® e Foundayo™. Essas marcas são marcas registradas dos respectivos proprietários, e o Dozify não tem vínculo com essas empresas.</p>
+            
+          </details>
+
+          <details class="faq-item">
+            <summary><h3>O Dozify funciona sem internet?</h3>
+            </summary>
+            <p>Sim para o registro e os lembretes. As fotos de refeições com IA e a compra do Premium precisam de conexão. Você nunca precisa fazer login nem sincronizar para usar.</p>
+            
+          </details>
+
+          <details class="faq-item">
+            <summary><h3>O Dozify pode me lembrar da injeção?</h3>
+            </summary>
+            <p>Sim. Você pode definir um lembrete semanal ou diário de acordo com o horário do seu medicamento, para facilitar manter a rotina.</p>
+            
+          </details>
+
+          <details class="faq-item">
+            <summary><h3>O Dozify substitui meu médico?</h3>
+            </summary>
+            <p>Não. O Dozify é uma ferramenta educativa de registro, não um dispositivo médico, e não oferece orientação médica. Siga sempre seu médico e sua receita — <a href="/pt-br/why">o que o app se recusa a fazer</a> está descrito por extenso.</p>
+            
+          </details>
+
+          <details class="faq-item">
+            <summary><h3>Posso registrar o peso e os efeitos colaterais?</h3>
+            </summary>
+            <p>Sim. Você pode registrar gratuitamente o peso e um diário de efeitos colaterais. As medidas corporais, os gráficos de tendência, uma projeção do peso e uma estimativa do tempo até a meta baseada nos seus próprios dados fazem parte do Premium.</p>
+            
+          </details>
+
+          <details class="faq-item">
+            <summary><h3>Posso trazer meus dados de outro app de GLP-1?</h3>
+            </summary>
+            <p>Sim, e é gratuito. Se o app que você está deixando oferecer uma exportação, exporte por ele, abra Ajustes &rarr; Importar seu histórico no Dozify e escolha o arquivo. Ele foi feito para ler exportações do Shotsy, GLPzy e GlucoPal a partir dos formatos publicados por eles e qualquer CSV com uma coluna de data e uma coluna de peso, dose ou sintoma; se você conseguir um CSV dos seus dados do Glapp, o Dozify consegue ler. Nem todos os formatos foram testados com uma exportação real. Ele mostra o que encontrou (quantas injeções, pesos e efeitos colaterais) antes de gravar qualquer coisa, ignora registros que você já tem e faz antes um backup dos dados existentes. <a href="/pt-br/switch-glp1-tracker-app">Mais na página sobre a troca</a>.</p>
+            
+          </details>
+
+          <details class="faq-item">
+            <summary><h3>O Dozify está disponível para Android?</h3>
+            </summary>
+            <p>Ainda não. Por enquanto, o Dozify é só para iPhone, na App Store.</p>
+            
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section section-cta">
+      <div class="container cta-grid">
+        <div class="cta-copy">
+        <h2 class="section-title">Baixe o app</h2>
+        
+        <p class="section-lede">O Dozify está na App Store, para iPhone.</p>
+        
+        <div class="store-row">
+          <a class="store-card store-card--live" href="https://apps.apple.com/app/dozify/id6764325653?pt=128799689&ct=web-home-pt-br&mt=8" target="_blank" rel="noopener">
+            <div class="store-card-icon">
+              <svg viewbox="0 0 24 24" fill="currentColor">
+                <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+              </svg>
+            </div>
+            <div>
+              <span class="store-card-pretitle">Baixar na</span>
+              
+              <strong>App Store</strong>
+            </div>
+          </a>
+        </div>
+        </div>
+        <div class="cta-phone">
+          <div class="device">
+            <img sizes="(min-width: 960px) 320px, min(72vw, 320px)" src="/screenshots/pt/bee-home.webp?v=24383c4d" srcset="/screenshots/pt/bee-home-400w.webp?v=9f4fe860 400w, /screenshots/pt/bee-home.webp?v=24383c4d 750w" width="750" height="1630" loading="lazy" decoding="async" alt="Tela inicial no tema laranja Abelha">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/pt-br" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewbox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#0D9488" />
+              <path fill="#fff" fill-rule="evenodd" d="M8.5 6.5 H16 A9.5 9.5 0 0 1 16 25.5 H8.5 Z M13.5 11.5 H16 A4.5 4.5 0 0 1 16 20.5 H13.5 Z" /><path fill="#fff" d="M16.2 11.8 C 17.6 14, 18.6 15.4, 18.6 17.2 A 2.4 2.4 0 1 1 13.8 17.2 C 13.8 15.4, 14.8 14, 16.2 11.8 Z" />
+            </svg>
+          </span>
+          <span class="brand-name">Dozify</span>
+        </a>
+        <p class="footer-tagline">Um companheiro privado para o seu tratamento com GLP-1.</p>
+        
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h3>Informação legal</h3>
+          
+          <a href="/pt/privacy">Política de Privacidade</a>
+          
+          <a href="/en/kvkk">KVKK Aydınlatma</a>
+          <a href="/pt/terms">Termos de Serviço</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Registro</h3>
+          
+          <a href="/pt-br/glp1-shot-tracker">Registro de injeções GLP-1</a>
+          
+          <a href="/pt-br/mounjaro-tracker-app">Aplicativo Mounjaro</a>
+          
+          <a href="/pt-br/ozempic-tracker-app">Aplicativo Ozempic</a>
+          
+          <a href="/pt-br/injection-site-tracker">Registro de locais de injeção</a>
+          
+          <a href="/pt-br/glp1-weight-tracker">Controle de peso com GLP-1</a>
+          
+          <a href="/pt-br/glp1-side-effect-journal">Diário de efeitos colaterais</a>
+          
+          <a href="/pt-br/glp1-vial-tracker">Controle de frascos</a>
+          
+          <a href="/pt-br/private-glp1-tracker">Registro GLP-1 privado</a>
+          
+          <a href="/pt-br/glp1-appointment-report">Relatório para o médico</a>
+          
+          <a href="/pt-br/switch-glp1-tracker-app">Trocar de app</a>
+          
+          <a href="/pt-br/best-glp1-tracker-apps">Comparar apps de GLP-1</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Calculadoras</h3>
+          
+          <a href="/pt-br/glp1-protein-calculator">Calculadora de proteína</a>
+          
+          <a href="/pt-br/glp1-fiber-water-calculator">Calculadora de fibra e água</a>
+          
+          <a href="/pt-br/glp1-injection-calendar">Calendário de injeções (.ics)</a>
+          
+        </div>
+        <div class="footer-col">
+          <h3>Ajuda</h3>
+          
+          <a href="/pt-br/support">Suporte</a>
+          
+          <a href="/pt-br/why">Por que o Dozify</a>
+          
+          <a href="mailto:support@dozify.app">support@dozify.app</a>
+          <a href="mailto:privacy@dozify.app">privacy@dozify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 UCE</p>
+      <p class="disclaimer">O Dozify não é um dispositivo médico e não oferece orientação médica. Consulte sempre seu médico. Ozempic®, Mounjaro®, Wegovy®, Saxenda®, Zepbound®, Trulicity®, Rybelsus®, Victoza® e Foundayo™ são marcas registradas dos respectivos proprietários. O Dozify não tem vínculo com essas empresas.</p>
+      
+    </div>
+  <!--langs--><div class="container lang-list" translate="no"><a href="/en" hreflang="en" lang="en">English</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a><a href="/ar" hreflang="ar" lang="ar">العربية</a><a href="/cs" hreflang="cs" lang="cs">Čeština</a><a href="/da" hreflang="da" lang="da">Dansk</a><a href="/de" hreflang="de" lang="de">Deutsch</a><a href="/el" hreflang="el" lang="el">Ελληνικά</a><a href="/es" hreflang="es" lang="es">Español</a><a href="/fi" hreflang="fi" lang="fi">Suomi</a><a href="/fr" hreflang="fr" lang="fr">Français</a><a href="/hi" hreflang="hi" lang="hi">हिन्दी</a><a href="/it" hreflang="it" lang="it">Italiano</a><a href="/ja" hreflang="ja" lang="ja">日本語</a><a href="/ko" hreflang="ko" lang="ko">한국어</a><a href="/nb" hreflang="nb" lang="nb">Norsk</a><a href="/nl" hreflang="nl" lang="nl">Nederlands</a><a href="/pl" hreflang="pl" lang="pl">Polski</a><a href="/pt-br" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a><a href="/pt" hreflang="pt" lang="pt">Português (Portugal)</a><a href="/ru" hreflang="ru" lang="ru">Русский</a><a href="/sv" hreflang="sv" lang="sv">Svenska</a><a href="/uk" hreflang="uk" lang="uk">Українська</a><a href="/zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div><!--/langs--></footer>
+</body>
+</html>
